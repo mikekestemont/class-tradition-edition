@@ -62,7 +62,7 @@ for w in app["witnesses"]:
             items.append((s, None, t))
         for ln in tr["lines"]:
             if ln["text"].strip():
-                items.append((s, ln["band"], re.sub(r"\{[A-Z]\}", "", ln["text"])))
+                items.append((s, ln["band"], ln["text"]))
             for t in un.get(ln["band"], []):
                 items.append((s, None, t))
     best = None
@@ -70,7 +70,7 @@ for w in app["witnesses"]:
         if layer_name == "first" and w not in app["correctors"]:
             continue
         ref = norm(ref_text(w, layer_name))
-        pieces = [norm(layers(t)[which]) for _, _, t in items]
+        pieces = [norm(re.sub(r"\{(?:siglum|[A-Z])\}", " ", layers(t)[which])) for _, _, t in items]
         model = " ".join(p for p in pieces if p)
         ops = Levenshtein.editops(model, ref)
         cer = len(ops) / max(1, len(ref))
@@ -106,7 +106,7 @@ for w in app["witnesses"]:
         for (sd, band, text), p, e in zip(items, pieces, err):
             if sd != s: continue
             b = bands.get(band)
-            out.append({"band": band, "text": text, "y0": b["y0"] if b else None, "y1": b["y1"] if b else None,
+            out.append({"band": band, "text": re.sub(r"\{(?:siglum|[A-Z])\}", "⟨" + w + "⟩", text), "y0": b["y0"] if b else None, "y1": b["y1"] if b else None,
                         "x0": b["x0"] if b else None, "x1": b["x1"] if b else None, "err": e, "n": len(p)})
         sc = report["sides"][f"{w}_{s}"]["cer"]
         # Independent check on which band each line was assigned to: the ink in a band should grow with the length of its line.

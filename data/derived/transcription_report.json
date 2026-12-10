@@ -2,22 +2,22 @@
  "threshold": 0.12,
  "witnesses": {
   "A": {
-   "cer": 0.0163,
+   "cer": 0.0126,
    "layer": "corr",
    "ref_chars": 1904,
-   "model_chars": 1935
+   "model_chars": 1928
   },
   "B": {
-   "cer": 0.019,
+   "cer": 0.0153,
    "layer": "corr",
    "ref_chars": 1892,
-   "model_chars": 1915
+   "model_chars": 1908
   },
   "C": {
-   "cer": 0.0171,
+   "cer": 0.0134,
    "layer": "corr",
    "ref_chars": 1867,
-   "model_chars": 1898
+   "model_chars": 1891
   },
   "E": {
    "cer": 0.0175,
@@ -44,10 +44,10 @@
    "model_chars": 1968
   },
   "L": {
-   "cer": 0.0261,
+   "cer": 0.025,
    "layer": "corr",
    "ref_chars": 1841,
-   "model_chars": 1864
+   "model_chars": 1862
   },
   "M": {
    "cer": 0.0168,
@@ -86,10 +86,10 @@
    "model_chars": 1966
   },
   "U": {
-   "cer": 0.0103,
+   "cer": 0.0093,
    "layer": "corr",
    "ref_chars": 1944,
-   "model_chars": 1954
+   "model_chars": 1952
   },
   "V": {
    "cer": 0.0583,
@@ -98,10 +98,10 @@
    "model_chars": 1964
   },
   "Y": {
-   "cer": 0.0156,
+   "cer": 0.0145,
    "layer": "corr",
    "ref_chars": 1926,
-   "model_chars": 1950
+   "model_chars": 1948
   },
   "Z": {
    "cer": 0.0134,
@@ -112,9 +112,9 @@
  },
  "sides": {
   "A_r": {
-   "cer": 0.0057,
+   "cer": 0.0007,
    "lines": 30,
-   "ink_length_r": 0.769,
+   "ink_length_r": 0.772,
    "linked": true
   },
   "A_v": {
@@ -124,9 +124,9 @@
    "linked": true
   },
   "B_r": {
-   "cer": 0.0128,
+   "cer": 0.0069,
    "lines": 28,
-   "ink_length_r": 0.768,
+   "ink_length_r": 0.779,
    "linked": true
   },
   "B_v": {
@@ -136,7 +136,7 @@
    "linked": true
   },
   "C_r": {
-   "cer": 0.0068,
+   "cer": 0.0015,
    "lines": 27,
    "ink_length_r": 0.451,
    "linked": true
@@ -196,7 +196,7 @@
    "linked": true
   },
   "L_r": {
-   "cer": 0.0133,
+   "cer": 0.0118,
    "lines": 28,
    "ink_length_r": 0.661,
    "linked": true
@@ -280,7 +280,7 @@
    "linked": true
   },
   "U_r": {
-   "cer": 0.0065,
+   "cer": 0.0052,
    "lines": 32,
    "ink_length_r": 0.811,
    "linked": true
@@ -304,7 +304,7 @@
    "linked": true
   },
   "Y_r": {
-   "cer": 0.0163,
+   "cer": 0.0153,
    "lines": 32,
    "ink_length_r": 0.66,
    "linked": true
