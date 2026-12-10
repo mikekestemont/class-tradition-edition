@@ -200,6 +200,10 @@ for i, n in N.items():
             agree[(i, src)] += 1
     node_readings[i] = d
 
+# Units where the two main branches (α, β) carry different readings: the reading at ω is then not fixed by the tree.
+nrm = lambda t: re.sub(r"\s+", " ", (t or "").lower()).strip()
+contested = [u for u in node_readings["α"] if nrm(node_readings["α"][u]["t"]) != nrm(node_readings["β"][u]["t"])]
+
 # Assemble the reconstructed text of every hypothetical node, sentence by sentence.
 node_text = {}
 for i, d in node_readings.items():
@@ -221,7 +225,7 @@ json.dump({
     "source": "Joey McCollum, Text as Data 2026 lecture materials, CC BY 4.0. Final stemma transcribed from class-tradition-final-stemma.tex.",
     "nodes": N, "edges": edges, "software_match": match,
     "software_clades": soln_clade, "newick_weighted_unrooted": newick,
-    "node_readings": node_readings, "node_text": node_text,
+    "contested_at_omega": contested, "node_readings": node_readings, "node_text": node_text,
     "reading_sources": {f"{k[0]}|{k[1]}": v for k, v in agree.items()},
 }, open(ROOT / "data/derived/stemma.json", "w"), ensure_ascii=False, indent=1)
 
