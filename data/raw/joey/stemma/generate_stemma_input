@@ -1,0 +1,2 @@
+teiphy --format stemma -s"*" -m lac -t defective -t orthographic -t subreading --fill-correctors xml/class_tradition_apparatus_jjmccollum.xml stemma/class_tradition_jjmccollum
+sed -i -e "s/\([A-Z]\)C/\1:1/g" stemma/class_tradition_jjmccollum

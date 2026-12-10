@@ -1,0 +1,18 @@
+export SEED="1337"
+export RET="5"
+# Uncomment the next line to include correctors
+# export CORR="1"
+rm START
+rm SOLN
+rm Sxx
+rm class_tradition_jjmccollum.*
+rm class_tradition_jjmccollum_SOLN*
+~/bin/prep class_tradition_jjmccollum
+~/bin/stemma class_tradition_jjmccollum
+mv SOLN class_tradition_jjmccollum_SOLN
+~/bin/soln class_tradition_jjmccollum class_tradition_jjmccollum_SOLN
+~/bin/stemma class_tradition_jjmccollum b 10000
+mv b.BOOT class_tradition_jjmccollum.BOOT
+rm START
+rm SOLN
+rm Sxx

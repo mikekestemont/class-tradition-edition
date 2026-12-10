@@ -1,0 +1,1016 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>The Class Tradition: a critical apparatus</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Course material, Text as Data.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A"/>
+          <witness xml:id="B"/>
+          <witness xml:id="C"/>
+          <witness xml:id="E"/>
+          <witness xml:id="F"/>
+          <witness xml:id="J"/>
+          <witness xml:id="K"/>
+          <witness xml:id="L"/>
+          <witness xml:id="M"/>
+          <witness xml:id="N"/>
+          <witness xml:id="P"/>
+          <witness xml:id="Q"/>
+          <witness xml:id="R"/>
+          <witness xml:id="T"/>
+          <witness xml:id="U"/>
+          <witness xml:id="V"/>
+          <witness xml:id="Y"/>
+          <witness xml:id="Z"/>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p>
+        <s n="1">
+          you may happen to see 
+					<app xml:id="app1">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">some</rdg>
+						<rdg n="2" wit="#Q">same</rdg>
+					</app> 
+          headstrong 
+					<app xml:id="app2">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #Q #R #T #U #V #Y #Z">youth</rdg>
+						<rdg n="2" wit="#C #P">young man</rdg>
+					</app> 
+					<app xml:id="app3">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">lazily</rdg>
+						<rdg n="2" wit="#N">larily</rdg>
+					</app> 
+					<app xml:id="app4">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">lounging</rdg>
+						<rdg n="2" wit="#Y">louging</rdg>
+					</app> 
+          over his 
+					<app xml:id="app5">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">studies</rdg>
+						<rdg n="2" wit="#N">studios</rdg>
+					</app> 
+          and when 
+					<app xml:id="app6">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">the</rdg>
+						<rdg n="2" type="om" wit="#Q"/>
+					</app> 
+          winter s 
+					<app xml:id="app7">
+						<rdg n="1" wit="#A #B #C #E #F #J #L #M #N #P #Q #Y">frost</rdg>
+						<rdg n="2" wit="#K #R #T #U #V #Z">cold</rdg>
+					</app> 
+					<app xml:id="app8">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #U #V #Y #Z">is</rdg>
+						<rdg n="2" wit="#R">io</rdg>
+					</app> 
+					<app xml:id="app9">
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #K #M #P #R #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#L">in</rdg>
+						<rdg n="3" wit="#N #Q">shown</rdg>
+					</app> 
+					<app xml:id="app10">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #R #T #U #V #Y #Z">sharp</rdg>
+						<rdg n="2" type="om" wit="#N #Q"/>
+					</app> 
+          his 
+					<app xml:id="app11">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #R #T #U #V #Y #Z">nose running</rdg>
+						<rdg n="2" wit="#N">mere swimming</rdg>
+						<rdg n="3" wit="#Q">more comming</rdg>
+					</app> 
+          from the 
+					<app xml:id="app12">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #T #V #Y #Z">nipping</rdg>
+						<rdg n="2" wit="#N #Q #R">ripping</rdg>
+						<rdg n="3" wit="#U">sipping</rdg>
+					</app> 
+          cold 
+					<app xml:id="app13">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">drips</rdg>
+						<rdg n="2" wit="#N">drives</rdg>
+					</app> 
+          down 		
+		  			<!-- JJM: "nor" seems odd to the modern English ear, because we expect a corresponding phrase with "neither" before it.
+					In this case, it appears to have the sense "no sooner," in connection with the "until" later in this sentence. -->
+					<app xml:id="app14">
+						<rdg n="1" wit="#A #B #C #F #K #L #M #P #R #T #U #V #Y #Z">nor</rdg>
+						<rdg n="2" wit="#E #J">now</rdg>
+						<rdg n="3" wit="#N">more</rdg>
+						<rdg n="4" wit="#Q">moe</rdg>
+					</app> 
+          does he think 
+		  			<!-- JJM: "to wipe it" and "of wiping it" are idiolectal variants,
+					or two ways of saying the same thing that depend on localized conventions (in time or space) or personal preference -->
+					<app xml:id="app15">
+						<rdg n="1" wit="#A #M">to wipe</rdg>
+						<rdg n="2" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">of</rdg>
+					</app> 
+					<app xml:id="app16">
+						<rdg n="1" type="om" wit="#A #M"/>
+						<rdg n="2" wit="#B #C #E #F #J #K #L #P #R #T #U #V #Y #Z">wiping</rdg>
+						<rdg n="3" wit="#N">weighing</rdg>
+						<rdg n="4" wit="#Q">winning</rdg>
+					</app> 
+          it 
+					<app xml:id="app17">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">with</rdg>
+						<rdg n="2" wit="#B">whit</rdg>
+					</app> 
+					<app xml:id="app18">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #U #V #Y #Z">his</rdg>
+						<rdg n="2" wit="#R">this</rdg>
+					</app> 
+					<app xml:id="app19">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">pocket</rdg>
+						<rdg n="2" type="om" wit="#N"/>
+					</app> 
+          handkerchief 
+					<app xml:id="app20">
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #K #M #N #P #Q #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#L">unith</rdg>
+						<rdg n="3" wit="#R">of</rdg>
+					</app> 
+					<app xml:id="app21">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #N #P #Q #R #T #U #V #Y #Z">until</rdg>
+						<rdg n="2" type="om" wit="#L"/>
+					</app> 
+          he has 
+					<app xml:id="app22">
+						<rdg n="1" wit="#B #C #E #F #J #K #L #P #Q #T #U #V #Y #Z">bedewed</rdg>
+						<rdg n="2" wit="#A #M">bedwed</rdg>
+						<rdg n="3" wit="#N">bedowed</rdg>
+						<rdg n="4" wit="#R">bedeived</rdg>
+					</app> 
+          the 
+					<app xml:id="app23">
+						<rdg n="1" wit="#A #C #E #F #J #L #M #N #P #Q #R #U #Y #Z">book</rdg>
+						<rdg n="2" wit="#B">boor</rdg>
+						<rdg n="3" wit="#K #T #V">page</rdg>
+					</app> 
+          before him 
+					<app xml:id="app24">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">with</rdg>
+						<rdg n="2" wit="#Q">until</rdg>
+					</app> 
+          the ugly moisture
+        </s>
+        <s n="2">
+          would that he had 
+					<app xml:id="app25">
+						<rdg n="1" wit="#K">no book</rdg>
+						<rdg n="2" type="om" wit="#A #B #C #E #F #J #L #M #N #P #Q #R #T #U #V #Y #Z"/>
+					</app> 
+          before him 
+					<app xml:id="app26">
+						<rdg n="1" wit="#A #B #C #E #F #J #L #M #N #P #Q #R #T #U #V #Y #Z">no book</rdg>
+						<rdg n="2" type="om" wit="#K"/>
+					</app> 
+          but a 
+		  			<!-- JJM: This variant splits our evidence evenly, and it likely arose early in the tradition.
+					Intrinsically, the matter is complicated by the fact that butchers and cobblers both use aprons.
+					Butchers wear them to protect their clothes from blood and other bodily fluids.
+					Cobblers wear them to prevent stains from things like shoe wax. 
+					Their aprons are typically black, because this will hide stains from dark materials like shoe wax better.
+					A reference to a butcher's apron fits better with what precedes, because the student is exposing the book to another bodily fluid: the "ugly moisture" of his nose. 
+					On the other hand, a cobbler's apron fits better with what follows, because the author goes on to say that the jet-black dirt in the student's nails stains the book, much like shoe wax would. 
+					If this sentence is meant to be the punchline to the joke set up by the first sentence, then a butcher's apron would make the joke land better, as the author's point throughout this piece is that the student is "butchering" the book before him. 
+					But if this sentence is meant as an opening to the next sentence, then a cobbler's apron would better anticipate the imagery that follows. -->
+					<app xml:id="app27">
+						<rdg n="1" wit="#A #B #E #F #J #L #M #N #Q">butcher</rdg>
+						<rdg n="2" wit="#C #K #P #R #T #U #V #Y #Z">cobbler</rdg>
+					</app>
+					<app xml:id="app28">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">s</rdg>
+						<rdg n="2" type="om" wit="#C"/>
+					</app> 
+          apron
+        </s>
+        <s n="3">
+					<app xml:id="app29">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">his nails</rdg>
+						<rdg n="2" wit="#N">this rails</rdg>
+					</app> 
+          are stuffed with 
+					<app xml:id="app30">
+						<rdg n="1" type="om" wit="#C #E #F #J #L #M #P #Q #V #Z"/>
+						<rdg n="2" wit="#A">any</rdg>
+						<rdg n="3" wit="#B">fetr d</rdg>
+						<rdg n="4" wit="#K #N #R #T #U">fetidfilth</rdg>
+						<rdg n="5" wit="#Y">foul</rdg>
+					</app> 
+					<app xml:id="app31">
+						<rdg n="1" wit="#A #C #E #F #J #L #M #P #Q #Z">fetid</rdg>
+						<rdg n="2" type="om" wit="#B #K #N #R #T #U #V #Y"/>
+					</app> 
+					<app xml:id="app32">
+						<rdg n="1" wit="#A #B #C #E #F #J #L #M #P #Q #V #Y #Z">filth</rdg>
+						<rdg n="2" type="om" wit="#K #N #R #T #U"/>
+					</app> 
+          as black 
+					<app xml:id="app33">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #Q #R #T #U #V #Y #Z">as</rdg>
+						<rdg n="2" wit="#P">af</rdg>
+					</app> 
+					<app xml:id="app34">
+						<rdg n="1" type="om" wit="#A #B #E #J #M"/>
+						<rdg n="2" wit="#C #K #L #N #P #R #T #U #V #Y #Z">yet</rdg>
+						<rdg n="3" wit="#F">jet</rdg>
+						<rdg n="4" wit="#Q">get</rdg>
+					</app> 
+					<app xml:id="app35">
+						<rdg n="1" wit="#A #B #E #F #J #M">jet</rdg>
+						<rdg n="2" type="om" wit="#C #K #L #N #P #Q #R #T #U #V #Y #Z"/>
+					</app> 
+          with which 
+					<app xml:id="app36">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">he</rdg>
+						<rdg n="2" wit="#Q">te mocks</rdg>
+					</app> 
+					<app xml:id="app37">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">marks</rdg>
+						<rdg n="2" wit="#C">marked</rdg>
+						<rdg n="3" type="om" wit="#Q"/>
+					</app> 
+					<app xml:id="app38">
+						<rdg n="1" wit="#A #C #F #K #L #M #N #P #Q #R #T #U #V #Y #Z">any</rdg>
+						<rdg n="2" wit="#B #E #J">dry</rdg>
+					</app> 
+					<app xml:id="app39">
+						<rdg n="1" wit="#A #C #K #L #M #N #P #Q #R #T #U #V #Y #Z">passage</rdg>
+						<rdg n="2" wit="#B #E #F #J">panage</rdg>
+					</app> 
+          that pleases 
+					<app xml:id="app40">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">him</rdg>
+						<rdg n="2" wit="#N">tim</rdg>
+					</app> 
+					<app xml:id="app41">
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#M">most</rdg>
+					</app>
+        </s>
+        <s n="4">
+					<app xml:id="app42">
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #K #L #M #P #R #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#N #Q">the</rdg>
+					</app> 
+					<app xml:id="app43">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">he</rdg>
+						<rdg n="2" type="om" wit="#N"/>
+					</app> 
+					<app xml:id="app44">
+						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">distributes</rdg>
+						<rdg n="2" wit="#A #M">distribute</rdg>
+					</app> 
+          a 		
+		  			<!-- JJM: "A great multitude" is a common phrase in the English translation of the Gospels,
+					and perhaps for this reason, it became idiomatic in English despite its redundancy.
+					Trascriptionally, the word could have been added as an assimilation to this idiomatic usage. -->
+					<app xml:id="app45">
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #V #Y #Z"/>
+						<rdg n="2" wit="#R #U">great</rdg>
+					</app> 
+          multitude of straws which he inserts to stick out in 
+					<app xml:id="app46">
+						<rdg n="1" wit="#A #B #C #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">different</rdg>
+						<rdg n="2" wit="#E">many</rdg>
+					</app> 
+          places so 
+		  			<!-- JJM: There is a larger variation between "so that the halm" and "so that the halm that is the straw". 
+					"Halm," sometimes spelled "haulm," is an Old English word. 
+					It refers to the stems of cultivated plants that are used for feeding animals. 
+					For the author, it would have meant the same thing as "straw," so he could easily have used "halm" here by itself 
+					to avoid repeating "straw" for stylistic reasons. 
+					For these same reasons, the longer reading looks like an unstylistic and redundant repetition.
+					More specifically, it looks like a clarification that the author himself would not have needed to make. 
+					Transcriptionally, the second phrase could not have been dropped by a common skip of the eye,
+					but it could have been added by a later scribe who didn't know what "halm" meant.
+					Specifically, this scribe could have written, "that is, the straw" to explain this word.
+					This is a typical example of a gloss. The person who wrote it could have written it directly into the text,
+					or they could have written it in the margin, 
+					and someone who copied their manuscript could have understood this as a correction and copied it from the margin into the text. 
+					For these reasons, I consider "so that the halm" to be original and "so that the halm (that is, the straw)" to be secondary. 
+					The longer reading is an indicative error for K, R, T, U, V, and Z. -->
+					<app xml:id="app47">
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #L #M #N #P #Q #Y"/>
+						<rdg n="2" wit="#K #R #T #U #V #Z">that the</rdg>
+					</app> 
+					<app xml:id="app48">
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #L #M #N #P #Q #Y"/>
+						<rdg n="2" wit="#R #T #U #V #Z">halm</rdg>
+						<rdg n="3" wit="#K">holm</rdg>
+					</app> 
+          that 
+					<app xml:id="app49">
+						<rdg n="2" type="om" wit="#A #B #C #E #F #J #L #M #N #P #Q #Y"/>
+						<rdg n="1" wit="#K #R #T #U #V #Z">is</rdg>
+					</app> 
+          the 
+					<app xml:id="app50">
+						<rdg n="1" wit="#A #B #C #F #J #L #M #P #Q #Y">halm</rdg>
+						<rdg n="2" wit="#E">tralm</rdg>
+						<rdg n="3" wit="#K #R #T #U #V #Z">straw</rdg>
+						<rdg n="4" wit="#N">balm</rdg>
+					</app> 
+          may remind him of what 
+					<app xml:id="app51">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #V #Y #Z">his</rdg>
+						<rdg n="2" wit="#B">this</rdg>
+						<rdg n="3" wit="#U">hid</rdg>
+					</app> 
+					<app xml:id="app52">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #R #T #U #V #Y #Z">memory</rdg>
+						<rdg n="2" wit="#L #N #Q">mind</rdg>
+					</app> 
+          cannot retain
+        </s>
+        <s n="5">
+          these 
+					<app xml:id="app53">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">straws</rdg>
+						<rdg n="2" wit="#Q">states</rdg>
+					</app> 
+          because the 
+					<app xml:id="app54">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">book</rdg>
+						<rdg n="2" wit="#B">boor</rdg>
+					</app> 
+          has 
+					<app xml:id="app55">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #N #P #Q #R #T #U #V #Y #Z">no</rdg>
+						<rdg n="2" wit="#L">ho</rdg>
+					</app> 
+          stomach to digest 
+					<app xml:id="app56">
+						<rdg n="1" wit="#A #C #L #M #N #P #Q #U #V #Y #Z">them</rdg>
+						<rdg n="2" wit="#B #E #F #J #K #R #T">then</rdg>
+					</app> 
+					<!-- JJM: Does "and no one takes them out" follow "because the book has no stomach to digest them"? 
+					The passage makes perfect sense whether it is included or not.
+					Transcriptionally, there is no mechanical reason for the loss of the phrase.
+					It could have been added as a clarification, 
+					or it could have been removed because it was considered an unnecessary interruption of the author's thought. -->
+					<app xml:id="app57">
+						<rdg n="1" wit="#A #C #K #L #M #N #P #Q #R #T #U #V #Y #Z">and no one</rdg>
+						<rdg n="2" type="om" wit="#B #E #F #J"/>
+					</app> 
+					<app xml:id="app58">
+						<rdg n="1" wit="#A #C #L #M #N #P #Q #R #T #U #V #Y #Z">takes</rdg>
+						<rdg n="2" wit="#K">taken</rdg>
+						<rdg n="3" type="om" wit="#B #E #F #J"/>
+					</app> 
+					<app xml:id="app59">
+						<rdg n="1" wit="#A #C #K #L #M #N #P #Q #R #T #U #V #Y #Z">them out</rdg>
+						<rdg n="2" type="om" wit="#B #E #F #J"/>
+					</app> 
+					<app xml:id="app60">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #N #P #Y">first</rdg>
+						<rdg n="2" wit="#L #Q #R #T #U #Z">finst</rdg>
+						<rdg n="3" wit="#V">jinst</rdg>
+					</app> 
+					<app xml:id="app61">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #T #V #Y #Z">distend</rdg>
+						<rdg n="2" wit="#N">distant that</rdg>
+						<rdg n="3" wit="#R">disterd</rdg>
+						<rdg n="4" wit="#U">disterol</rdg>
+					</app> 
+					<app xml:id="app62">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">the</rdg>
+						<rdg n="2" type="om" wit="#N"/>
+					</app> 
+					<app xml:id="app63">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">book</rdg>
+						<rdg n="2" wit="#B">boor</rdg>
+					</app> 
+          from its 
+		  			<!-- JJM: "wonted" is derived from "wont," which means "habit"; 
+					it gives the phrase the sense, "the act of closing (or the clothing, referring to the binding) to which the book is accustomed."
+					Meanwhile "wanted" suggests that the book itself desires to be closed.
+					Intrinsically, either reading makes sense in the context.
+					Transcriptionally, it seems more likely that a later scribe would read the older word "wonted" as the more common word "wanted",
+					though we cannot rule out an early change from "wanted" to "wonted" by a confusion of similar sounds. -->
+					<app xml:id="app64">
+						<rdg n="1" wit="#A #M">wonted</rdg>
+						<rdg n="2" wit="#C #P">wontend</rdg>
+						<rdg n="3" wit="#R #U">worked</rdg>
+						<rdg n="4" wit="#B #E #F #J #K #L #N #Q #T #V #Y #Z">wanted</rdg>
+					</app> 
+					<app xml:id="app65">
+						<rdg n="1" wit="#B #E #F #J #K #L #N #Q #R #T #U #V #Y #Z">closing</rdg>
+						<rdg n="2" wit="#A #C #M #P">clothing</rdg>
+					</app> 
+          and 
+		  			<!-- JJM: Another even split of the evidence. 
+					Intrinsically, "at length" (an adverbial phrase) makes much more sense than the noun phrase "the length."
+					If the author had written "the length," what length is being abandoned? -->
+					<app xml:id="app66">
+						<rdg n="1" wit="#C #K #P #R #T #U #V #Y #Z">at</rdg>
+						<rdg n="2" wit="#A #B #E #F #J #L #M #N #Q">the</rdg>
+					</app> 
+					<app xml:id="app67">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">length</rdg>
+						<rdg n="2" wit="#Y">lenght</rdg>
+					</app> 
+          being 
+					<app xml:id="app68">
+						<rdg n="1" wit="#A #B #C #E #F #J #L #M #N #P #Q #R #Y #Z">carelessly</rdg>
+						<rdg n="2" wit="#K #T #V">conelessly</rdg>
+						<rdg n="3" wit="#U">carelesssly</rdg>
+					</app> 
+          abandoned 
+					<app xml:id="app69">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">to</rdg>
+						<rdg n="2" type="om" wit="#B"/>
+					</app> 
+					<app xml:id="app70">
+						<rdg n="1" wit="#A #C #E #F #K #M #N #P #Q #R #T #U #V #Y #Z">oblivion</rdg>
+						<rdg n="2" wit="#J">oblivim</rdg>
+						<rdg n="3" wit="#L">oblivium</rdg>
+						<rdg n="4" type="om" wit="#B"/>
+					</app> 
+          go to decay
+        </s>
+        <s n="6">
+          he does not fear to eat 
+					<app xml:id="app71">
+						<rdg n="1" wit="#A #B #E #F #J #L #M #N #Q">cheese</rdg>
+						<rdg n="2" wit="#C #K #P #R #T #U #V #Y #Z">fruit</rdg>
+					</app> 
+					<app xml:id="app72">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #Q #R #T #U #V #Y #Z">or</rdg>
+						<rdg n="2" wit="#P">on</rdg>
+					</app> 
+					<app xml:id="app73">
+						<rdg n="1" wit="#A #B #E #F #J #L #M #N">fruit</rdg>
+						<rdg n="2" wit="#C #K #P #T #U #V #Y #Z">cheese</rdg>
+						<rdg n="3" wit="#Q">truit</rdg>
+						<rdg n="4" wit="#R">cleese</rdg>
+					</app> 
+          over an 
+					<app xml:id="app74">
+						<rdg n="1" wit="#A #B #C #E #F #J #L #M #N #P #Q #R #U #Y #Z">open</rdg>
+						<rdg n="2" wit="#K #T #V">opened</rdg>
+					</app> 
+					<app xml:id="app75">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">book</rdg>
+						<rdg n="2" wit="#B">boor</rdg>
+					</app> 
+					<app xml:id="app76">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">or</rdg>
+						<rdg n="2" wit="#N">a</rdg>
+					</app> 
+          carelessly to 
+					<app xml:id="app77">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #R #T #U #V #Y #Z">carry</rdg>
+						<rdg n="2" wit="#N #Q">convey</rdg>
+					</app> 
+					<app xml:id="app78">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">a cup</rdg>
+						<rdg n="2" wit="#Q">an egg</rdg>
+					</app> 
+          to 
+		  			<!-- JJM: "To and from" or just "to"? 
+					The longer reading makes explicit what the shorter reading implies, since the student presumably isn't eating the cup. 
+					Transcriptionally, there is no mechanical reason for the loss of "and from," 
+					but the phrase could have been added as a clarification on the basis of logic or the commonness of paired references to "to and fro(m)." -->
+					<app xml:id="app79">
+						<rdg n="1" type="om" wit="#A #M"/>
+						<rdg n="2" wit="#C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">and</rdg>
+						<rdg n="3" wit="#B">ard</rdg>
+					</app> 
+					<app xml:id="app80">
+						<rdg n="1" type="om" wit="#A #M"/>
+						<rdg n="2" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">from</rdg>
+					</app> 
+          his mouth and because 
+					<app xml:id="app81">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #N #P #Q #R #T #U #V #Y #Z">he</rdg>
+						<rdg n="2" wit="#L">be</rdg>
+					</app> 
+          has 
+					<app xml:id="app82">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #Q #R #T #U #V #Y #Z">no</rdg>
+						<rdg n="2" type="om" wit="#P"/>
+					</app> 
+          wallet at hand he drops into 
+					<app xml:id="app83">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">books</rdg>
+						<rdg n="2" wit="#B">boors</rdg>
+					</app> 
+          the 
+					<app xml:id="app84">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #Q #R #T #U #V #Y #Z">fragments</rdg>
+						<rdg n="2" wit="#C #P">crumbs</rdg>
+					</app> 
+          that are left
+        </s>
+        <s n="7">
+					<!-- JJM: "Aye" is the more archaic form; the scribe of Z has likely modernized the text here. -->
+					<app xml:id="app85">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y">aye</rdg>
+						<rdg n="2" wit="#Z">yes</rdg>
+					</app> 
+          and 
+					<app xml:id="app86">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #U #V #Y #Z">then</rdg>
+						<rdg n="2" wit="#R">ther</rdg>
+					</app> 
+					<app xml:id="app87">
+						<rdg n="1" wit="#A #B #E #F #K #L #M #N #P #Q #R #T #U #V #Y #Z">hastily</rdg>
+						<rdg n="2" wit="#C #J">hostily</rdg>
+					</app> 
+          folding his 
+					<app xml:id="app88">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #R #T #U #V #Y #Z">arms</rdg>
+						<rdg n="2" wit="#L #N #Q">hands</rdg>
+					</app> 
+					<app xml:id="app89">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">he</rdg>
+						<rdg n="2" wit="#N">be</rdg>
+					</app> 
+					<app xml:id="app90">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">leans</rdg>
+						<rdg n="2" wit="#M">lean</rdg>
+					</app> 
+          forward on the 
+					<app xml:id="app91">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">book</rdg>
+						<rdg n="2" wit="#B">boor</rdg>
+					</app> 
+          and by a brief 
+					<app xml:id="app92">
+						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">spell</rdg>
+						<rdg n="2" wit="#A #M">nap</rdg>
+					</app> 
+          of invites a <!-- JJM: A brief spell of what? Was a word dropped at a primitive stage? -->
+					<app xml:id="app93">
+						<rdg n="1" wit="#A #C #K #L #M #N #R #T #U #V #Y">prolonged</rdg>
+						<rdg n="2" wit="#B #E #J">prolounged</rdg>
+						<rdg n="3" wit="#F">prolongued</rdg>
+						<rdg n="4" wit="#P">prolouged</rdg>
+						<rdg n="5" wit="#Q">prearranged</rdg>
+						<rdg n="6" wit="#Z">long</rdg>
+					</app> 
+          nap 
+					<app xml:id="app94">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">and</rdg>
+						<rdg n="2" wit="#Y">an</rdg>
+					</app> 
+          then by 
+					<app xml:id="app95">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #U #V #Y #Z">way</rdg>
+						<rdg n="2" type="om" wit="#R"/>
+					</app> 
+          of 
+		  			<!-- JJM: This passage is not describing how he produces wrinkles in the first place; 
+					the definite article "the" before "wrinkles" and the use of "folds back" indicates that the author is implying 
+					that the wrinkles are ones that the youth created when he slept on the open book, 
+					and this passage is describing the further damage he does to the book by trying to fix them. -->
+					<app xml:id="app96">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #Q #T #V #Y #Z">mending</rdg>
+						<rdg n="2" wit="#L #N">wending</rdg>
+						<rdg n="3" wit="#R #U">merding</rdg>
+					</app> 
+          the 
+					<app xml:id="app97">
+						<rdg n="1" wit="#A #C #K #L #M #N #P #Q #R #T #U #V #Y #Z">wrinkles</rdg>
+						<rdg n="2" wit="#B #E #F #J">creases</rdg>
+					</app> 
+					<app xml:id="app98">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">he</rdg>
+						<rdg n="2" wit="#N">has</rdg>
+					</app> 
+					<app xml:id="app99">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #U #V #Y #Z">folds</rdg>
+						<rdg n="2" wit="#R">fold</rdg>
+					</app> 
+          back the 
+		  			<!-- JJM: Intrinsically, the singular "margin" and the plural "margins" both make sense here 
+					(the leaves all have a common margin),
+					but transcriptionally, a scribe could have been tempted to change the singular to the plural to agree with the number of "leaves" -->
+					<app xml:id="app100">
+						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #V #Y #Z">margin</rdg>
+						<rdg n="2" wit="#A #M">margins</rdg>
+						<rdg n="3" wit="#U">corners</rdg>
+					</app> 
+          of the leaves to 
+		  			<!-- JJM: Intrinsically, the more idiomatic phrase in modern English is "to no small injury".
+					But "to the no small injury" is possible.
+					Specifically, the author could have intended "no small" as a parenthetical addition: "to the (no small) injury").
+					Transcriptionally, the other readings are easily explained as attempts to make sense of this unusual wording.
+					The common ancestor of C and P removed the word "the" to produce the standard wording "to no small injury."
+					The scribe of U did the same thing, but then went a step farther.
+					This scribe replaced the figure of speech "to no small injury" with a more direct phrase, "to great injury." 
+					The scribe of R, strangely, takes the reading "to the no small injury" and replaces "small" with "great." 
+					The resulting reading looks like nonsense (it weakens the author's argument); 
+					perhaps it was a conflation of the majority reading with the reading of U? -->
+					<app xml:id="app101">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #Q #R #T #V #Y #Z">the</rdg>
+						<rdg n="2" type="om" wit="#C #P #U"/>
+					</app> 
+					<app xml:id="app102">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #V #Y #Z">no</rdg>
+						<rdg n="2" type="om" wit="#U"/>
+					</app> 
+					<app xml:id="app103">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #V #Y #Z">small</rdg>
+						<rdg n="2" wit="#R #U">great</rdg>
+					</app> 
+          injury of the 
+					<app xml:id="app104">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">book</rdg>
+						<rdg n="2" wit="#B">boor</rdg>
+					</app>
+        </s>
+        <s n="8">
+					<app xml:id="app105">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">now</rdg>
+						<rdg n="2" wit="#Y">nowe</rdg>
+					</app> 
+          the 
+					<app xml:id="app106">
+						<rdg n="1" wit="#A #B #C #E #F #K #L #M #N #P #Q #R #T #U #V #Y #Z">rain</rdg>
+						<rdg n="2" wit="#J">trian</rdg>
+					</app> 
+          is 
+					<app xml:id="app107">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">over</rdg>
+						<rdg n="2" wit="#Y">past</rdg>
+					</app> 
+          and gone and the 
+					<app xml:id="app108">
+						<rdg n="1" wit="#A #B #C #E #F #J #L #M #N #P #Q #R #U #Y #Z">flowers</rdg>
+						<rdg n="2" wit="#K #T #V">howers</rdg>
+					</app> 
+          have 
+		  			<!-- JJM: With this imagery, the author is informing us that we've shifted from "winter's frost" to the spring.
+					In light of this shift, saying that the flowers have "appeared" makes perfect sense, because they were gone during the winter. 
+					The common ancestor of B, K, R ,T, U, V, and Z likely changed this to "opened" 
+					because the idea of flowers just appearing seemed odd. -->
+					<app xml:id="app109">
+						<rdg n="1" wit="#A #C #E #F #J #L #M #N #P #Q #Y">appeared</rdg>
+						<rdg n="2" wit="#B #K #R #T #U #V #Z">opened</rdg>
+					</app> 
+					<!-- JJM: Only C omits this phrase. Intrinsically, the phrase makes explicit what the author no doubt means
+					(the seasons have different characteristics in different places, 
+					but "in our land," the change from winter to spring is like this).
+					Transcriptionally, the longer reading could be an early gloss, but the shorter reading could have arisen by a skip of the eye
+					from the "d" of the previous word to that of "land." -->
+					<app xml:id="app110">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">in</rdg>
+						<rdg n="2" type="om" wit="#C"/>
+					</app> 
+					<app xml:id="app111">
+						<rdg n="1" wit="#B #E #F #J #K #N #P #R #T #U #V #Y #Z">our</rdg>
+						<rdg n="2" wit="#L">owr</rdg>
+						<rdg n="3" wit="#Q">owe</rdg>
+						<rdg n="4" wit="#A #M">the</rdg>
+						<rdg n="5" type="om" wit="#C"/>
+					</app> 
+					<app xml:id="app112">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #Y #Z">land</rdg>
+						<rdg n="2" wit="#V">lad</rdg>
+						<rdg n="3" type="om" wit="#C"/>
+					</app></s>
+        <s n="9">
+					<app xml:id="app113">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">then the</rdg>
+						<rdg n="2" type="om" wit="#C"/>
+					</app> 
+					<app xml:id="app114">
+						<rdg n="1" wit="#A #B #K #L #M #P #R #T #V #Y #Z">scholar</rdg>
+						<rdg n="2" wit="#E #F #J">scholer</rdg>
+						<rdg n="3" wit="#U">scholor</rdg>
+						<rdg n="4" wit="#Q">schools</rdg>
+						<rdg n="5" wit="#N">xlider</rdg>
+						<rdg n="6" type="om" wit="#C"/>
+					</app> 
+					<app xml:id="app115">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">we are</rdg>
+						<rdg n="2" type="om" wit="#C"/>
+					</app> 
+					<app xml:id="app116">
+						<rdg n="1" wit="#A #B #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">speaking</rdg>
+						<rdg n="2" wit="#E">spearing</rdg>
+						<rdg n="3" type="om" wit="#C"/>
+					</app> 
+					<app xml:id="app117">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">of a</rdg>
+						<rdg n="2" type="om" wit="#C"/>
+					</app> 
+					<app xml:id="app118">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #R #T #U #V #Y #Z">neglecter</rdg>
+						<rdg n="2" wit="#N">neglector rathex</rdg>
+						<rdg n="3" wit="#Q">neglected</rdg>
+					</app> 
+					<app xml:id="app119">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">rather</rdg>
+						<rdg n="2" type="om" wit="#N"/>
+					</app> 
+          than 
+					<app xml:id="app120">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">an</rdg>
+						<rdg n="2" wit="#Y">a</rdg>
+						<rdg n="3" type="om" wit="#B"/>
+					</app> 
+					<app xml:id="app121">
+						<rdg n="1" wit="#A #E #F #J #M #T #U">inspecter</rdg>
+						<rdg n="2" wit="#B #C #L #N #P #Q #R #V #Y #Z">inspector</rdg>
+						<rdg n="3" wit="#K">inpector</rdg>
+					</app> 
+					<app xml:id="app122">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">of</rdg>
+						<rdg n="2" wit="#C">by</rdg>
+					</app> 
+          books will 
+					<app xml:id="app123">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y">stuff</rdg>
+						<rdg n="2" wit="#Q">staff</rdg>
+						<rdg n="3" wit="#Z">fill</rdg>
+					</app> 
+          his 
+					<app xml:id="app124">
+						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">volume</rdg>
+						<rdg n="2" wit="#A #M">volumn</rdg>
+					</app> 
+          <!-- JJM: The next few variants produce a nearly even split in the tradition! 
+          In B, C, K, P, R, T, U, V, Y, and Z, the sequence has four items in two symmetric phrases: "with violets and primroses, with roses and quatrefoil".
+          In A, E, F, J, L, M, N, and Q, the sequence has three items in two asymmetric phrases: "with violets, with roses and quatrefoil".
+          The former choice seems more suitable, as it is not obvious why the author would think that violets are important enough to stand on their own as the first thing he mentions.
+          The phrase "and primroses" could have been lost by a skip of the eye from the "s" of violets to the "s" of "primroses", 
+          or it could have been removed deliberately because an emendator thought it was unnecessary when the text already has "roses", a simpler word that is almost the same.
+          In the opposite direction, someone could have added "and primroses" to the first half to balance the two phrases, and it could easily have been based on "roses" -->
+          with violets 
+					<app xml:id="app125">
+						<rdg n="1" wit="#B #C #K #P #R #T #U #V #Y #Z">and</rdg>
+						<rdg n="2" type="om" wit="#A #E #F #J #L #M #N #Q"/>
+					</app> 
+					<app xml:id="app126">
+						<rdg n="1" wit="#B #C #K #P #T #U #V #Y #Z">primroses</rdg>
+						<rdg n="2" wit="#R">prinroses</rdg>
+						<rdg n="3" type="om" wit="#A #E #F #J #L #M #N #Q"/>
+					</app> 
+          with 
+					<app xml:id="app127">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">roses</rdg>
+						<rdg n="2" wit="#M">voses</rdg>
+					</app> 
+          and 
+		  			<!-- JJM: Archaic spellings of the word "quatrefoil" include "quarterfoil" and "quaterfoil."
+					Transcriptionally, modernization to the spelling "quatrefoil" is more likely than the adoption of an archaizing spelling. -->
+					<app xml:id="app128">
+						<rdg n="1" wit="#A">quartrefoil</rdg>
+						<rdg n="2" wit="#M">guartrefoil</rdg>
+						<rdg n="3" wit="#C #E #F #J #K #L #P #T #U #V #Y">quatrefoil</rdg>
+						<rdg n="4" wit="#B">guatrefoil</rdg>
+						<rdg n="5" wit="#Z">quatre foil</rdg>
+						<rdg n="6" wit="#N">quatrefoel</rdg>
+						<rdg n="7" wit="#R">greatrefoil</rdg>
+						<rdg n="8" wit="#Q">quaterfoil</rdg>
+					</app>
+        </s>
+        <app xml:id="app_s10a" type="sentence">
+          <rdg n="1" wit="#A #B #C #E #F #J #K #M #P #R #T #U #V #Y #Z">sentence 10a</rdg>
+          <rdg n="2" type="om" wit="#L #N #Q"/><!-- JJM: This is probably the result of a skip of the eye from one "then he will" to the next -->
+        </app>
+        <s n="10a">
+					<app xml:id="app129">
+						<rdg n="1" wit="#B #C #E #F #J #K #P #R #T #U #V #Y #Z">then</rdg>
+						<rdg n="2" wit="#A #M">the</rdg>
+					</app> 
+          he will use his 
+					<app xml:id="app130">
+						<rdg n="1" wit="#A #B #C #F #J #K #M #P #R #T #U #V #Y #Z">wet</rdg>
+						<rdg n="2" wit="#E">wit</rdg>
+					</app> 
+					<app xml:id="app131">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #R #U #V #Y #Z">and</rdg>
+						<rdg n="2" wit="#T">cend</rdg>
+					</app> 
+					<app xml:id="app132">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #R #T #U #Y #Z">perspiring</rdg>
+						<rdg n="2" wit="#V">sweaty</rdg>
+					</app> 
+          hands to turn over the volumes
+        </s>
+        <s n="10b">
+          then he will thump the white 
+					<app xml:id="app133">
+						<rdg n="1" wit="#A #B #C #K #L #M #P #Q #R #T #U #Y #Z">vellum</rdg>
+						<rdg n="2" wit="#N">welling</rdg>
+						<rdg n="3" wit="#V">vellin</rdg>
+						<rdg n="4" wit="#E #F #J">parchment</rdg>
+					</app> 
+          with gloves 
+					<app xml:id="app134">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">covered</rdg>
+						<rdg n="2" type="om" wit="#C"/>
+					</app> 
+          with 
+					<app xml:id="app135">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #T #V #Y #Z">all</rdg>
+						<rdg n="2" wit="#Q">of</rdg>
+						<rdg n="3" type="om" wit="#B #R #U"/>
+					</app> 
+					<app xml:id="app136">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #T #V #Y #Z">kinds</rdg>
+						<rdg n="2" type="om" wit="#B #R #U"/>
+					</app> 
+					<app xml:id="app137">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #V #Y #Z">of</rdg>
+						<rdg n="2" type="om" wit="#U"/>
+					</app> 
+					<app xml:id="app138">
+						<rdg n="1" wit="#A #B #C #F #K #M #P #Q #R #T #U #V #Y #Z">dust</rdg>
+						<rdg n="2" wit="#E #J #L">dirst</rdg>
+						<rdg n="3" wit="#N">direst</rdg>
+					</app> 
+          and with his 
+					<app xml:id="app139">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">finger</rdg>
+						<rdg n="2" wit="#Q">fingers</rdg>
+					</app> 
+					<app xml:id="app140">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #R #T #U #Y #Z">clad</rdg>
+						<rdg n="2" wit="#L #N #Q">lad</rdg>
+						<rdg n="3" type="om" wit="#V"/>
+					</app> 
+					<app xml:id="app141">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">in</rdg>
+						<rdg n="2" wit="#Q">on</rdg>
+					</app> 
+					<app xml:id="app142">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">long used</rdg>
+						<rdg n="2" wit="#C">old</rdg>
+					</app> 
+					<app xml:id="app143">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #Y #Z">leather</rdg>
+						<rdg n="2" wit="#N">batter</rdg>
+						<rdg n="3" wit="#V">leatter</rdg>
+					</app> 
+          will 
+					<app xml:id="app144">
+						<rdg n="1" wit="#A #C #F #J #K #M #P #T #V #Y #Z">hunt</rdg>
+						<rdg n="2" wit="#B #E #L #U">hurt</rdg>
+						<rdg n="3" wit="#N #Q">wet</rdg>
+						<rdg n="4" wit="#R">hort hust</rdg>
+					</app> 
+          line by 
+					<app xml:id="app145">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #Q #R #T #U #V #Y #Z">line</rdg>
+						<rdg n="2" wit="#L #N">live</rdg>
+					</app> 
+          through the 
+					<app xml:id="app146">
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #Q #R #T #U #V #Y #Z">page</rdg>
+						<rdg n="2" wit="#C #P">book</rdg>
+					</app>
+        </s>
+        <s n="10c">
+          then at 
+					<app xml:id="app147">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #N #P #Q #R #T #U #V #Y #Z">the</rdg>
+						<rdg n="2" wit="#L">te</rdg>
+					</app> 
+					<!-- JJM: Assuming that the author is describing the scholar's overreaction to a bug bite
+					(which itself seems to be his way of evoking the change from spring to summer),
+					"sting" seems more appropriate than "string" here.
+					Transcriptionally, "string" could have arisen as an absentminded replacement, 
+					though a correction of "string" to "sting" based on the context would also be common. 
+					Alternatively, there could have been a primitive error from an original "spring" to "string", 
+					which was subsequently corrected to "sting." -->
+					<app xml:id="app148">
+						<rdg n="1" type="conj" wit="">spring</rdg>
+						<rdg n="2" wit="#A #C #M #U">string</rdg>
+						<rdg n="3" wit="#B #E #F #J #K #L #N #P #Q #R #T #V #Y #Z">sting</rdg>
+					</app> 
+          of the 
+					<app xml:id="app149">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">biting</rdg>
+						<rdg n="2" wit="#N">beting</rdg>
+					</app> 
+					<!-- JJM: "flee" and "fle" are archaic spellings of "flea"; the reading of Y is probably a modernization. -->
+					<app xml:id="app150">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">flee</rdg>
+						<rdg n="2" wit="#Y">flea</rdg>
+					</app> 
+          the 
+					<app xml:id="app151">
+						<rdg n="1" wit="#A #B #C #E #F #J #L #M #N #P #R #U #Y #Z">sacred</rdg>
+						<rdg n="2" wit="#K #T #V">holy</rdg>
+						<rdg n="3" wit="#Q">saored</rdg>
+					</app> 
+          book 
+					<app xml:id="app152">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #V #Y #Z">is</rdg>
+						<rdg n="2" wit="#B #U">to</rdg>
+					</app> 
+					<app xml:id="app153">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #R #T #U #V #Y #Z">flung</rdg>
+						<rdg n="2" wit="#L #N #Q">fling</rdg>
+					</app> 
+					<app xml:id="app154">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">aside</rdg>
+						<rdg n="2" wit="#M">asid</rdg>
+					</app> 
+					<app xml:id="app155">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #Y #Z">and</rdg>
+						<rdg n="2" wit="#V">ad</rdg>
+					</app> 
+          is 
+					<app xml:id="app156">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">hardly shut</rdg>
+						<rdg n="2" wit="#Q">heavily sluit</rdg>
+					</app> 
+          for 
+		  			<!-- JJM: How long is the book left open? 
+					Intrinsically, "for another month" seems more likely than "for another year," 
+					because students are not out of school for a full year. 
+					Transcriptionally, a scribe might have replaced "month" with "year"
+					because they thought that a longer period of time would be required for the book to become so dusty.
+					Meanwhile, the nonsensical reading "mouth" likely arose from a graphical confusion of "n" for "u." -->
+					<app xml:id="app157">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #R #T #U #V #Y #Z">another</rdg>
+						<rdg n="2" wit="#N #Q">and</rdg>
+					</app> 
+					<app xml:id="app158">
+						<rdg n="1" wit="#C #F #P #Y">month</rdg>
+						<rdg n="2" wit="#B #K #R #T #U #V #Z">year</rdg>
+						<rdg n="3" wit="#N">her</rdg>
+						<rdg n="4" wit="#Q">toe</rdg>
+						<rdg n="5" type="om" wit="#A #E #J #L #M"/>
+					</app> 
+					<app xml:id="app159">
+						<rdg n="1" type="om" wit="#B #C #F #K #P #R #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#A #E #J #L #M #N #Q">mouth</rdg>
+					</app> 
+          until it is 
+					<app xml:id="app160">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #V #Y #Z">so</rdg>
+						<rdg n="2" wit="#B #U">to</rdg>
+					</app> 
+					<app xml:id="app161">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">full of</rdg>
+						<rdg n="2" wit="#B">fell off</rdg>
+					</app> 
+					<app xml:id="app162">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Z">the</rdg>
+						<rdg n="2" wit="#Q">dirt</rdg>
+						<rdg n="3" type="om" wit="#Y"/>
+					</app> 
+					<app xml:id="app163">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">dust</rdg>
+						<rdg n="2" type="om" wit="#Q"/>
+					</app> 
+          that 
+					<app xml:id="app164">
+						<rdg n="1" type="om" wit="#A #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#B">too</rdg>
+						<rdg n="3" wit="#M">had</rdg>
+					</app> 
+					<app xml:id="app165">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">has</rdg>
+						<rdg n="2" type="om" wit="#M"/>
+					</app> 
+          found its way 
+					<app xml:id="app166">
+						<rdg n="1" wit="#A #B #C #E #F #K #L #M #N #P #Q #R #T #U #V #Y #Z">within</rdg>
+						<rdg n="2" wit="#J">in</rdg>
+					</app> 
+          that 
+					<app xml:id="app167">
+						<rdg n="1" wit="#A #B #C #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">it</rdg>
+						<rdg n="2" wit="#E">is</rdg>
+					</app> 
+					<app xml:id="app168">
+						<rdg n="1" wit="#B #C #K #P #R #T #U #V #Y #Z">resists</rdg>
+						<rdg n="2" wit="#A #E #F #J #M #Q">resist</rdg>
+						<rdg n="3" wit="#L">resit</rdg>
+						<rdg n="4" wit="#N">reset</rdg>
+					</app> 
+					<app xml:id="app169">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">the</rdg>
+						<rdg n="2" wit="#Y">every</rdg>
+					</app> 
+					<!-- JJM: Intrinsically, "the effort to close it" make sense, while "the effect to close it" does not.
+					Transcriptionally, the nonsense reading could easily have arisen by a confusion of the sequences "or" for "ec" -->
+					<app xml:id="app170">
+						<rdg n="1" wit="#A #C #E #F #J #L #M #N #P #Q #Y">effort</rdg>
+						<rdg n="2" wit="#B #K #R #T #U #V #Z">effect</rdg>
+					</app> 
+          to close it
+        </s>
+      </p>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,4449 @@
+{
+ "source": "Joey McCollum, Text as Data 2026 lecture materials, CC BY 4.0. Final stemma transcribed from class-tradition-final-stemma.tex.",
+ "nodes": {
+  "Ω": {
+   "id": "Ω",
+   "tex": "origin",
+   "kind": "hypothetical",
+   "x": 0.0,
+   "y": 0.0,
+   "parent": null,
+   "children": [
+    "ω",
+    "λ"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "ω",
+    "α",
+    "κ",
+    "K",
+    "T",
+    "V",
+    "R",
+    "U",
+    "Z",
+    "β",
+    "γ",
+    "A",
+    "M",
+    "δ",
+    "L",
+    "N",
+    "Q",
+    "F",
+    "E",
+    "J",
+    "B",
+    "P",
+    "C",
+    "Y",
+    "λ"
+   ],
+   "ancestors": [],
+   "clade": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "P",
+    "Q",
+    "R",
+    "T",
+    "U",
+    "V",
+    "Y",
+    "Z"
+   ],
+   "gloss": "origin: the author's text",
+   "support": null
+  },
+  "ω": {
+   "id": "ω",
+   "tex": "archetype",
+   "kind": "hypothetical",
+   "x": 0.0,
+   "y": -2.0,
+   "parent": "Ω",
+   "children": [
+    "α",
+    "β"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "α",
+    "κ",
+    "K",
+    "T",
+    "V",
+    "R",
+    "U",
+    "Z",
+    "β",
+    "γ",
+    "A",
+    "M",
+    "δ",
+    "L",
+    "N",
+    "Q",
+    "F",
+    "E",
+    "J",
+    "B",
+    "P",
+    "C",
+    "Y"
+   ],
+   "ancestors": [
+    "Ω"
+   ],
+   "clade": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "P",
+    "Q",
+    "R",
+    "T",
+    "U",
+    "V",
+    "Y",
+    "Z"
+   ],
+   "gloss": "archetype: ancestor of every surviving copy",
+   "support": null
+  },
+  "α": {
+   "id": "α",
+   "tex": "KRTUVZ",
+   "kind": "hypothetical",
+   "x": -4.0,
+   "y": -4.0,
+   "parent": "ω",
+   "children": [
+    "κ",
+    "R",
+    "Z"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "κ",
+    "K",
+    "T",
+    "V",
+    "R",
+    "U",
+    "Z"
+   ],
+   "ancestors": [
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "K",
+    "R",
+    "T",
+    "U",
+    "V",
+    "Z"
+   ],
+   "gloss": "ancestor of K R T U V Z",
+   "support": 1.0
+  },
+  "κ": {
+   "id": "κ",
+   "tex": "KTV",
+   "kind": "hypothetical",
+   "x": -6.0,
+   "y": -6.0,
+   "parent": "α",
+   "children": [
+    "K",
+    "T"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "K",
+    "T",
+    "V"
+   ],
+   "ancestors": [
+    "α",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "K",
+    "T",
+    "V"
+   ],
+   "gloss": "ancestor of K T V",
+   "support": 0.95
+  },
+  "K": {
+   "id": "K",
+   "tex": "K",
+   "kind": "extant",
+   "x": -8.0,
+   "y": -8.0,
+   "parent": "κ",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "κ",
+    "α",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "K"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "T": {
+   "id": "T",
+   "tex": "T",
+   "kind": "extant",
+   "x": -6.0,
+   "y": -8.0,
+   "parent": "κ",
+   "children": [
+    "V"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "V"
+   ],
+   "ancestors": [
+    "κ",
+    "α",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "T",
+    "V"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "V": {
+   "id": "V",
+   "tex": "V",
+   "kind": "extant",
+   "x": -6.0,
+   "y": -10.0,
+   "parent": "T",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "T",
+    "κ",
+    "α",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "V"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "R": {
+   "id": "R",
+   "tex": "R",
+   "kind": "extant",
+   "x": -4.0,
+   "y": -6.0,
+   "parent": "α",
+   "children": [
+    "U"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "U"
+   ],
+   "ancestors": [
+    "α",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "R",
+    "U"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "U": {
+   "id": "U",
+   "tex": "U",
+   "kind": "extant",
+   "x": -4.0,
+   "y": -8.0,
+   "parent": "R",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "R",
+    "α",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "U"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "Z": {
+   "id": "Z",
+   "tex": "Z",
+   "kind": "extant",
+   "x": -2.0,
+   "y": -6.0,
+   "parent": "α",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "α",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "Z"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "β": {
+   "id": "β",
+   "tex": "ABCEFJLMNPQY",
+   "kind": "hypothetical",
+   "x": 4.0,
+   "y": -4.0,
+   "parent": "ω",
+   "children": [
+    "γ",
+    "P",
+    "Y"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "γ",
+    "A",
+    "M",
+    "δ",
+    "L",
+    "N",
+    "Q",
+    "F",
+    "E",
+    "J",
+    "B",
+    "P",
+    "C",
+    "Y"
+   ],
+   "ancestors": [
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F",
+    "J",
+    "L",
+    "M",
+    "N",
+    "P",
+    "Q",
+    "Y"
+   ],
+   "gloss": "ancestor of A B C E F J L M N P Q Y",
+   "support": null
+  },
+  "γ": {
+   "id": "γ",
+   "tex": "ABEFJLMNQ",
+   "kind": "hypothetical",
+   "x": 2.0,
+   "y": -6.0,
+   "parent": "β",
+   "children": [
+    "A",
+    "δ"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "A",
+    "M",
+    "δ",
+    "L",
+    "N",
+    "Q",
+    "F",
+    "E",
+    "J",
+    "B"
+   ],
+   "ancestors": [
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "A",
+    "B",
+    "E",
+    "F",
+    "J",
+    "L",
+    "M",
+    "N",
+    "Q"
+   ],
+   "gloss": "ancestor of A B E F J L M N Q",
+   "support": null
+  },
+  "A": {
+   "id": "A",
+   "tex": "A",
+   "kind": "extant",
+   "x": 0.0,
+   "y": -8.0,
+   "parent": "γ",
+   "children": [
+    "M"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "M"
+   ],
+   "ancestors": [
+    "γ",
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "A",
+    "M"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "M": {
+   "id": "M",
+   "tex": "M",
+   "kind": "extant",
+   "x": 0.0,
+   "y": -10.0,
+   "parent": "A",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "A",
+    "γ",
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "M"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "δ": {
+   "id": "δ",
+   "tex": "BEFJLNQ",
+   "kind": "hypothetical",
+   "x": 2.0,
+   "y": -8.0,
+   "parent": "γ",
+   "children": [
+    "L",
+    "F"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "L",
+    "N",
+    "Q",
+    "F",
+    "E",
+    "J",
+    "B"
+   ],
+   "ancestors": [
+    "γ",
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "B",
+    "E",
+    "F",
+    "J",
+    "L",
+    "N",
+    "Q"
+   ],
+   "gloss": "ancestor of B E F J L N Q",
+   "support": null
+  },
+  "L": {
+   "id": "L",
+   "tex": "L",
+   "kind": "extant",
+   "x": 2.0,
+   "y": -10.0,
+   "parent": "δ",
+   "children": [
+    "N",
+    "Q"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "N",
+    "Q"
+   ],
+   "ancestors": [
+    "δ",
+    "γ",
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "L",
+    "N",
+    "Q"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "N": {
+   "id": "N",
+   "tex": "N",
+   "kind": "extant",
+   "x": 0.0,
+   "y": -12.0,
+   "parent": "L",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "L",
+    "δ",
+    "γ",
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "N"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "Q": {
+   "id": "Q",
+   "tex": "Q",
+   "kind": "extant",
+   "x": 2.0,
+   "y": -12.0,
+   "parent": "L",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "L",
+    "δ",
+    "γ",
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "Q"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "F": {
+   "id": "F",
+   "tex": "F",
+   "kind": "extant",
+   "x": 4.0,
+   "y": -10.0,
+   "parent": "δ",
+   "children": [
+    "E",
+    "J",
+    "B"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "E",
+    "J",
+    "B"
+   ],
+   "ancestors": [
+    "δ",
+    "γ",
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "B",
+    "E",
+    "F",
+    "J"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "E": {
+   "id": "E",
+   "tex": "E",
+   "kind": "extant",
+   "x": 4.0,
+   "y": -12.0,
+   "parent": "F",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "F",
+    "δ",
+    "γ",
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "E"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "J": {
+   "id": "J",
+   "tex": "J",
+   "kind": "extant",
+   "x": 6.0,
+   "y": -12.0,
+   "parent": "F",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "F",
+    "δ",
+    "γ",
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "J"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "B": {
+   "id": "B",
+   "tex": "B",
+   "kind": "extant",
+   "x": 8.0,
+   "y": -12.0,
+   "parent": "F",
+   "children": [],
+   "extrastemmatic": [
+    "λ"
+   ],
+   "descendants": [],
+   "ancestors": [
+    "F",
+    "δ",
+    "γ",
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "B"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "P": {
+   "id": "P",
+   "tex": "P",
+   "kind": "extant",
+   "x": 4.0,
+   "y": -6.0,
+   "parent": "β",
+   "children": [
+    "C"
+   ],
+   "extrastemmatic": [],
+   "descendants": [
+    "C"
+   ],
+   "ancestors": [
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "C",
+    "P"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "C": {
+   "id": "C",
+   "tex": "C",
+   "kind": "extant",
+   "x": 4.0,
+   "y": -8.0,
+   "parent": "P",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "P",
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "C"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "Y": {
+   "id": "Y",
+   "tex": "Y",
+   "kind": "extant",
+   "x": 6.0,
+   "y": -6.0,
+   "parent": "β",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "β",
+    "ω",
+    "Ω"
+   ],
+   "clade": [
+    "Y"
+   ],
+   "gloss": null,
+   "support": null
+  },
+  "λ": {
+   "id": "λ",
+   "tex": "extrastemmatic_source",
+   "kind": "hypothetical",
+   "x": 8.0,
+   "y": -2.0,
+   "parent": "Ω",
+   "children": [],
+   "extrastemmatic": [],
+   "descendants": [],
+   "ancestors": [
+    "Ω"
+   ],
+   "clade": [],
+   "gloss": "extrastemmatic source (lost; the dashed link to B)",
+   "support": null
+  }
+ },
+ "edges": [
+  {
+   "from": "Ω",
+   "to": "ω",
+   "type": "descent"
+  },
+  {
+   "from": "ω",
+   "to": "α",
+   "type": "descent"
+  },
+  {
+   "from": "α",
+   "to": "κ",
+   "type": "descent"
+  },
+  {
+   "from": "κ",
+   "to": "K",
+   "type": "descent"
+  },
+  {
+   "from": "κ",
+   "to": "T",
+   "type": "descent"
+  },
+  {
+   "from": "T",
+   "to": "V",
+   "type": "descent"
+  },
+  {
+   "from": "α",
+   "to": "R",
+   "type": "descent"
+  },
+  {
+   "from": "R",
+   "to": "U",
+   "type": "descent"
+  },
+  {
+   "from": "α",
+   "to": "Z",
+   "type": "descent"
+  },
+  {
+   "from": "ω",
+   "to": "β",
+   "type": "descent"
+  },
+  {
+   "from": "β",
+   "to": "γ",
+   "type": "descent"
+  },
+  {
+   "from": "γ",
+   "to": "A",
+   "type": "descent"
+  },
+  {
+   "from": "A",
+   "to": "M",
+   "type": "descent"
+  },
+  {
+   "from": "γ",
+   "to": "δ",
+   "type": "descent"
+  },
+  {
+   "from": "δ",
+   "to": "L",
+   "type": "descent"
+  },
+  {
+   "from": "L",
+   "to": "N",
+   "type": "descent"
+  },
+  {
+   "from": "L",
+   "to": "Q",
+   "type": "descent"
+  },
+  {
+   "from": "δ",
+   "to": "F",
+   "type": "descent"
+  },
+  {
+   "from": "F",
+   "to": "E",
+   "type": "descent"
+  },
+  {
+   "from": "F",
+   "to": "J",
+   "type": "descent"
+  },
+  {
+   "from": "F",
+   "to": "B",
+   "type": "descent"
+  },
+  {
+   "from": "β",
+   "to": "P",
+   "type": "descent"
+  },
+  {
+   "from": "P",
+   "to": "C",
+   "type": "descent"
+  },
+  {
+   "from": "β",
+   "to": "Y",
+   "type": "descent"
+  },
+  {
+   "from": "Ω",
+   "to": "λ",
+   "type": "descent"
+  },
+  {
+   "from": "λ",
+   "to": "B",
+   "type": "contamination"
+  }
+ ],
+ "software_match": {
+  "ω": "[12]",
+  "α": "[6]",
+  "κ": "[7]",
+  "β": "[17]",
+  "γ": "[14]"
+ },
+ "software_clades": {
+  "[12]": [
+   "A",
+   "B",
+   "C",
+   "E",
+   "F",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "P",
+   "Q",
+   "R",
+   "T",
+   "U",
+   "V",
+   "Y",
+   "Z"
+  ],
+  "[6]": [
+   "K",
+   "R",
+   "T",
+   "U",
+   "V",
+   "Z"
+  ],
+  "[4]": [
+   "K",
+   "T",
+   "V",
+   "Z"
+  ],
+  "[7]": [
+   "K",
+   "T",
+   "V"
+  ],
+  "[9]": [
+   "K",
+   "T"
+  ],
+  "[15]": [
+   "R",
+   "U"
+  ],
+  "[17]": [
+   "A",
+   "B",
+   "C",
+   "E",
+   "F",
+   "J",
+   "L",
+   "M",
+   "N",
+   "P",
+   "Q",
+   "Y"
+  ],
+  "[2]": [
+   "C",
+   "P"
+  ],
+  "[14]": [
+   "A",
+   "B",
+   "E",
+   "F",
+   "J",
+   "L",
+   "M",
+   "N",
+   "Q"
+  ],
+  "[8]": [
+   "L",
+   "N",
+   "Q"
+  ],
+  "[3]": [
+   "N",
+   "Q"
+  ],
+  "[11]": [
+   "A",
+   "B",
+   "E",
+   "F",
+   "J",
+   "M"
+  ],
+  "[1]": [
+   "B",
+   "E",
+   "F",
+   "J"
+  ],
+  "[5]": [
+   "E",
+   "F",
+   "J"
+  ],
+  "[10]": [
+   "E",
+   "J"
+  ],
+  "[13]": [
+   "A",
+   "M"
+  ]
+ },
+ "newick_weighted_unrooted": "('Y':33, (('A':11, 'M':19):38, (('B':104, ('F':0, ('E':12, 'J':12):3):13):22, ('L':10, ('N':40, 'Q':49):14):14):1):26, ('C':37, 'P':6):40, (('R':10, 'U':33):13, ('Z':27, ('V':15, ('K':8, 'T':1):6):21):1):43):0;",
+ "node_readings": {
+  "ω": {
+   "app-incipit-1": {
+    "t": "O",
+    "src": "software"
+   },
+   "app-incipit-2": {
+    "t": "Richard de Bury",
+    "src": "software"
+   },
+   "app-incipit-3": {
+    "t": "Philobiblon",
+    "src": "software"
+   },
+   "app-incipit-4": {
+    "t": "ch XVII",
+    "src": "software"
+   },
+   "app-incipit-5": {
+    "t": "trans",
+    "src": "software"
+   },
+   "app-incipit-6": {
+    "t": "E C Thomas",
+    "src": "software"
+   },
+   "app-incipit-7": {
+    "t": "1881",
+    "src": "software"
+   },
+   "app1": {
+    "t": "some",
+    "src": "software"
+   },
+   "app2": {
+    "t": "youth",
+    "src": "software"
+   },
+   "app3": {
+    "t": "lazily",
+    "src": "software"
+   },
+   "app4": {
+    "t": "lounging",
+    "src": "software"
+   },
+   "app5": {
+    "t": "studies",
+    "src": "software"
+   },
+   "app6": {
+    "t": "the winter s",
+    "src": "software"
+   },
+   "app7": {
+    "t": "frost",
+    "src": "software"
+   },
+   "app8-10": {
+    "t": "is sharp",
+    "src": "software"
+   },
+   "app11": {
+    "t": "his nose running",
+    "src": "software"
+   },
+   "app12": {
+    "t": "from the nipping cold",
+    "src": "software"
+   },
+   "app13": {
+    "t": "drips down",
+    "src": "software"
+   },
+   "app14": {
+    "t": "nor",
+    "src": "software"
+   },
+   "app14.5": {
+    "t": "does he think",
+    "src": "software"
+   },
+   "app15-16": {
+    "t": "of wiping it",
+    "src": "software"
+   },
+   "app17-19": {
+    "t": "with his pocket handkerchief",
+    "src": "software"
+   },
+   "app20-21": {
+    "t": "until",
+    "src": "software"
+   },
+   "app22": {
+    "t": "he has bedewed",
+    "src": "software"
+   },
+   "app23": {
+    "t": "the book",
+    "src": "software"
+   },
+   "app24": {
+    "t": "with the ugly moisture",
+    "src": "software"
+   },
+   "app25-26": {
+    "t": "before him no book",
+    "src": "software"
+   },
+   "app27-28": {
+    "t": "but a cobbler s apron",
+    "src": "software"
+   },
+   "app29": {
+    "t": "his nails",
+    "src": "software"
+   },
+   "app30-32": {
+    "t": "fetid filth",
+    "src": "software"
+   },
+   "app33-35": {
+    "t": "as black as yet",
+    "src": "software"
+   },
+   "app36-37": {
+    "t": "he marks",
+    "src": "software"
+   },
+   "app38": {
+    "t": "any",
+    "src": "software"
+   },
+   "app39": {
+    "t": "passage",
+    "src": "software"
+   },
+   "app40": {
+    "t": "him",
+    "src": "software"
+   },
+   "app41": {
+    "t": "–",
+    "src": "software"
+   },
+   "app42-43": {
+    "t": "he",
+    "src": "software"
+   },
+   "app44": {
+    "t": "distributes",
+    "src": "software"
+   },
+   "app45": {
+    "t": "a multitude",
+    "src": "software"
+   },
+   "app46": {
+    "t": "in different places",
+    "src": "software"
+   },
+   "app47-48": {
+    "t": "so that the halm",
+    "src": "software"
+   },
+   "app49-50": {
+    "t": "–",
+    "src": "software"
+   },
+   "app51-52": {
+    "t": "his memory",
+    "src": "derived"
+   },
+   "app53": {
+    "t": "these straws",
+    "src": "software"
+   },
+   "app54": {
+    "t": "the book",
+    "src": "software"
+   },
+   "app56": {
+    "t": "to digest them",
+    "src": "software"
+   },
+   "app57-59": {
+    "t": "and no one takes them out",
+    "src": "software"
+   },
+   "app60": {
+    "t": "first",
+    "src": "software"
+   },
+   "app61": {
+    "t": "distend",
+    "src": "software"
+   },
+   "app62": {
+    "t": "the",
+    "src": "software"
+   },
+   "app63": {
+    "t": "book",
+    "src": "software"
+   },
+   "app64-65": {
+    "t": "from its wanted closing",
+    "src": "software"
+   },
+   "app66-67": {
+    "t": "and at length",
+    "src": "software"
+   },
+   "app68": {
+    "t": "being carelessly abandoned",
+    "src": "software"
+   },
+   "app69-70": {
+    "t": "to oblivion",
+    "src": "software"
+   },
+   "app71-73": {
+    "t": "fruit or cheese",
+    "src": "software"
+   },
+   "app74": {
+    "t": "open",
+    "src": "software"
+   },
+   "app75": {
+    "t": "book",
+    "src": "software"
+   },
+   "app76": {
+    "t": "or",
+    "src": "software"
+   },
+   "app77": {
+    "t": "carry",
+    "src": "software"
+   },
+   "app78": {
+    "t": "a cup",
+    "src": "software"
+   },
+   "app79-80": {
+    "t": "to and from his mouth",
+    "src": "software"
+   },
+   "app81": {
+    "t": "he",
+    "src": "software"
+   },
+   "app82": {
+    "t": "no",
+    "src": "software"
+   },
+   "app83": {
+    "t": "books",
+    "src": "software"
+   },
+   "app84": {
+    "t": "fragments",
+    "src": "software"
+   },
+   "app85": {
+    "t": "aye",
+    "src": "software"
+   },
+   "app86": {
+    "t": "then",
+    "src": "software"
+   },
+   "app87": {
+    "t": "hastily",
+    "src": "software"
+   },
+   "app88": {
+    "t": "arms",
+    "src": "software"
+   },
+   "app89": {
+    "t": "he",
+    "src": "software"
+   },
+   "app90-91": {
+    "t": "leans forward on the book",
+    "src": "derived"
+   },
+   "app92": {
+    "t": "spell",
+    "src": "software"
+   },
+   "app92.5": {
+    "t": "of",
+    "src": "software"
+   },
+   "app93": {
+    "t": "a prolonged nap",
+    "src": "software"
+   },
+   "app94": {
+    "t": "and then",
+    "src": "software"
+   },
+   "app95-96": {
+    "t": "by way of mending",
+    "src": "derived"
+   },
+   "app97": {
+    "t": "the wrinkles",
+    "src": "software"
+   },
+   "app98-99": {
+    "t": "he folds back",
+    "src": "derived"
+   },
+   "app100": {
+    "t": "the margin",
+    "src": "software"
+   },
+   "app101-103": {
+    "t": "to the no small injury",
+    "src": "software"
+   },
+   "app104": {
+    "t": "of the book",
+    "src": "software"
+   },
+   "app105": {
+    "t": "now",
+    "src": "software"
+   },
+   "app107": {
+    "t": "over and gone",
+    "src": "software"
+   },
+   "app108": {
+    "t": "and the flowers",
+    "src": "software"
+   },
+   "app109": {
+    "t": "have appeared",
+    "src": "software"
+   },
+   "app110-112": {
+    "t": "in our land",
+    "src": "software"
+   },
+   "app113-114": {
+    "t": "then the scholar",
+    "src": "software"
+   },
+   "app115-116": {
+    "t": "we are speaking of",
+    "src": "software"
+   },
+   "app117-118": {
+    "t": "a neglecter",
+    "src": "software"
+   },
+   "app119-121": {
+    "t": "rather than an inspector",
+    "src": "software"
+   },
+   "app123": {
+    "t": "will stuff",
+    "src": "software"
+   },
+   "app124": {
+    "t": "his volume",
+    "src": "software"
+   },
+   "app125-126": {
+    "t": "and primroses",
+    "src": "software"
+   },
+   "app127": {
+    "t": "with roses",
+    "src": "software"
+   },
+   "app128": {
+    "t": "and quatrefoil",
+    "src": "software"
+   },
+   "app129": {
+    "t": "then he will use",
+    "src": "software"
+   },
+   "app130-132": {
+    "t": "his wet and perspiring hands to turn over the volumes",
+    "src": "software"
+   },
+   "app133": {
+    "t": "vellum",
+    "src": "software"
+   },
+   "app134": {
+    "t": "covered",
+    "src": "software"
+   },
+   "app139": {
+    "t": "finger",
+    "src": "software"
+   },
+   "app140": {
+    "t": "clad",
+    "src": "software"
+   },
+   "app141": {
+    "t": "in",
+    "src": "software"
+   },
+   "app142": {
+    "t": "long used",
+    "src": "software"
+   },
+   "app143": {
+    "t": "leather",
+    "src": "software"
+   },
+   "app144": {
+    "t": "will hunt",
+    "src": "software"
+   },
+   "app145": {
+    "t": "line by line",
+    "src": "software"
+   },
+   "app146": {
+    "t": "through the page",
+    "src": "software"
+   },
+   "app147": {
+    "t": "the",
+    "src": "software"
+   },
+   "app148": {
+    "t": "sting",
+    "src": "software"
+   },
+   "app149": {
+    "t": "biting",
+    "src": "software"
+   },
+   "app150": {
+    "t": "flee",
+    "src": "software"
+   },
+   "app151": {
+    "t": "the sacred book",
+    "src": "software"
+   },
+   "app152": {
+    "t": "is",
+    "src": "software"
+   },
+   "app153": {
+    "t": "flung",
+    "src": "software"
+   },
+   "app154": {
+    "t": "aside",
+    "src": "software"
+   },
+   "app155": {
+    "t": "and",
+    "src": "software"
+   },
+   "app156": {
+    "t": "hardly shut",
+    "src": "software"
+   },
+   "app157-159": {
+    "t": "for another month",
+    "src": "software"
+   },
+   "app160": {
+    "t": "so",
+    "src": "software"
+   },
+   "app161": {
+    "t": "full",
+    "src": "software"
+   },
+   "app162-163": {
+    "t": "of the dust",
+    "src": "software"
+   },
+   "app164": {
+    "t": "–",
+    "src": "software"
+   },
+   "app165-166": {
+    "t": "has found its way within",
+    "src": "software"
+   },
+   "app168": {
+    "t": "resists",
+    "src": "software"
+   },
+   "app169": {
+    "t": "the",
+    "src": "software"
+   },
+   "app170": {
+    "t": "effect",
+    "src": "software"
+   }
+  },
+  "α": {
+   "app-incipit-1": {
+    "t": "–",
+    "src": "software"
+   },
+   "app-incipit-2": {
+    "t": "Richard de Bury",
+    "src": "software"
+   },
+   "app-incipit-3": {
+    "t": "Philobiblon",
+    "src": "software"
+   },
+   "app-incipit-4": {
+    "t": "ch XVII",
+    "src": "software"
+   },
+   "app-incipit-5": {
+    "t": "trans",
+    "src": "software"
+   },
+   "app-incipit-6": {
+    "t": "E C Thomas",
+    "src": "software"
+   },
+   "app-incipit-7": {
+    "t": "1881",
+    "src": "software"
+   },
+   "app1": {
+    "t": "some",
+    "src": "software"
+   },
+   "app2": {
+    "t": "youth",
+    "src": "software"
+   },
+   "app3": {
+    "t": "lazily",
+    "src": "software"
+   },
+   "app4": {
+    "t": "lounging",
+    "src": "software"
+   },
+   "app5": {
+    "t": "studies",
+    "src": "software"
+   },
+   "app6": {
+    "t": "the winter s",
+    "src": "software"
+   },
+   "app7": {
+    "t": "cold",
+    "src": "software"
+   },
+   "app8-10": {
+    "t": "is sharp",
+    "src": "software"
+   },
+   "app11": {
+    "t": "his nose running",
+    "src": "software"
+   },
+   "app12": {
+    "t": "from the nipping cold",
+    "src": "software"
+   },
+   "app13": {
+    "t": "drips down",
+    "src": "software"
+   },
+   "app14": {
+    "t": "nor",
+    "src": "software"
+   },
+   "app14.5": {
+    "t": "does he think",
+    "src": "software"
+   },
+   "app15-16": {
+    "t": "of wiping it",
+    "src": "software"
+   },
+   "app17-19": {
+    "t": "with his pocket handkerchief",
+    "src": "software"
+   },
+   "app20-21": {
+    "t": "until",
+    "src": "software"
+   },
+   "app22": {
+    "t": "he has bedewed",
+    "src": "software"
+   },
+   "app23": {
+    "t": "the book",
+    "src": "software"
+   },
+   "app24": {
+    "t": "with the ugly moisture",
+    "src": "software"
+   },
+   "app25-26": {
+    "t": "before him no book",
+    "src": "software"
+   },
+   "app27-28": {
+    "t": "but a cobbler s apron",
+    "src": "software"
+   },
+   "app29": {
+    "t": "his nails",
+    "src": "software"
+   },
+   "app30-32": {
+    "t": "fetid filth",
+    "src": "software"
+   },
+   "app33-35": {
+    "t": "as black as yet",
+    "src": "software"
+   },
+   "app36-37": {
+    "t": "he marks",
+    "src": "software"
+   },
+   "app38": {
+    "t": "any",
+    "src": "software"
+   },
+   "app39": {
+    "t": "passage",
+    "src": "software"
+   },
+   "app40": {
+    "t": "him",
+    "src": "software"
+   },
+   "app41": {
+    "t": "–",
+    "src": "software"
+   },
+   "app42-43": {
+    "t": "he",
+    "src": "software"
+   },
+   "app44": {
+    "t": "distributes",
+    "src": "software"
+   },
+   "app45": {
+    "t": "a multitude",
+    "src": "software"
+   },
+   "app46": {
+    "t": "in different places",
+    "src": "software"
+   },
+   "app47-48": {
+    "t": "so that the halm",
+    "src": "software"
+   },
+   "app49-50": {
+    "t": "that is the straw",
+    "src": "software"
+   },
+   "app51-52": {
+    "t": "his memory",
+    "src": "derived"
+   },
+   "app53": {
+    "t": "these straws",
+    "src": "software"
+   },
+   "app54": {
+    "t": "the book",
+    "src": "software"
+   },
+   "app56": {
+    "t": "to digest them",
+    "src": "software"
+   },
+   "app57-59": {
+    "t": "and no one takes them out",
+    "src": "software"
+   },
+   "app60": {
+    "t": "finst",
+    "src": "software"
+   },
+   "app61": {
+    "t": "distend",
+    "src": "software"
+   },
+   "app62": {
+    "t": "the",
+    "src": "software"
+   },
+   "app63": {
+    "t": "book",
+    "src": "software"
+   },
+   "app64-65": {
+    "t": "from its wanted closing",
+    "src": "software"
+   },
+   "app66-67": {
+    "t": "and at length",
+    "src": "software"
+   },
+   "app68": {
+    "t": "being carelessly abandoned",
+    "src": "software"
+   },
+   "app69-70": {
+    "t": "to oblivion",
+    "src": "software"
+   },
+   "app71-73": {
+    "t": "fruit or cheese",
+    "src": "software"
+   },
+   "app74": {
+    "t": "open",
+    "src": "software"
+   },
+   "app75": {
+    "t": "book",
+    "src": "software"
+   },
+   "app76": {
+    "t": "or",
+    "src": "software"
+   },
+   "app77": {
+    "t": "carry",
+    "src": "software"
+   },
+   "app78": {
+    "t": "a cup",
+    "src": "software"
+   },
+   "app79-80": {
+    "t": "to and from his mouth",
+    "src": "software"
+   },
+   "app81": {
+    "t": "he",
+    "src": "software"
+   },
+   "app82": {
+    "t": "no",
+    "src": "software"
+   },
+   "app83": {
+    "t": "books",
+    "src": "software"
+   },
+   "app84": {
+    "t": "fragments",
+    "src": "software"
+   },
+   "app85": {
+    "t": "aye",
+    "src": "software"
+   },
+   "app86": {
+    "t": "then",
+    "src": "software"
+   },
+   "app87": {
+    "t": "hastily",
+    "src": "software"
+   },
+   "app88": {
+    "t": "arms",
+    "src": "software"
+   },
+   "app89": {
+    "t": "he",
+    "src": "software"
+   },
+   "app90-91": {
+    "t": "leans forward on the book",
+    "src": "derived"
+   },
+   "app92": {
+    "t": "spell",
+    "src": "software"
+   },
+   "app92.5": {
+    "t": "of",
+    "src": "software"
+   },
+   "app93": {
+    "t": "a prolonged nap",
+    "src": "software"
+   },
+   "app94": {
+    "t": "and then",
+    "src": "software"
+   },
+   "app95-96": {
+    "t": "by way of mending",
+    "src": "derived"
+   },
+   "app97": {
+    "t": "the wrinkles",
+    "src": "software"
+   },
+   "app98-99": {
+    "t": "he folds back",
+    "src": "derived"
+   },
+   "app100": {
+    "t": "the margin",
+    "src": "software"
+   },
+   "app101-103": {
+    "t": "to the no small injury",
+    "src": "software"
+   },
+   "app104": {
+    "t": "of the book",
+    "src": "software"
+   },
+   "app105": {
+    "t": "now",
+    "src": "software"
+   },
+   "app107": {
+    "t": "over and gone",
+    "src": "software"
+   },
+   "app108": {
+    "t": "and the flowers",
+    "src": "software"
+   },
+   "app109": {
+    "t": "have opened",
+    "src": "software"
+   },
+   "app110-112": {
+    "t": "in our land",
+    "src": "software"
+   },
+   "app113-114": {
+    "t": "then the scholar",
+    "src": "software"
+   },
+   "app115-116": {
+    "t": "we are speaking of",
+    "src": "software"
+   },
+   "app117-118": {
+    "t": "a neglecter",
+    "src": "software"
+   },
+   "app119-121": {
+    "t": "rather than an inspector",
+    "src": "software"
+   },
+   "app123": {
+    "t": "will stuff",
+    "src": "software"
+   },
+   "app124": {
+    "t": "his volume",
+    "src": "software"
+   },
+   "app125-126": {
+    "t": "and primroses",
+    "src": "software"
+   },
+   "app127": {
+    "t": "with roses",
+    "src": "software"
+   },
+   "app128": {
+    "t": "and quatrefoil",
+    "src": "software"
+   },
+   "app129": {
+    "t": "then he will use",
+    "src": "software"
+   },
+   "app130-132": {
+    "t": "his wet and perspiring hands to turn over the volumes",
+    "src": "software"
+   },
+   "app133": {
+    "t": "vellum",
+    "src": "software"
+   },
+   "app134": {
+    "t": "covered",
+    "src": "software"
+   },
+   "app139": {
+    "t": "finger",
+    "src": "software"
+   },
+   "app140": {
+    "t": "clad",
+    "src": "software"
+   },
+   "app141": {
+    "t": "in",
+    "src": "software"
+   },
+   "app142": {
+    "t": "long used",
+    "src": "software"
+   },
+   "app143": {
+    "t": "leather",
+    "src": "software"
+   },
+   "app144": {
+    "t": "will hunt",
+    "src": "software"
+   },
+   "app145": {
+    "t": "line by line",
+    "src": "software"
+   },
+   "app146": {
+    "t": "through the page",
+    "src": "software"
+   },
+   "app147": {
+    "t": "the",
+    "src": "software"
+   },
+   "app148": {
+    "t": "sting",
+    "src": "software"
+   },
+   "app149": {
+    "t": "biting",
+    "src": "software"
+   },
+   "app150": {
+    "t": "flee",
+    "src": "software"
+   },
+   "app151": {
+    "t": "the sacred book",
+    "src": "software"
+   },
+   "app152": {
+    "t": "is",
+    "src": "software"
+   },
+   "app153": {
+    "t": "flung",
+    "src": "software"
+   },
+   "app154": {
+    "t": "aside",
+    "src": "software"
+   },
+   "app155": {
+    "t": "and",
+    "src": "software"
+   },
+   "app156": {
+    "t": "hardly shut",
+    "src": "software"
+   },
+   "app157-159": {
+    "t": "for another year",
+    "src": "software"
+   },
+   "app160": {
+    "t": "so",
+    "src": "software"
+   },
+   "app161": {
+    "t": "full",
+    "src": "software"
+   },
+   "app162-163": {
+    "t": "of the dust",
+    "src": "software"
+   },
+   "app164": {
+    "t": "–",
+    "src": "software"
+   },
+   "app165-166": {
+    "t": "has found its way within",
+    "src": "software"
+   },
+   "app168": {
+    "t": "resists",
+    "src": "software"
+   },
+   "app169": {
+    "t": "the",
+    "src": "software"
+   },
+   "app170": {
+    "t": "effect",
+    "src": "software"
+   }
+  },
+  "κ": {
+   "app-incipit-1": {
+    "t": "–",
+    "src": "software"
+   },
+   "app-incipit-2": {
+    "t": "Richard de Bury",
+    "src": "software"
+   },
+   "app-incipit-3": {
+    "t": "Philobiblon",
+    "src": "software"
+   },
+   "app-incipit-4": {
+    "t": "ch XVII",
+    "src": "software"
+   },
+   "app-incipit-5": {
+    "t": "trans",
+    "src": "software"
+   },
+   "app-incipit-6": {
+    "t": "E C Thomas",
+    "src": "software"
+   },
+   "app-incipit-7": {
+    "t": "1881",
+    "src": "software"
+   },
+   "app1": {
+    "t": "some",
+    "src": "software"
+   },
+   "app2": {
+    "t": "youth",
+    "src": "software"
+   },
+   "app3": {
+    "t": "lazily",
+    "src": "software"
+   },
+   "app4": {
+    "t": "lounging",
+    "src": "software"
+   },
+   "app5": {
+    "t": "studies",
+    "src": "software"
+   },
+   "app6": {
+    "t": "the winter s",
+    "src": "software"
+   },
+   "app7": {
+    "t": "cold",
+    "src": "software"
+   },
+   "app8-10": {
+    "t": "is sharp",
+    "src": "software"
+   },
+   "app11": {
+    "t": "his nose running",
+    "src": "software"
+   },
+   "app12": {
+    "t": "from the nipping cold",
+    "src": "software"
+   },
+   "app13": {
+    "t": "drips down",
+    "src": "software"
+   },
+   "app14": {
+    "t": "nor",
+    "src": "software"
+   },
+   "app14.5": {
+    "t": "does he think",
+    "src": "software"
+   },
+   "app15-16": {
+    "t": "of wiping it",
+    "src": "software"
+   },
+   "app17-19": {
+    "t": "with his pocket handkerchief",
+    "src": "software"
+   },
+   "app20-21": {
+    "t": "until",
+    "src": "software"
+   },
+   "app22": {
+    "t": "he has bedewed",
+    "src": "software"
+   },
+   "app23": {
+    "t": "the page",
+    "src": "software"
+   },
+   "app24": {
+    "t": "with the ugly moisture",
+    "src": "software"
+   },
+   "app25-26": {
+    "t": "before him no book",
+    "src": "software"
+   },
+   "app27-28": {
+    "t": "but a cobbler s apron",
+    "src": "software"
+   },
+   "app29": {
+    "t": "his nails",
+    "src": "software"
+   },
+   "app30-32": {
+    "t": "fetid filth",
+    "src": "software"
+   },
+   "app33-35": {
+    "t": "as black as yet",
+    "src": "software"
+   },
+   "app36-37": {
+    "t": "he marks",
+    "src": "software"
+   },
+   "app38": {
+    "t": "any",
+    "src": "software"
+   },
+   "app39": {
+    "t": "passage",
+    "src": "software"
+   },
+   "app40": {
+    "t": "him",
+    "src": "software"
+   },
+   "app41": {
+    "t": "–",
+    "src": "software"
+   },
+   "app42-43": {
+    "t": "he",
+    "src": "software"
+   },
+   "app44": {
+    "t": "distributes",
+    "src": "software"
+   },
+   "app45": {
+    "t": "a multitude",
+    "src": "software"
+   },
+   "app46": {
+    "t": "in different places",
+    "src": "software"
+   },
+   "app47-48": {
+    "t": "so that the halm",
+    "src": "software"
+   },
+   "app49-50": {
+    "t": "that is the straw",
+    "src": "software"
+   },
+   "app51-52": {
+    "t": "his memory",
+    "src": "derived"
+   },
+   "app53": {
+    "t": "these straws",
+    "src": "software"
+   },
+   "app54": {
+    "t": "the book",
+    "src": "software"
+   },
+   "app56": {
+    "t": "to digest them",
+    "src": "software"
+   },
+   "app57-59": {
+    "t": "and no one takes them out",
+    "src": "software"
+   },
+   "app60": {
+    "t": "finst",
+    "src": "software"
+   },
+   "app61": {
+    "t": "distend",
+    "src": "software"
+   },
+   "app62": {
+    "t": "the",
+    "src": "software"
+   },
+   "app63": {
+    "t": "book",
+    "src": "software"
+   },
+   "app64-65": {
+    "t": "from its wanted closing",
+    "src": "software"
+   },
+   "app66-67": {
+    "t": "and at length",
+    "src": "software"
+   },
+   "app68": {
+    "t": "being conelessly abandoned",
+    "src": "software"
+   },
+   "app69-70": {
+    "t": "to oblivion",
+    "src": "software"
+   },
+   "app71-73": {
+    "t": "fruit or cheese",
+    "src": "software"
+   },
+   "app74": {
+    "t": "open",
+    "src": "software"
+   },
+   "app75": {
+    "t": "book",
+    "src": "software"
+   },
+   "app76": {
+    "t": "or",
+    "src": "software"
+   },
+   "app77": {
+    "t": "carry",
+    "src": "software"
+   },
+   "app78": {
+    "t": "a cup",
+    "src": "software"
+   },
+   "app79-80": {
+    "t": "to and from his mouth",
+    "src": "software"
+   },
+   "app81": {
+    "t": "he",
+    "src": "software"
+   },
+   "app82": {
+    "t": "no",
+    "src": "software"
+   },
+   "app83": {
+    "t": "books",
+    "src": "software"
+   },
+   "app84": {
+    "t": "fragments",
+    "src": "software"
+   },
+   "app85": {
+    "t": "aye",
+    "src": "software"
+   },
+   "app86": {
+    "t": "then",
+    "src": "software"
+   },
+   "app87": {
+    "t": "hastily",
+    "src": "software"
+   },
+   "app88": {
+    "t": "arms",
+    "src": "software"
+   },
+   "app89": {
+    "t": "he",
+    "src": "software"
+   },
+   "app90-91": {
+    "t": "leans forward on the book",
+    "src": "derived"
+   },
+   "app92": {
+    "t": "spell",
+    "src": "software"
+   },
+   "app92.5": {
+    "t": "of",
+    "src": "software"
+   },
+   "app93": {
+    "t": "a prolonged nap",
+    "src": "software"
+   },
+   "app94": {
+    "t": "and then",
+    "src": "software"
+   },
+   "app95-96": {
+    "t": "by way of mending",
+    "src": "derived"
+   },
+   "app97": {
+    "t": "the wrinkles",
+    "src": "software"
+   },
+   "app98-99": {
+    "t": "he folds back",
+    "src": "derived"
+   },
+   "app100": {
+    "t": "the margin",
+    "src": "software"
+   },
+   "app101-103": {
+    "t": "to the no small injury",
+    "src": "software"
+   },
+   "app104": {
+    "t": "of the book",
+    "src": "software"
+   },
+   "app105": {
+    "t": "now",
+    "src": "software"
+   },
+   "app107": {
+    "t": "over and gone",
+    "src": "software"
+   },
+   "app108": {
+    "t": "and the howers",
+    "src": "software"
+   },
+   "app109": {
+    "t": "have opened",
+    "src": "software"
+   },
+   "app110-112": {
+    "t": "in our land",
+    "src": "software"
+   },
+   "app113-114": {
+    "t": "then the scholar",
+    "src": "software"
+   },
+   "app115-116": {
+    "t": "we are speaking of",
+    "src": "software"
+   },
+   "app117-118": {
+    "t": "a neglecter",
+    "src": "software"
+   },
+   "app119-121": {
+    "t": "rather than an inspector",
+    "src": "software"
+   },
+   "app123": {
+    "t": "will stuff",
+    "src": "software"
+   },
+   "app124": {
+    "t": "his volume",
+    "src": "software"
+   },
+   "app125-126": {
+    "t": "and primroses",
+    "src": "software"
+   },
+   "app127": {
+    "t": "with roses",
+    "src": "software"
+   },
+   "app128": {
+    "t": "and quatrefoil",
+    "src": "software"
+   },
+   "app129": {
+    "t": "then he will use",
+    "src": "software"
+   },
+   "app130-132": {
+    "t": "his wet and perspiring hands to turn over the volumes",
+    "src": "software"
+   },
+   "app133": {
+    "t": "vellum",
+    "src": "software"
+   },
+   "app134": {
+    "t": "covered",
+    "src": "software"
+   },
+   "app139": {
+    "t": "finger",
+    "src": "software"
+   },
+   "app140": {
+    "t": "clad",
+    "src": "software"
+   },
+   "app141": {
+    "t": "in",
+    "src": "software"
+   },
+   "app142": {
+    "t": "long used",
+    "src": "software"
+   },
+   "app143": {
+    "t": "leather",
+    "src": "software"
+   },
+   "app144": {
+    "t": "will hunt",
+    "src": "software"
+   },
+   "app145": {
+    "t": "line by line",
+    "src": "software"
+   },
+   "app146": {
+    "t": "through the page",
+    "src": "software"
+   },
+   "app147": {
+    "t": "the",
+    "src": "software"
+   },
+   "app148": {
+    "t": "sting",
+    "src": "software"
+   },
+   "app149": {
+    "t": "biting",
+    "src": "software"
+   },
+   "app150": {
+    "t": "flee",
+    "src": "software"
+   },
+   "app151": {
+    "t": "the holy book",
+    "src": "software"
+   },
+   "app152": {
+    "t": "is",
+    "src": "software"
+   },
+   "app153": {
+    "t": "flung",
+    "src": "software"
+   },
+   "app154": {
+    "t": "aside",
+    "src": "software"
+   },
+   "app155": {
+    "t": "and",
+    "src": "software"
+   },
+   "app156": {
+    "t": "hardly shut",
+    "src": "software"
+   },
+   "app157-159": {
+    "t": "for another year",
+    "src": "software"
+   },
+   "app160": {
+    "t": "so",
+    "src": "software"
+   },
+   "app161": {
+    "t": "full",
+    "src": "software"
+   },
+   "app162-163": {
+    "t": "of the dust",
+    "src": "software"
+   },
+   "app164": {
+    "t": "–",
+    "src": "software"
+   },
+   "app165-166": {
+    "t": "has found its way within",
+    "src": "software"
+   },
+   "app168": {
+    "t": "resists",
+    "src": "software"
+   },
+   "app169": {
+    "t": "the",
+    "src": "software"
+   },
+   "app170": {
+    "t": "effect",
+    "src": "software"
+   }
+  },
+  "β": {
+   "app-incipit-1": {
+    "t": "O",
+    "src": "software"
+   },
+   "app-incipit-2": {
+    "t": "Richard de Bury",
+    "src": "software"
+   },
+   "app-incipit-3": {
+    "t": "Philobiblon",
+    "src": "software"
+   },
+   "app-incipit-4": {
+    "t": "ch XVII",
+    "src": "software"
+   },
+   "app-incipit-5": {
+    "t": "trans",
+    "src": "software"
+   },
+   "app-incipit-6": {
+    "t": "E C Thomas",
+    "src": "software"
+   },
+   "app-incipit-7": {
+    "t": "1881",
+    "src": "software"
+   },
+   "app1": {
+    "t": "some",
+    "src": "software"
+   },
+   "app2": {
+    "t": "youth",
+    "src": "software"
+   },
+   "app3": {
+    "t": "lazily",
+    "src": "software"
+   },
+   "app4": {
+    "t": "lounging",
+    "src": "software"
+   },
+   "app5": {
+    "t": "studies",
+    "src": "software"
+   },
+   "app6": {
+    "t": "the winter s",
+    "src": "software"
+   },
+   "app7": {
+    "t": "frost",
+    "src": "software"
+   },
+   "app8-10": {
+    "t": "is sharp",
+    "src": "software"
+   },
+   "app11": {
+    "t": "his nose running",
+    "src": "software"
+   },
+   "app12": {
+    "t": "from the nipping cold",
+    "src": "software"
+   },
+   "app13": {
+    "t": "drips down",
+    "src": "software"
+   },
+   "app14": {
+    "t": "nor",
+    "src": "software"
+   },
+   "app14.5": {
+    "t": "does he think",
+    "src": "software"
+   },
+   "app15-16": {
+    "t": "of wiping it",
+    "src": "software"
+   },
+   "app17-19": {
+    "t": "with his pocket handkerchief",
+    "src": "software"
+   },
+   "app20-21": {
+    "t": "until",
+    "src": "software"
+   },
+   "app22": {
+    "t": "he has bedewed",
+    "src": "software"
+   },
+   "app23": {
+    "t": "the book",
+    "src": "software"
+   },
+   "app24": {
+    "t": "with the ugly moisture",
+    "src": "software"
+   },
+   "app25-26": {
+    "t": "before him no book",
+    "src": "software"
+   },
+   "app27-28": {
+    "t": "but a cobbler s apron",
+    "src": "software"
+   },
+   "app29": {
+    "t": "his nails",
+    "src": "software"
+   },
+   "app30-32": {
+    "t": "fetid filth",
+    "src": "software"
+   },
+   "app33-35": {
+    "t": "as black as yet",
+    "src": "software"
+   },
+   "app36-37": {
+    "t": "he marks",
+    "src": "software"
+   },
+   "app38": {
+    "t": "any",
+    "src": "software"
+   },
+   "app39": {
+    "t": "passage",
+    "src": "software"
+   },
+   "app40": {
+    "t": "him",
+    "src": "software"
+   },
+   "app41": {
+    "t": "–",
+    "src": "software"
+   },
+   "app42-43": {
+    "t": "he",
+    "src": "software"
+   },
+   "app44": {
+    "t": "distributes",
+    "src": "software"
+   },
+   "app45": {
+    "t": "a multitude",
+    "src": "software"
+   },
+   "app46": {
+    "t": "in different places",
+    "src": "software"
+   },
+   "app47-48": {
+    "t": "so that the halm",
+    "src": "software"
+   },
+   "app49-50": {
+    "t": "–",
+    "src": "software"
+   },
+   "app51-52": {
+    "t": "his memory",
+    "src": "derived"
+   },
+   "app53": {
+    "t": "these straws",
+    "src": "software"
+   },
+   "app54": {
+    "t": "the book",
+    "src": "software"
+   },
+   "app56": {
+    "t": "to digest them",
+    "src": "software"
+   },
+   "app57-59": {
+    "t": "and no one takes them out",
+    "src": "software"
+   },
+   "app60": {
+    "t": "first",
+    "src": "software"
+   },
+   "app61": {
+    "t": "distend",
+    "src": "software"
+   },
+   "app62": {
+    "t": "the",
+    "src": "software"
+   },
+   "app63": {
+    "t": "book",
+    "src": "software"
+   },
+   "app64-65": {
+    "t": "from its wanted closing",
+    "src": "software"
+   },
+   "app66-67": {
+    "t": "and at length",
+    "src": "software"
+   },
+   "app68": {
+    "t": "being carelessly abandoned",
+    "src": "software"
+   },
+   "app69-70": {
+    "t": "to oblivion",
+    "src": "software"
+   },
+   "app71-73": {
+    "t": "fruit or cheese",
+    "src": "software"
+   },
+   "app74": {
+    "t": "open",
+    "src": "software"
+   },
+   "app75": {
+    "t": "book",
+    "src": "software"
+   },
+   "app76": {
+    "t": "or",
+    "src": "software"
+   },
+   "app77": {
+    "t": "carry",
+    "src": "software"
+   },
+   "app78": {
+    "t": "a cup",
+    "src": "software"
+   },
+   "app79-80": {
+    "t": "to and from his mouth",
+    "src": "software"
+   },
+   "app81": {
+    "t": "he",
+    "src": "software"
+   },
+   "app82": {
+    "t": "no",
+    "src": "software"
+   },
+   "app83": {
+    "t": "books",
+    "src": "software"
+   },
+   "app84": {
+    "t": "fragments",
+    "src": "software"
+   },
+   "app85": {
+    "t": "aye",
+    "src": "software"
+   },
+   "app86": {
+    "t": "then",
+    "src": "software"
+   },
+   "app87": {
+    "t": "hastily",
+    "src": "software"
+   },
+   "app88": {
+    "t": "arms",
+    "src": "software"
+   },
+   "app89": {
+    "t": "he",
+    "src": "software"
+   },
+   "app90-91": {
+    "t": "leans forward on the book",
+    "src": "derived"
+   },
+   "app92": {
+    "t": "spell",
+    "src": "software"
+   },
+   "app92.5": {
+    "t": "of",
+    "src": "software"
+   },
+   "app93": {
+    "t": "a prolonged nap",
+    "src": "software"
+   },
+   "app94": {
+    "t": "and then",
+    "src": "software"
+   },
+   "app95-96": {
+    "t": "by way of mending",
+    "src": "derived"
+   },
+   "app97": {
+    "t": "the wrinkles",
+    "src": "software"
+   },
+   "app98-99": {
+    "t": "he folds back",
+    "src": "derived"
+   },
+   "app100": {
+    "t": "the margin",
+    "src": "software"
+   },
+   "app101-103": {
+    "t": "to the no small injury",
+    "src": "software"
+   },
+   "app104": {
+    "t": "of the book",
+    "src": "software"
+   },
+   "app105": {
+    "t": "now",
+    "src": "software"
+   },
+   "app107": {
+    "t": "over and gone",
+    "src": "software"
+   },
+   "app108": {
+    "t": "and the flowers",
+    "src": "software"
+   },
+   "app109": {
+    "t": "have appeared",
+    "src": "software"
+   },
+   "app110-112": {
+    "t": "in our land",
+    "src": "software"
+   },
+   "app113-114": {
+    "t": "then the scholar",
+    "src": "software"
+   },
+   "app115-116": {
+    "t": "we are speaking of",
+    "src": "software"
+   },
+   "app117-118": {
+    "t": "a neglecter",
+    "src": "software"
+   },
+   "app119-121": {
+    "t": "rather than an inspector",
+    "src": "software"
+   },
+   "app123": {
+    "t": "will stuff",
+    "src": "software"
+   },
+   "app124": {
+    "t": "his volume",
+    "src": "software"
+   },
+   "app125-126": {
+    "t": "and primroses",
+    "src": "software"
+   },
+   "app127": {
+    "t": "with roses",
+    "src": "software"
+   },
+   "app128": {
+    "t": "and quatrefoil",
+    "src": "software"
+   },
+   "app129": {
+    "t": "then he will use",
+    "src": "software"
+   },
+   "app130-132": {
+    "t": "his wet and perspiring hands to turn over the volumes",
+    "src": "software"
+   },
+   "app133": {
+    "t": "vellum",
+    "src": "software"
+   },
+   "app134": {
+    "t": "covered",
+    "src": "software"
+   },
+   "app139": {
+    "t": "finger",
+    "src": "software"
+   },
+   "app140": {
+    "t": "clad",
+    "src": "software"
+   },
+   "app141": {
+    "t": "in",
+    "src": "software"
+   },
+   "app142": {
+    "t": "long used",
+    "src": "software"
+   },
+   "app143": {
+    "t": "leather",
+    "src": "software"
+   },
+   "app144": {
+    "t": "will hunt",
+    "src": "software"
+   },
+   "app145": {
+    "t": "line by line",
+    "src": "software"
+   },
+   "app146": {
+    "t": "through the page",
+    "src": "software"
+   },
+   "app147": {
+    "t": "the",
+    "src": "software"
+   },
+   "app148": {
+    "t": "sting",
+    "src": "software"
+   },
+   "app149": {
+    "t": "biting",
+    "src": "software"
+   },
+   "app150": {
+    "t": "flee",
+    "src": "software"
+   },
+   "app151": {
+    "t": "the sacred book",
+    "src": "software"
+   },
+   "app152": {
+    "t": "is",
+    "src": "software"
+   },
+   "app153": {
+    "t": "flung",
+    "src": "software"
+   },
+   "app154": {
+    "t": "aside",
+    "src": "software"
+   },
+   "app155": {
+    "t": "and",
+    "src": "software"
+   },
+   "app156": {
+    "t": "hardly shut",
+    "src": "software"
+   },
+   "app157-159": {
+    "t": "for another month",
+    "src": "software"
+   },
+   "app160": {
+    "t": "so",
+    "src": "software"
+   },
+   "app161": {
+    "t": "full",
+    "src": "software"
+   },
+   "app162-163": {
+    "t": "of the dust",
+    "src": "software"
+   },
+   "app164": {
+    "t": "–",
+    "src": "software"
+   },
+   "app165-166": {
+    "t": "has found its way within",
+    "src": "software"
+   },
+   "app168": {
+    "t": "resists",
+    "src": "software"
+   },
+   "app169": {
+    "t": "the",
+    "src": "software"
+   },
+   "app170": {
+    "t": "effort",
+    "src": "software"
+   }
+  },
+  "γ": {
+   "app-incipit-1": {
+    "t": "O",
+    "src": "software"
+   },
+   "app-incipit-2": {
+    "t": "Richard de Bury",
+    "src": "software"
+   },
+   "app-incipit-3": {
+    "t": "Philobiblon",
+    "src": "software"
+   },
+   "app-incipit-4": {
+    "t": "ch XVII",
+    "src": "software"
+   },
+   "app-incipit-5": {
+    "t": "trans",
+    "src": "software"
+   },
+   "app-incipit-6": {
+    "t": "E C Thomas",
+    "src": "software"
+   },
+   "app-incipit-7": {
+    "t": "1881",
+    "src": "software"
+   },
+   "app1": {
+    "t": "some",
+    "src": "software"
+   },
+   "app2": {
+    "t": "youth",
+    "src": "software"
+   },
+   "app3": {
+    "t": "lazily",
+    "src": "software"
+   },
+   "app4": {
+    "t": "lounging",
+    "src": "software"
+   },
+   "app5": {
+    "t": "studies",
+    "src": "software"
+   },
+   "app6": {
+    "t": "the winter s",
+    "src": "software"
+   },
+   "app7": {
+    "t": "frost",
+    "src": "software"
+   },
+   "app8-10": {
+    "t": "is sharp",
+    "src": "software"
+   },
+   "app11": {
+    "t": "his nose running",
+    "src": "software"
+   },
+   "app12": {
+    "t": "from the nipping cold",
+    "src": "software"
+   },
+   "app13": {
+    "t": "drips down",
+    "src": "software"
+   },
+   "app14": {
+    "t": "nor",
+    "src": "software"
+   },
+   "app14.5": {
+    "t": "does he think",
+    "src": "software"
+   },
+   "app15-16": {
+    "t": "of wiping it",
+    "src": "software"
+   },
+   "app17-19": {
+    "t": "with his pocket handkerchief",
+    "src": "software"
+   },
+   "app20-21": {
+    "t": "until",
+    "src": "software"
+   },
+   "app22": {
+    "t": "he has bedewed",
+    "src": "software"
+   },
+   "app23": {
+    "t": "the book",
+    "src": "software"
+   },
+   "app24": {
+    "t": "with the ugly moisture",
+    "src": "software"
+   },
+   "app25-26": {
+    "t": "before him no book",
+    "src": "software"
+   },
+   "app27-28": {
+    "t": "but a butcher s apron",
+    "src": "software"
+   },
+   "app29": {
+    "t": "his nails",
+    "src": "software"
+   },
+   "app30-32": {
+    "t": "fetid filth",
+    "src": "software"
+   },
+   "app33-35": {
+    "t": "as black as yet",
+    "src": "software"
+   },
+   "app36-37": {
+    "t": "he marks",
+    "src": "software"
+   },
+   "app38": {
+    "t": "any",
+    "src": "software"
+   },
+   "app39": {
+    "t": "passage",
+    "src": "software"
+   },
+   "app40": {
+    "t": "him",
+    "src": "software"
+   },
+   "app41": {
+    "t": "–",
+    "src": "software"
+   },
+   "app42-43": {
+    "t": "he",
+    "src": "software"
+   },
+   "app44": {
+    "t": "distributes",
+    "src": "software"
+   },
+   "app45": {
+    "t": "a multitude",
+    "src": "software"
+   },
+   "app46": {
+    "t": "in different places",
+    "src": "software"
+   },
+   "app47-48": {
+    "t": "so that the halm",
+    "src": "software"
+   },
+   "app49-50": {
+    "t": "–",
+    "src": "software"
+   },
+   "app51-52": {
+    "t": "his memory",
+    "src": "derived"
+   },
+   "app53": {
+    "t": "these straws",
+    "src": "software"
+   },
+   "app54": {
+    "t": "the book",
+    "src": "software"
+   },
+   "app56": {
+    "t": "to digest them",
+    "src": "software"
+   },
+   "app57-59": {
+    "t": "and no one takes them out",
+    "src": "software"
+   },
+   "app60": {
+    "t": "first",
+    "src": "software"
+   },
+   "app61": {
+    "t": "distend",
+    "src": "software"
+   },
+   "app62": {
+    "t": "the",
+    "src": "software"
+   },
+   "app63": {
+    "t": "book",
+    "src": "software"
+   },
+   "app64-65": {
+    "t": "from its wanted closing",
+    "src": "software"
+   },
+   "app66-67": {
+    "t": "and the length",
+    "src": "software"
+   },
+   "app68": {
+    "t": "being carelessly abandoned",
+    "src": "software"
+   },
+   "app69-70": {
+    "t": "to oblivion",
+    "src": "software"
+   },
+   "app71-73": {
+    "t": "cheese or fruit",
+    "src": "software"
+   },
+   "app74": {
+    "t": "open",
+    "src": "software"
+   },
+   "app75": {
+    "t": "book",
+    "src": "software"
+   },
+   "app76": {
+    "t": "or",
+    "src": "software"
+   },
+   "app77": {
+    "t": "carry",
+    "src": "software"
+   },
+   "app78": {
+    "t": "a cup",
+    "src": "software"
+   },
+   "app79-80": {
+    "t": "to and from his mouth",
+    "src": "software"
+   },
+   "app81": {
+    "t": "he",
+    "src": "software"
+   },
+   "app82": {
+    "t": "no",
+    "src": "software"
+   },
+   "app83": {
+    "t": "books",
+    "src": "software"
+   },
+   "app84": {
+    "t": "fragments",
+    "src": "software"
+   },
+   "app85": {
+    "t": "aye",
+    "src": "software"
+   },
+   "app86": {
+    "t": "then",
+    "src": "software"
+   },
+   "app87": {
+    "t": "hastily",
+    "src": "software"
+   },
+   "app88": {
+    "t": "arms",
+    "src": "software"
+   },
+   "app89": {
+    "t": "he",
+    "src": "software"
+   },
+   "app90-91": {
+    "t": "leans forward on the book",
+    "src": "derived"
+   },
+   "app92": {
+    "t": "spell",
+    "src": "software"
+   },
+   "app92.5": {
+    "t": "of",
+    "src": "software"
+   },
+   "app93": {
+    "t": "a prolonged nap",
+    "src": "software"
+   },
+   "app94": {
+    "t": "and then",
+    "src": "software"
+   },
+   "app95-96": {
+    "t": "by way of mending",
+    "src": "derived"
+   },
+   "app97": {
+    "t": "the wrinkles",
+    "src": "software"
+   },
+   "app98-99": {
+    "t": "he folds back",
+    "src": "derived"
+   },
+   "app100": {
+    "t": "the margin",
+    "src": "software"
+   },
+   "app101-103": {
+    "t": "to the no small injury",
+    "src": "software"
+   },
+   "app104": {
+    "t": "of the book",
+    "src": "software"
+   },
+   "app105": {
+    "t": "now",
+    "src": "software"
+   },
+   "app107": {
+    "t": "over and gone",
+    "src": "software"
+   },
+   "app108": {
+    "t": "and the flowers",
+    "src": "software"
+   },
+   "app109": {
+    "t": "have appeared",
+    "src": "software"
+   },
+   "app110-112": {
+    "t": "in our land",
+    "src": "software"
+   },
+   "app113-114": {
+    "t": "then the scholar",
+    "src": "software"
+   },
+   "app115-116": {
+    "t": "we are speaking of",
+    "src": "software"
+   },
+   "app117-118": {
+    "t": "a neglecter",
+    "src": "software"
+   },
+   "app119-121": {
+    "t": "rather than an inspector",
+    "src": "software"
+   },
+   "app123": {
+    "t": "will stuff",
+    "src": "software"
+   },
+   "app124": {
+    "t": "his volume",
+    "src": "software"
+   },
+   "app125-126": {
+    "t": "–",
+    "src": "software"
+   },
+   "app127": {
+    "t": "with roses",
+    "src": "software"
+   },
+   "app128": {
+    "t": "and quatrefoil",
+    "src": "software"
+   },
+   "app129": {
+    "t": "then he will use",
+    "src": "software"
+   },
+   "app130-132": {
+    "t": "his wet and perspiring hands to turn over the volumes",
+    "src": "software"
+   },
+   "app133": {
+    "t": "vellum",
+    "src": "software"
+   },
+   "app134": {
+    "t": "covered",
+    "src": "software"
+   },
+   "app139": {
+    "t": "finger",
+    "src": "software"
+   },
+   "app140": {
+    "t": "clad",
+    "src": "software"
+   },
+   "app141": {
+    "t": "in",
+    "src": "software"
+   },
+   "app142": {
+    "t": "long used",
+    "src": "software"
+   },
+   "app143": {
+    "t": "leather",
+    "src": "software"
+   },
+   "app144": {
+    "t": "will hunt",
+    "src": "software"
+   },
+   "app145": {
+    "t": "line by line",
+    "src": "software"
+   },
+   "app146": {
+    "t": "through the page",
+    "src": "software"
+   },
+   "app147": {
+    "t": "the",
+    "src": "software"
+   },
+   "app148": {
+    "t": "sting",
+    "src": "software"
+   },
+   "app149": {
+    "t": "biting",
+    "src": "software"
+   },
+   "app150": {
+    "t": "flee",
+    "src": "software"
+   },
+   "app151": {
+    "t": "the sacred book",
+    "src": "software"
+   },
+   "app152": {
+    "t": "is",
+    "src": "software"
+   },
+   "app153": {
+    "t": "flung",
+    "src": "software"
+   },
+   "app154": {
+    "t": "aside",
+    "src": "software"
+   },
+   "app155": {
+    "t": "and",
+    "src": "software"
+   },
+   "app156": {
+    "t": "hardly shut",
+    "src": "software"
+   },
+   "app157-159": {
+    "t": "for another month",
+    "src": "software"
+   },
+   "app160": {
+    "t": "so",
+    "src": "software"
+   },
+   "app161": {
+    "t": "full",
+    "src": "software"
+   },
+   "app162-163": {
+    "t": "of the dust",
+    "src": "software"
+   },
+   "app164": {
+    "t": "–",
+    "src": "software"
+   },
+   "app165-166": {
+    "t": "has found its way within",
+    "src": "software"
+   },
+   "app168": {
+    "t": "resist",
+    "src": "software"
+   },
+   "app169": {
+    "t": "the",
+    "src": "software"
+   },
+   "app170": {
+    "t": "effort",
+    "src": "software"
+   }
+  },
+  "δ": {
+   "app-incipit-1": {
+    "t": "O.",
+    "src": "derived"
+   },
+   "app-incipit-2": {
+    "t": "Richard de Bury",
+    "src": "derived"
+   },
+   "app-incipit-3": {
+    "t": "Philobiblon",
+    "src": "derived"
+   },
+   "app-incipit-4": {
+    "t": "ch XVII",
+    "src": "derived"
+   },
+   "app-incipit-5": {
+    "t": "trans",
+    "src": "derived"
+   },
+   "app-incipit-6": {
+    "t": "E. C. Thomas",
+    "src": "derived"
+   },
+   "app-incipit-7": {
+    "t": "1888",
+    "src": "derived"
+   },
+   "app1": {
+    "t": "some",
+    "src": "derived"
+   },
+   "app2": {
+    "t": "youth",
+    "src": "derived"
+   },
+   "app3": {
+    "t": "lazily",
+    "src": "derived"
+   },
+   "app4": {
+    "t": "lounging",
+    "src": "derived"
+   },
+   "app5": {
+    "t": "studies",
+    "src": "derived"
+   },
+   "app6": {
+    "t": "the winter s",
+    "src": "derived"
+   },
+   "app7": {
+    "t": "frost",
+    "src": "derived"
+   },
+   "app8-10": {
+    "t": "is sharp",
+    "src": "derived"
+   },
+   "app11": {
+    "t": "his nose running",
+    "src": "derived"
+   },
+   "app12": {
+    "t": "from the nipping cold",
+    "src": "derived"
+   },
+   "app13": {
+    "t": "drips down",
+    "src": "derived"
+   },
+   "app14": {
+    "t": "nor",
+    "src": "derived"
+   },
+   "app14.5": {
+    "t": "does he think",
+    "src": "derived"
+   },
+   "app15-16": {
+    "t": "of wiping it",
+    "src": "derived"
+   },
+   "app17-19": {
+    "t": "with his pocket handkerchief",
+    "src": "derived"
+   },
+   "app20-21": {
+    "t": "until",
+    "src": "derived"
+   },
+   "app22": {
+    "t": "he has bedewed",
+    "src": "derived"
+   },
+   "app23": {
+    "t": "the book",
+    "src": "derived"
+   },
+   "app24": {
+    "t": "with the ugly moisture",
+    "src": "derived"
+   },
+   "app25-26": {
+    "t": "before him no book",
+    "src": "derived"
+   },
+   "app27-28": {
+    "t": "but a butcher s apron",
+    "src": "derived"
+   },
+   "app29": {
+    "t": "his nails",
+    "src": "derived"
+   },
+   "app30-32": {
+    "t": "fetid filth",
+    "src": "derived"
+   },
+   "app33-35": {
+    "t": "as black as jet",
+    "src": "derived"
+   },
+   "app36-37": {
+    "t": "he marks",
+    "src": "derived"
+   },
+   "app38": {
+    "t": "any",
+    "src": "derived"
+   },
+   "app39": {
+    "t": "panage",
+    "src": "derived"
+   },
+   "app40": {
+    "t": "him",
+    "src": "derived"
+   },
+   "app41": {
+    "t": "",
+    "src": "derived"
+   },
+   "app42-43": {
+    "t": "he",
+    "src": "derived"
+   },
+   "app44": {
+    "t": "distributes",
+    "src": "derived"
+   },
+   "app45": {
+    "t": "a multitude",
+    "src": "derived"
+   },
+   "app46": {
+    "t": "in different places",
+    "src": "derived"
+   },
+   "app47-48": {
+    "t": "so that the halm",
+    "src": "derived"
+   },
+   "app49-50": {
+    "t": "",
+    "src": "derived"
+   },
+   "app51-52": {
+    "t": "his memory",
+    "src": "derived"
+   },
+   "app53": {
+    "t": "these straws",
+    "src": "derived"
+   },
+   "app54": {
+    "t": "the book",
+    "src": "derived"
+   },
+   "app56": {
+    "t": "to digest then",
+    "src": "derived"
+   },
+   "app57-59": {
+    "t": "",
+    "src": "derived"
+   },
+   "app60": {
+    "t": "first",
+    "src": "derived"
+   },
+   "app61": {
+    "t": "distend",
+    "src": "derived"
+   },
+   "app62": {
+    "t": "the",
+    "src": "derived"
+   },
+   "app63": {
+    "t": "book",
+    "src": "derived"
+   },
+   "app64-65": {
+    "t": "from its wanted closing",
+    "src": "derived"
+   },
+   "app66-67": {
+    "t": "and the length",
+    "src": "derived"
+   },
+   "app68": {
+    "t": "being carelessly abandoned",
+    "src": "derived"
+   },
+   "app69-70": {
+    "t": "to oblivion",
+    "src": "derived"
+   },
+   "app71-73": {
+    "t": "cheese or fruit",
+    "src": "derived"
+   },
+   "app74": {
+    "t": "open",
+    "src": "derived"
+   },
+   "app75": {
+    "t": "book",
+    "src": "derived"
+   },
+   "app76": {
+    "t": "or",
+    "src": "derived"
+   },
+   "app77": {
+    "t": "carry",
+    "src": "derived"
+   },
+   "app78": {
+    "t": "a cup",
+    "src": "derived"
+   },
+   "app79-80": {
+    "t": "to and from his mouth",
+    "src": "derived"
+   },
+   "app81": {
+    "t": "he",
+    "src": "derived"
+   },
+   "app82": {
+    "t": "drops",
+    "src": "derived"
+   },
+   "app83": {
+    "t": "books",
+    "src": "derived"
+   },
+   "app84": {
+    "t": "fragments",
+    "src": "derived"
+   },
+   "app85": {
+    "t": "aye",
+    "src": "derived"
+   },
+   "app86": {
+    "t": "then",
+    "src": "derived"
+   },
+   "app87": {
+    "t": "hastily",
+    "src": "derived"
+   },
+   "app88": {
+    "t": "arms",
+    "src": "derived"
+   },
+   "app89": {
+    "t": "he",
+    "src": "derived"
+   },
+   "app90-91": {
+    "t": "leans forward on the book",
+    "src": "derived"
+   },
+   "app92": {
+    "t": "and by a brief spell",
+    "src": "derived"
+   },
+   "app92.5": {
+    "t": "of",
+    "src": "derived"
+   },
+   "app93": {
+    "t": "a prolounged nap",
+    "src": "derived"
+   },
+   "app94": {
+    "t": "and then",
+    "src": "derived"
+   },
+   "app95-96": {
+    "t": "by way of mending",
+    "src": "derived"
+   },
+   "app97": {
+    "t": "the creases",
+    "src": "derived"
+   },
+   "app98-99": {
+    "t": "he folds back",
+    "src": "derived"
+   },
+   "app100": {
+    "t": "the margin",
+    "src": "derived"
+   },
+   "app101-103": {
+    "t": "to the no small injury",
+    "src": "derived"
+   },
+   "app104": {
+    "t": "of the book",
+    "src": "derived"
+   },
+   "app105": {
+    "t": "now",
+    "src": "derived"
+   },
+   "app107": {
+    "t": "over and gone",
+    "src": "derived"
+   },
+   "app108": {
+    "t": "and the flowers",
+    "src": "derived"
+   },
+   "app109": {
+    "t": "have appeared",
+    "src": "derived"
+   },
+   "app110-112": {
+    "t": "in our land",
+    "src": "derived"
+   },
+   "app113-114": {
+    "t": "then the scholer",
+    "src": "derived"
+   },
+   "app115-116": {
+    "t": "we are speaking of",
+    "src": "derived"
+   },
+   "app117-118": {
+    "t": "a neglecter",
+    "src": "derived"
+   },
+   "app119-121": {
+    "t": "rather than an inspecter",
+    "src": "derived"
+   },
+   "app123": {
+    "t": "will stuff",
+    "src": "derived"
+   },
+   "app124": {
+    "t": "his volume",
+    "src": "derived"
+   },
+   "app125-126": {
+    "t": "",
+    "src": "derived"
+   },
+   "app127": {
+    "t": "with roses",
+    "src": "derived"
+   },
+   "app128": {
+    "t": "and quatrefoil",
+    "src": "derived"
+   },
+   "app129": {
+    "t": "then he will use",
+    "src": "derived"
+   },
+   "app130-132": {
+    "t": "his wet and perspiring hands to turn over the volumes",
+    "src": "derived"
+   },
+   "app133": {
+    "t": "vellum",
+    "src": "derived"
+   },
+   "app134": {
+    "t": "covered",
+    "src": "derived"
+   },
+   "app139": {
+    "t": "finger",
+    "src": "derived"
+   },
+   "app140": {
+    "t": "clad",
+    "src": "derived"
+   },
+   "app141": {
+    "t": "in",
+    "src": "derived"
+   },
+   "app142": {
+    "t": "long used",
+    "src": "derived"
+   },
+   "app143": {
+    "t": "leather",
+    "src": "derived"
+   },
+   "app144": {
+    "t": "will hurt",
+    "src": "derived"
+   },
+   "app145": {
+    "t": "line by line",
+    "src": "derived"
+   },
+   "app146": {
+    "t": "through the page",
+    "src": "derived"
+   },
+   "app147": {
+    "t": "the",
+    "src": "derived"
+   },
+   "app148": {
+    "t": "sting",
+    "src": "derived"
+   },
+   "app149": {
+    "t": "biting",
+    "src": "derived"
+   },
+   "app150": {
+    "t": "flee",
+    "src": "derived"
+   },
+   "app151": {
+    "t": "the sacred book",
+    "src": "derived"
+   },
+   "app152": {
+    "t": "is",
+    "src": "derived"
+   },
+   "app153": {
+    "t": "flung",
+    "src": "derived"
+   },
+   "app154": {
+    "t": "aside",
+    "src": "derived"
+   },
+   "app155": {
+    "t": "and",
+    "src": "derived"
+   },
+   "app156": {
+    "t": "hardly shut",
+    "src": "derived"
+   },
+   "app157-159": {
+    "t": "for another mouth",
+    "src": "derived"
+   },
+   "app160": {
+    "t": "so",
+    "src": "derived"
+   },
+   "app161": {
+    "t": "full",
+    "src": "derived"
+   },
+   "app162-163": {
+    "t": "of the dust",
+    "src": "derived"
+   },
+   "app164": {
+    "t": "",
+    "src": "derived"
+   },
+   "app165-166": {
+    "t": "has found its way within",
+    "src": "derived"
+   },
+   "app168": {
+    "t": "resist",
+    "src": "derived"
+   },
+   "app169": {
+    "t": "the",
+    "src": "derived"
+   },
+   "app170": {
+    "t": "effort",
+    "src": "derived"
+   }
+  }
+ },
+ "node_text": {
+  "ω": [
+   {
+    "s": "incipit",
+    "text": "O Richard de Bury Philobiblon ch XVII trans E C Thomas 1881"
+   },
+   {
+    "s": "1",
+    "text": "you may happen to see some headstrong youth lazily lounging over his studies and when the winter s frost is sharp his nose running from the nipping cold drips down nor does he think of wiping it with his pocket handkerchief until he has bedewed the book before him with the ugly moisture"
+   },
+   {
+    "s": "2",
+    "text": "would that he had before him no book but a cobbler s apron"
+   },
+   {
+    "s": "3",
+    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him –"
+   },
+   {
+    "s": "4",
+    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm – may remind him of what his memory cannot retain"
+   },
+   {
+    "s": "5",
+    "text": "these straws because the book has no stomach to digest them and no one takes them out first distend the book from its wanted closing and at length being carelessly abandoned to oblivion go to decay"
+   },
+   {
+    "s": "6",
+    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he no into books the fragments that are left"
+   },
+   {
+    "s": "7",
+    "text": "aye and then hastily folding his arms he leans forward on the book spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
+   },
+   {
+    "s": "8",
+    "text": "now the rain is over and gone and the flowers have appeared in our land"
+   },
+   {
+    "s": "9",
+    "text": "then the scholar we are speaking of a neglecter rather than an inspector of books will stuff his volume with violets and primroses with roses and quatrefoil"
+   },
+   {
+    "s": "10a",
+    "text": "then he will use his wet and perspiring hands to turn over the volumes"
+   },
+   {
+    "s": "10b",
+    "text": "then he will thump the white vellum with gloves covered and with his finger clad in long used leather will hunt line by line through the page"
+   },
+   {
+    "s": "10c",
+    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another month until it is so full of the dust that – has found its way within that it resists the effect to close it"
+   }
+  ],
+  "α": [
+   {
+    "s": "incipit",
+    "text": "– Richard de Bury Philobiblon ch XVII trans E C Thomas 1881"
+   },
+   {
+    "s": "1",
+    "text": "you may happen to see some headstrong youth lazily lounging over his studies and when the winter s cold is sharp his nose running from the nipping cold drips down nor does he think of wiping it with his pocket handkerchief until he has bedewed the book before him with the ugly moisture"
+   },
+   {
+    "s": "2",
+    "text": "would that he had before him no book but a cobbler s apron"
+   },
+   {
+    "s": "3",
+    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him –"
+   },
+   {
+    "s": "4",
+    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm that is the straw may remind him of what his memory cannot retain"
+   },
+   {
+    "s": "5",
+    "text": "these straws because the book has no stomach to digest them and no one takes them out finst distend the book from its wanted closing and at length being carelessly abandoned to oblivion go to decay"
+   },
+   {
+    "s": "6",
+    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he no into books the fragments that are left"
+   },
+   {
+    "s": "7",
+    "text": "aye and then hastily folding his arms he leans forward on the book spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
+   },
+   {
+    "s": "8",
+    "text": "now the rain is over and gone and the flowers have opened in our land"
+   },
+   {
+    "s": "9",
+    "text": "then the scholar we are speaking of a neglecter rather than an inspector of books will stuff his volume with violets and primroses with roses and quatrefoil"
+   },
+   {
+    "s": "10a",
+    "text": "then he will use his wet and perspiring hands to turn over the volumes"
+   },
+   {
+    "s": "10b",
+    "text": "then he will thump the white vellum with gloves covered and with his finger clad in long used leather will hunt line by line through the page"
+   },
+   {
+    "s": "10c",
+    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another year until it is so full of the dust that – has found its way within that it resists the effect to close it"
+   }
+  ],
+  "κ": [
+   {
+    "s": "incipit",
+    "text": "– Richard de Bury Philobiblon ch XVII trans E C Thomas 1881"
+   },
+   {
+    "s": "1",
+    "text": "you may happen to see some headstrong youth lazily lounging over his studies and when the winter s cold is sharp his nose running from the nipping cold drips down nor does he think of wiping it with his pocket handkerchief until he has bedewed the page before him with the ugly moisture"
+   },
+   {
+    "s": "2",
+    "text": "would that he had before him no book but a cobbler s apron"
+   },
+   {
+    "s": "3",
+    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him –"
+   },
+   {
+    "s": "4",
+    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm that is the straw may remind him of what his memory cannot retain"
+   },
+   {
+    "s": "5",
+    "text": "these straws because the book has no stomach to digest them and no one takes them out finst distend the book from its wanted closing and at length being conelessly abandoned to oblivion go to decay"
+   },
+   {
+    "s": "6",
+    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he no into books the fragments that are left"
+   },
+   {
+    "s": "7",
+    "text": "aye and then hastily folding his arms he leans forward on the book spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
+   },
+   {
+    "s": "8",
+    "text": "now the rain is over and gone and the howers have opened in our land"
+   },
+   {
+    "s": "9",
+    "text": "then the scholar we are speaking of a neglecter rather than an inspector of books will stuff his volume with violets and primroses with roses and quatrefoil"
+   },
+   {
+    "s": "10a",
+    "text": "then he will use his wet and perspiring hands to turn over the volumes"
+   },
+   {
+    "s": "10b",
+    "text": "then he will thump the white vellum with gloves covered and with his finger clad in long used leather will hunt line by line through the page"
+   },
+   {
+    "s": "10c",
+    "text": "then at the sting of the biting flee the holy book is flung aside and is hardly shut for another year until it is so full of the dust that – has found its way within that it resists the effect to close it"
+   }
+  ],
+  "β": [
+   {
+    "s": "incipit",
+    "text": "O Richard de Bury Philobiblon ch XVII trans E C Thomas 1881"
+   },
+   {
+    "s": "1",
+    "text": "you may happen to see some headstrong youth lazily lounging over his studies and when the winter s frost is sharp his nose running from the nipping cold drips down nor does he think of wiping it with his pocket handkerchief until he has bedewed the book before him with the ugly moisture"
+   },
+   {
+    "s": "2",
+    "text": "would that he had before him no book but a cobbler s apron"
+   },
+   {
+    "s": "3",
+    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him –"
+   },
+   {
+    "s": "4",
+    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm – may remind him of what his memory cannot retain"
+   },
+   {
+    "s": "5",
+    "text": "these straws because the book has no stomach to digest them and no one takes them out first distend the book from its wanted closing and at length being carelessly abandoned to oblivion go to decay"
+   },
+   {
+    "s": "6",
+    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he no into books the fragments that are left"
+   },
+   {
+    "s": "7",
+    "text": "aye and then hastily folding his arms he leans forward on the book spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
+   },
+   {
+    "s": "8",
+    "text": "now the rain is over and gone and the flowers have appeared in our land"
+   },
+   {
+    "s": "9",
+    "text": "then the scholar we are speaking of a neglecter rather than an inspector of books will stuff his volume with violets and primroses with roses and quatrefoil"
+   },
+   {
+    "s": "10a",
+    "text": "then he will use his wet and perspiring hands to turn over the volumes"
+   },
+   {
+    "s": "10b",
+    "text": "then he will thump the white vellum with gloves covered and with his finger clad in long used leather will hunt line by line through the page"
+   },
+   {
+    "s": "10c",
+    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another month until it is so full of the dust that – has found its way within that it resists the effort to close it"
+   }
+  ],
+  "γ": [
+   {
+    "s": "incipit",
+    "text": "O Richard de Bury Philobiblon ch XVII trans E C Thomas 1881"
+   },
+   {
+    "s": "1",
+    "text": "you may happen to see some headstrong youth lazily lounging over his studies and when the winter s frost is sharp his nose running from the nipping cold drips down nor does he think of wiping it with his pocket handkerchief until he has bedewed the book before him with the ugly moisture"
+   },
+   {
+    "s": "2",
+    "text": "would that he had before him no book but a butcher s apron"
+   },
+   {
+    "s": "3",
+    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him –"
+   },
+   {
+    "s": "4",
+    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm – may remind him of what his memory cannot retain"
+   },
+   {
+    "s": "5",
+    "text": "these straws because the book has no stomach to digest them and no one takes them out first distend the book from its wanted closing and the length being carelessly abandoned to oblivion go to decay"
+   },
+   {
+    "s": "6",
+    "text": "he does not fear to eat cheese or fruit over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he no into books the fragments that are left"
+   },
+   {
+    "s": "7",
+    "text": "aye and then hastily folding his arms he leans forward on the book spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
+   },
+   {
+    "s": "8",
+    "text": "now the rain is over and gone and the flowers have appeared in our land"
+   },
+   {
+    "s": "9",
+    "text": "then the scholar we are speaking of a neglecter rather than an inspector of books will stuff his volume with violets – with roses and quatrefoil"
+   },
+   {
+    "s": "10a",
+    "text": "then he will use his wet and perspiring hands to turn over the volumes"
+   },
+   {
+    "s": "10b",
+    "text": "then he will thump the white vellum with gloves covered and with his finger clad in long used leather will hunt line by line through the page"
+   },
+   {
+    "s": "10c",
+    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another month until it is so full of the dust that – has found its way within that it resist the effort to close it"
+   }
+  ],
+  "δ": [
+   {
+    "s": "incipit",
+    "text": "O. Richard de Bury Philobiblon ch XVII trans E. C. Thomas 1888"
+   },
+   {
+    "s": "1",
+    "text": "you may happen to see some headstrong youth lazily lounging over his studies and when the winter s frost is sharp his nose running from the nipping cold drips down nor does he think of wiping it with his pocket handkerchief until he has bedewed the book before him with the ugly moisture"
+   },
+   {
+    "s": "2",
+    "text": "would that he had before him no book but a butcher s apron"
+   },
+   {
+    "s": "3",
+    "text": "his nails are stuffed with fetid filth as black as jet with which he marks any panage that pleases him"
+   },
+   {
+    "s": "4",
+    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm may remind him of what his memory cannot retain"
+   },
+   {
+    "s": "5",
+    "text": "these straws because the book has no stomach to digest then first distend the book from its wanted closing and the length being carelessly abandoned to oblivion go to decay"
+   },
+   {
+    "s": "6",
+    "text": "he does not fear to eat cheese or fruit over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he drops into books the fragments that are left"
+   },
+   {
+    "s": "7",
+    "text": "aye and then hastily folding his arms he leans forward on the book and by a brief spell of invites a prolounged nap and then by way of mending the creases he folds back the margin of the leaves to the no small injury of the book"
+   },
+   {
+    "s": "8",
+    "text": "now the rain is over and gone and the flowers have appeared in our land"
+   },
+   {
+    "s": "9",
+    "text": "then the scholer we are speaking of a neglecter rather than an inspecter of books will stuff his volume with violets with roses and quatrefoil"
+   },
+   {
+    "s": "10a",
+    "text": "then he will use his wet and perspiring hands to turn over the volumes"
+   },
+   {
+    "s": "10b",
+    "text": "then he will thump the white vellum with gloves covered and with his finger clad in long used leather will hurt line by line through the page"
+   },
+   {
+    "s": "10c",
+    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another mouth until it is so full of the dust that has found its way within that it resist the effort to close it"
+   }
+  ]
+ },
+ "reading_sources": {
+  "ω|software": 123,
+  "ω|derived": 4,
+  "α|software": 123,
+  "α|derived": 4,
+  "κ|software": 123,
+  "κ|derived": 4,
+  "β|software": 123,
+  "β|derived": 4,
+  "γ|software": 123,
+  "γ|derived": 4,
+  "δ|derived": 127
+ }
+}

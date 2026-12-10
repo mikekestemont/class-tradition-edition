@@ -1,0 +1,59 @@
+\documentclass[tikz]{standalone}
+\usepackage{../sty/phylogenetic-diagrams} % Include the style file containing the code defining the structure and style of the document
+
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=0.75cm]
+	\node[hypotheticalWit] (origin) at (0,0) {Ω};
+	\node[hypotheticalWit] (archetype) at (0,-2) {ω};
+	\node[hypotheticalWit] (KRTUVZ) at (-4,-4) {α};
+	\node[hypotheticalWit] (KTV) at (-6,-6) {κ};
+	\node[extantWit] (K) at (-8,-8) {K};
+	\node[extantWit] (T) at (-6,-8) {T};
+	\node[extantWit] (V) at (-6,-10) {V};
+	\node[extantWit] (R) at (-4,-6) {R};
+	\node[extantWit] (U) at (-4,-8) {U};
+	\node[extantWit] (Z) at (-2,-6) {Z};
+	\node[hypotheticalWit] (ABCEFJLMNPQY) at (4,-4) {β};
+	\node[hypotheticalWit] (ABEFJLMNQ) at (2,-6) {γ};
+	\node[extantWit] (A) at (0,-8) {A};
+	\node[extantWit] (M) at (0,-10) {M};
+	\node[hypotheticalWit] (BEFJLNQ) at (2,-8) {δ};
+	\node[extantWit] (L) at (2,-10) {L};
+	\node[extantWit] (N) at (0,-12) {N};
+	\node[extantWit] (Q) at (2,-12) {Q};
+	\node[extantWit] (F) at (4,-10) {F};
+	\node[extantWit] (E) at (4,-12) {E};
+	\node[extantWit] (J) at (6,-12) {J};
+	\node[extantWit] (B) at (8,-12) {B};
+	\node[extantWit] (P) at (4,-6) {P};
+	\node[extantWit] (C) at (4,-8) {C};
+	\node[extantWit] (Y) at (6,-6) {Y};
+	\node[hypotheticalWit] (extrastemmatic_source) at (8,-2) {λ};
+	\draw (origin) edge[directed] (archetype);
+	\draw (archetype) edge[directed] (KRTUVZ);
+	\draw (KRTUVZ) edge[directed] (KTV);
+	\draw (KTV) edge[directed] (K);
+	\draw (KTV) edge[directed] (T);
+	\draw (T) edge[directed] (V);
+	\draw (KRTUVZ) edge[directed] (R);
+	\draw (R) edge[directed] (U);
+	\draw (KRTUVZ) edge[directed] (Z);
+	\draw (archetype) edge[directed] (ABCEFJLMNPQY);
+	\draw (ABCEFJLMNPQY) edge[directed] (ABEFJLMNQ);
+	\draw (ABEFJLMNQ) edge[directed] (A);
+	\draw (A) edge[directed] (M);
+	\draw (ABEFJLMNQ) edge[directed] (BEFJLNQ);
+	\draw (BEFJLNQ) edge[directed] (L);
+	\draw (L) edge[directed] (N);
+	\draw (L) edge[directed] (Q);
+	\draw (BEFJLNQ) edge[directed] (F);
+	\draw (F) edge[directed] (E);
+	\draw (F) edge[directed] (J);
+	\draw (F) edge[directed] (B);
+	\draw (ABCEFJLMNPQY) edge[directed] (P);
+	\draw (P) edge[directed] (C);
+	\draw (ABCEFJLMNPQY) edge[directed] (Y);
+	\draw (origin) edge[directed] (extrastemmatic_source);
+	\draw (extrastemmatic_source) edge[directed, dashed, red] (B);
+\end{tikzpicture}
+\end{document}
