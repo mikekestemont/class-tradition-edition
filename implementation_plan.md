@@ -26,11 +26,14 @@ The sources I read: the assignment PDF, the slides for class 1, your blackboard 
 
 The assignment says an edition "is an argument about a text" and that a technically perfect edition with no claim will score badly. So the edition needs a thesis before it needs features.
 
-**Proposed thesis.** *An artificial tradition is the only transmission history in which the answer is known. An edition of it can show what stemmatology recovers, what it misses, and what a tradition loses in copying.*
+**Revision after your reply (v2).** The scribe cards are off limits, so the true copying tree is not available to us, and I have dropped the "known versus inferred" claim from v1. I also re-read the blackboard toggle: REAL / RECON most likely means the **extant witnesses** (what survives on paper) versus the **reconstructed ancestors** (the hypothetical nodes the stemma software infers), as in Joey's slides on extant witnesses and hypothetical ancestors. Neither reading needs the cards. The strongest new asset is that **you are witness W, and W is not in Joey's collation or tree.** Your copy is a blind test: we transcribe it, collate it against the reconstructed text, and let the method place it, without knowing where it belongs.
 
-Three claims support that, and each one maps to a feature the reader can use:
+**Proposed thesis.** *A stemma is a claim about copying made from errors alone. This edition lets a reader see, error by error, how that claim is built from the surviving copies, how firm each node is, and what happens when a new witness (W) is added to it.*
 
-1. **Known versus inferred.** We know who copied whom (scribe cards). Joey's software inferred a tree without that knowledge. The landing page lets the reader switch between the *real* and the *reconstructed* stemma (your blackboard toggle) and see exactly where the method was right, wrong or undecided. Feature: stemma comparison with a Robinson–Foulds distance and per-node agreement.
+Four claims support that, and each one maps to a feature the reader can use:
+
+1. **Extant versus reconstructed.** The landing page tree toggles between the surviving witnesses and the reconstructed ancestors. Each hypothetical ancestor has a page: its reconstructed text, derived from its children by the majority principle, with the variants that justify it. Feature: ancestor pages and a per-node support measure (bootstrap values from Joey's `.BOOT` output).
+1b. **A new witness.** W is collated and placed on the tree by a transparent method (see §5). The reader sees which variants point to which parent, and where the evidence is thin.
 2. **Errors are evidence, and some are better evidence than others.** Joey classed variation units as common (sound and letter confusion, weight 1), medium (pragmatic, weight 5) and rare (semantic, weight 10). The edition makes that typology explorable: pick a variant and see which witnesses share it, where it appears on the tree, and whether it is *indicative* (it marks a branch) or a one-off slip.
 3. **Copying is a material act.** Witnesses show eye-skips (K* skips from one "cold" to the next), misreadings of a predecessor's hand (N and Q misread L in different ways, which Joey's comments note), and corrections. The facsimile beside the transcription lets a reader see *why* a copyist wrote "mere swimming" for "nose running". This ties to Sofie Moors's research on how form shapes material transmission, and to Mike Kestemont's work on how cultural information survives or disappears.
 
@@ -43,7 +46,7 @@ The reflection (deliverable C) must be written and owned by you. I will draft th
 | Blackboard | My reading | Where it lands |
 |---|---|---|
 | Landing page with a tree, leaves labelled A–E, "clickable" | Stemma as the entry point; each leaf opens a witness | Landing page |
-| Real / Recon toggle under the tree, double arrow | Switch between true tree and reconstructed tree | Landing page |
+| Real / Recon toggle under the tree, double arrow | Switch between extant witnesses and reconstructed ancestors (revised reading) | Landing page |
 | Page B, "Philobiblon" with a fan to A B C D E | Work-level page: the text and its witnesses fanning out from it | Work page |
 | "child, parent, move" | Navigation from a witness to its source and its copies | Witness page |
 | About (and "typology") | Project introduction and the error typology | About / Method |
@@ -110,7 +113,9 @@ ai-use.md  README.md  DATA_README.md  LICENSE  CITATION.cff  .zenodo.json
 **Where the line-level text comes from.** This is the largest open dependency (question 3). Joey's apparatus has variants but no line breaks, so the image-to-line linking needs line transcriptions with coordinates. Options, best first:
 1. Your class-4 HTR output and class-5 encoding, if you have them.
 2. A shared class HTR output on Blackboard or in the class repositories.
-3. I run a model for line segmentation and recognition (Kraken or a vision model) on the 35 scans, and **we correct it against a hand-typed ground-truth sample** (about 5 pages), report CER before and after, and mark unchecked pages as unchecked in the edition. The assignment requires exactly this disclosure.
+3. I run a model for line segmentation and recognition (Kraken or a vision model) on the 35 scans. You said HTR is boring, so I keep your hand work small: **you type out two or three pages as ground truth** (the one thing the assignment says the graders want measured), I report CER before and after correction, and pages nobody has proofread are marked as unchecked in the edition. Joey's apparatus gives a second, independent check, because every transcribed word can be compared with his readings. W, your own copy, you transcribe yourself: it is the witness the argument rests on.
+
+**Placing W.** Collate W's text against the reconstructed archetype to get its variants. Rerun Joey's stemma procedure (his `run_analysis` script and the stemma software, if it can be obtained) with W added, and also run a transparent fallback in Python: for each W variant, list which witnesses share it, then score candidate positions by shared and conflicting variants. Report both, and show where they agree.
 
 ## 6. Site architecture (deliverable B)
 
@@ -198,22 +203,23 @@ Each numbered item ends in a commit and a push. I will name commits in the imper
 | Risk | Mitigation |
 |---|---|
 | No line-level HTR available | Route 3 in §5; scope CER measurement to a sample |
-| Real tree unavailable | Use scribe cards from Blackboard; without them the toggle degrades to "reconstructed only" and the thesis shifts |
+| Scribe cards unavailable (confirmed) | Thesis does not depend on a true tree; no claim in the edition says which copy came from which person |
+| Stemma software cannot be run | Use Joey's published outputs for the 18 witnesses and my Python scoring for W, labelled as a different method |
+| W's scans not yet in the project | Need both sides of W as images, plus a note on its prescribed mutations, if you may share those |
 | Over-building features, thin argument | Tiers in §8; the thesis in §2 is reviewed before phase 5 |
 | Classmates object to publication | Remove their witness; the pipeline rebuilds without it |
 | Page weight | Budget in §4, enforced in CI |
 
 ---
 
-## Questions for you before sign-off
+## Questions for you (round 2)
 
-1. **Which witness is yours?** Should I treat it specially (for example, a short "about this copy" note), or leave it anonymous like the rest?
-2. **Scribe cards and the real tree.** Can you give me the PDF assignments from Blackboard, or at least a table of who copied whom and each person's prescribed mutations? Without them the real/reconstructed toggle has no real tree.
-3. **HTR and encoding output.** Do you have your own class-4 HTR output and class-5 encoding? Do the class repositories hold transcriptions for all 18 witnesses? If not, are you content with the route 3 in §5 (model-assisted, with a hand-checked sample)?
-4. **The path you gave.** `~/GitRepos/class-tradition` does not exist on this machine. I found the materials in `~/Desktop/edition-project` and in Joey's GitHub repository. Is there another folder, or did you mean those?
-5. **GitHub.** Which account and repository name, and should it be public from the start? Pages on a free account needs a public repository. I initialised git locally and committed this plan; nothing is pushed.
-6. **Blackboard details.** I could not read the top-left box on the witness page, nor the word after "abstract" (it looks like "rel / ndo"). What were they? Is the "Philobiblon fan" on page B a distinct work page, or the same tree drawn differently?
-7. **Your proposal.** The 250-word proposal was due 26 November. Did you submit one, and did it name this object? If the teachers saw a different angle, I should follow it.
-8. **Thesis.** Does the argument in §2 match what you and the teachers discussed? You may prefer a different emphasis, for example the human errors (the copyist's mind) over the method evaluation.
-9. **Reflection and Zenodo.** Do you want me to scaffold the LaTeX reflection and the Zenodo metadata, given that you write the argument yourself and the Zenodo class is on 17 December?
-10. **Language and tone.** English throughout? And do you want teacher-facing acknowledgements on the About page, kept short and factual?
+Answered so far: scribe cards are not available; HTR is not something you want to do by hand; the repository goes under the account `mikekestemont`; you are witness W.
+
+1. **W's scans.** Please put both sides of W (recto and verso) into the project folder. May the edition show W as "W" next to the others, since it is the blind-test witness?
+2. **Sign-off on the revised thesis (v2).** Extant versus reconstructed, and W placed blind. Yes, or a different emphasis?
+3. **Ground truth.** Are you willing to type two or three pages by hand, plus W? It is about an hour and it gives the CER the assignment asks for.
+4. **Blackboard.** The top-left box on the witness page and the word after "abstract" (it looks like "rel / ndo"), still unread.
+5. **Proposal.** Did the 26 November proposal name this object?
+6. **Scaffolding.** Shall I prepare the LaTeX reflection outline and Zenodo metadata, with the argument itself left to you?
+7. **Repository name.** I propose `class-tradition-edition`, public (Pages needs it).
