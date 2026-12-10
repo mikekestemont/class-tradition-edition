@@ -92,10 +92,10 @@
    "model_chars": 1952
   },
   "V": {
-   "cer": 0.0583,
+   "cer": 0.0267,
    "layer": "first",
    "ref_chars": 1870,
-   "model_chars": 1964
+   "model_chars": 1905
   },
   "Y": {
    "cer": 0.0145,
@@ -292,9 +292,9 @@
    "linked": true
   },
   "V_r": {
-   "cer": 0.0579,
+   "cer": 0.0123,
    "lines": 17,
-   "ink_length_r": 0.873,
+   "ink_length_r": 0.636,
    "linked": true
   },
   "V_v": {
@@ -321,5 +321,9 @@
    "ink_length_r": 0.691,
    "linked": true
   }
- }
+ },
+ "heading_excluded": [
+  "V",
+  "V"
+ ]
 }

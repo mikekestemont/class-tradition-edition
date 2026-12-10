@@ -61,6 +61,7 @@ const pages = {
       view = v;
       $$("[data-view]").forEach(x => x.setAttribute("aria-pressed", x.dataset.view === v));
       tx.classList.toggle("hide", v === "dipl"); dipl.classList.toggle("hide", v !== "dipl");
+      $(".viewer-wrap").classList.toggle("lines", v === "dipl");
       if (v === "dipl") showLines();
     };
     if (hasLines) {

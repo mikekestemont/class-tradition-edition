@@ -65,12 +65,20 @@ for w in app["witnesses"]:
                 items.append((s, ln["band"], ln["text"]))
             for t in un.get(ln["band"], []):
                 items.append((s, None, t))
+    for s_, band_, _t in items:
+        if band_ is not None:
+            ids = {b["id"] for b in json.load(open(ROOT / f"data/derived/bands/{w}_{s_}.json"))["bands"]}
+            assert band_ in ids, f"{w}_{s_}: band {band_} carries text but the detector no longer finds it; rerun the readings"
     best = None
     for layer_name, which in (("first", 0), ("corr", 1)):
         if layer_name == "first" and w not in app["correctors"]:
             continue
         ref = norm(ref_text(w, layer_name))
         pieces = [norm(re.sub(r"\{(?:siglum|[A-Z])\}", " ", layers(t)[which])) for _, _, t in items]
+        if not app["texts"][w][layer_name][0]["text"].strip():   # heading not recorded in the collation (V): leave those lines out of the count
+            k = next((i for i, p in enumerate(pieces) if p.startswith("you may")), 0)
+            pieces = [""] * k + pieces[k:]
+            report.setdefault("heading_excluded", []).append(w)
         model = " ".join(p for p in pieces if p)
         ops = Levenshtein.editops(model, ref)
         cer = len(ops) / max(1, len(ref))
@@ -120,7 +128,7 @@ for w in app["witnesses"]:
         report["sides"][f"{w}_{s}"]["ink_length_r"] = None if r is None else round(r, 3)
         linked = sc is not None and sc <= THRESH
         lines_out[f"{w}_{s}"] = {"w": meta["width"], "h": meta["height"], "cer": sc, "linked": linked,
-                                  "layer": layer_name, "notes": tr.get("notes", ""), "lines": out}
+                                  "layer": layer_name, "lines": out}
         report["sides"][f"{w}_{s}"]["linked"] = linked
 json.dump(report, open(ROOT / "data/derived/transcription_report.json", "w"), indent=1)
 json.dump(lines_out, open(ROOT / "site/data/lines.json", "w"), ensure_ascii=False, separators=(",", ":"))

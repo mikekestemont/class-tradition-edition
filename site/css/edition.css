@@ -213,4 +213,4 @@ mark{background:var(--ochre-soft);color:inherit}
 .dipl .ln.unlinked{cursor:default}
 .band{border:1px solid rgba(123,45,38,.0);background:rgba(176,138,62,0);transition:background .15s,border-color .15s}
 .band.on{border-color:var(--accent);background:rgba(176,138,62,.28)}
-.band.idle{border-color:rgba(123,45,38,.25)}
+.viewer-wrap.lines .band.idle{border-color:rgba(123,45,38,.25)}

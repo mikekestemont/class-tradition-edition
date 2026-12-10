@@ -13,7 +13,8 @@ The argument: a stemma is a claim about copying, made from errors alone. The edi
 | `data/raw/scans/` | 35 original scans (recto and verso of each copy), identified by siglum only |
 | `data/raw/joey/` | Joey McCollum's TEI apparatus and stemmatic analysis (CC BY 4.0), unchanged |
 | `data/derived/` | JSON produced by the scripts: `apparatus.json`, `stemma.json`, `scans.json` |
-| `scripts/` | Numbered pipeline: import, stemma, images, site data, page generator |
+| `data/transcription/` | Line-by-line readings of each side, made by a language model (not yet proofread by a person) |
+| `scripts/` | Numbered pipeline: 01 import apparatus, 02 stemma, 03 images, 04 site data, 05 pages, 06 line bands, 07 check readings |
 | `site/` | Stylesheet, JavaScript modules, vendored libraries, fonts, generated corpus JSON |
 | `.github/workflows/pages.yml` | Builds `dist/` and deploys to GitHub Pages |
 | `DATA_README.md` | Data description and provenance |
