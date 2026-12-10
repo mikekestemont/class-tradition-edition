@@ -54,7 +54,7 @@ const pages = {
       const cer = d.cer == null ? "n/a" : (d.cer * 100).toFixed(1) + "%";
       const fmt = t => esc(t).replace(/\[-(.*?)-\]/g, "<del>$1</del>").replace(/\[\+(.*?)\+\]/g, "<ins>$1</ins>");
       dipl.innerHTML = `<p class="dn">${d.linked ? "Each line is tied to its place on the scan: point at a line to see where it is." : "This side is not linked to the scan: the reading differs from the collation too much to trust the line positions."}
-        Read from the scan by a model and compared with the collation (character error rate ${cer} on this side). Not yet checked by a person. <del>Struck</del> and <ins>inserted</ins> words are marked as the copyist wrote them.</p>` +
+        ${d.cer == null ? "Read from the scan by a model. There is no collation of this copy to compare with, and no person has checked the reading." : `Read from the scan by a model and compared with the collation (character error rate ${cer} on this side). Not yet checked by a person.`} <del>Struck</del> and <ins>inserted</ins> words are marked as the copyist wrote them.</p>` +
         d.lines.map((l, i) => `<div class="ln${d.linked ? "" : " unlinked"}" data-i="${i}"><span class="no">${l.band ?? "·"}</span><span>${fmt(l.text)}</span></div>`).join("");
     };
     const setView = v => {
@@ -117,7 +117,7 @@ const pages = {
   async text() {
     const C = await corpus();
     const tx = $("#tx"), panel = $("#unit-panel");
-    const mini = drawStemma($("#mini-stemma"), C, { mode: "real", compact: true, link: false, onSelect: i => { location.href = (C.wit[i] ? `${ROOT}witness/${i}/` : `${ROOT}node/${{ "ω": "omega", "α": "alpha", "β": "beta", "γ": "gamma", "δ": "delta", "κ": "kappa", "λ": "lambda", "Ω": "origin" }[i]}/`); } });
+    const mini = drawStemma($("#mini-stemma"), C, { showW: false, mode: "real", compact: true, link: false, onSelect: i => { location.href = (C.wit[i] ? `${ROOT}witness/${i}/` : `${ROOT}node/${{ "ω": "omega", "α": "alpha", "β": "beta", "γ": "gamma", "δ": "delta", "κ": "kappa", "λ": "lambda", "Ω": "origin" }[i]}/`); } });
     $("#t-var").addEventListener("change", e => tx.classList.toggle("show-var", e.target.checked));
     const choose = (uid, n) => {
       const u = C.units.find(x => x.id === uid);
@@ -193,7 +193,7 @@ const pages = {
     const C = await corpus();
     const list = $("#ulist"), panel = $("#unit-panel"), fl = $("#var-filters");
     fl.innerHTML = `<input type="search" id="v-q" placeholder="filter by word" aria-label="Filter units"><label>Class <select id="v-c"><option value="">all</option><option>Common</option><option>Medium</option><option>Rare</option></select></label><label>Sentence <select id="v-s"><option value="">all</option>${C.sentences.map(s => `<option>${esc(s)}</option>`).join("")}</select></label>`;
-    const mini = drawStemma($("#mini-stemma"), C, { mode: "real", link: false, onSelect: i => { location.href = C.wit[i] ? `${ROOT}witness/${i}/` : "#"; } });
+    const mini = drawStemma($("#mini-stemma"), C, { showW: false, mode: "real", link: false, onSelect: i => { location.href = C.wit[i] ? `${ROOT}witness/${i}/` : "#"; } });
     let current = null;
     const choose = (uid, n) => {
       current = uid;

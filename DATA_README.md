@@ -16,6 +16,7 @@ Eighteen hand copies (sigla A B C E F J K L M N P Q R T U V Y Z), each on one A4
 - `data/derived/bands/{side}.json`: line bands (y-range, x-range, ink count) found by `scripts/06_detect_lines.py`.
 - `data/derived/transcription_report.json`: character error rate per witness and side against the collation, and whether the side is linked to the scan.
 - `site/data/lines.json`: what the viewer reads.
+- `data/derived/w_placement.json`, `site/data/w.json`: copy W (the editor's own, not in the collation): its reading at each variation unit, the cost of each candidate exemplar, resampling support. Made by `scripts/08_place_w.py`.
 
 ## Known limits
 - The *normalised* witness texts come from the collation (lower case, no punctuation; possessives restored for display only). The *line-by-line* readings come from a model and have not been proofread by a person (see `ai-use.md`).

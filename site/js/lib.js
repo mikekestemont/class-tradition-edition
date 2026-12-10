@@ -40,13 +40,14 @@ const CLS = { Common: "common: a slip of sound or letter shape", Medium: "medium
 
 // Render the panel for one variation unit. `focus` is a witness or node whose reading is marked.
 export function unitPanel(C, panel, uid, { focus, onReading, selected } = {}) {
+  const own = focus && !C.witnesses.includes(focus) ? C.cells[uid]?.[focus] : null;   // a copy placed afterwards (W)
   const u = C.units.find(x => x.id === uid);
   if (!u) return;
   panel.classList.remove("hide");
   const sent = C.sentences.includes(u.s) ? sentLabel(u.s) : u.s;
   const rd = u.readings.map(r => {
     const ws = r.w.map(strip);
-    const mine = focus && ws.includes(focus);
+    const mine = (focus && ws.includes(focus)) || (own && own.n && own.n === r.n);
     const wl = r.w.map(x => `<a class="chip${C.wit[strip(x)] ? "" : " hypo"}" href="${witHref(C, strip(x))}" title="${x.endsWith("*") ? "first hand" : x.endsWith("ᶜ") ? "corrector" : ""}">${esc(x)}</a>`).join("");
     const label = r.ty === "om" ? "omitted" : r.t || "—";
     return `<div class="rdg"><button type="button" class="v${selected === r.n ? " sel" : ""}" data-rdg="${esc(r.n)}"><span class="rt">${r.ty === "om" ? "∅ " : ""}${esc(label)}</span></button>
@@ -56,7 +57,7 @@ export function unitPanel(C, panel, uid, { focus, onReading, selected } = {}) {
   const dt = u.details.length ? `<div class="rdg"><span class="ty">not decidable between readings</span>${u.details.map(d => `<div><span class="rt">${esc(d.t || "lacuna")}</span> <span class="ty">${esc(d.ty)}${d.target.length ? " (" + d.target.join(" or ") + ")" : ""}</span> ${d.w.map(x => chip(C, x)).join("")}</div>`).join("")}</div>` : "";
   const notes = u.notes.map(n => `<div class="note">${esc(n)}<div class="src">Editor’s note, Joey McCollum</div></div>`).join("");
   panel.innerHTML = `<h3>Sentence ${esc(sent)} · <span class="smallcaps">${esc(u.id)}</span></h3>
-    <p class="src" style="margin-top:-.4rem">${esc(CLS[u.cls] || u.cls || "")}${u.wt ? ` · weight ${u.wt}` : ""} · ω reads <i>${esc(u.omega || "—")}</i></p>${C.contested?.includes(u.id) ? `<div class="note">The two main branches of the tree (α and β) carry different readings here, so the tree alone does not fix the reading of ω.</div>` : ""}${rd}${dt}${notes}
+    <p class="src" style="margin-top:-.4rem">${esc(CLS[u.cls] || u.cls || "")}${u.wt ? ` · weight ${u.wt}` : ""} · ω reads <i>${esc(u.omega || "—")}</i></p>${C.contested?.includes(u.id) ? `<div class="note">The two main branches of the tree (α and β) carry different readings here, so the tree alone does not fix the reading of ω.</div>` : ""}${rd}${own && !own.n ? `<div class="note">${esc(focus)} has a reading no other copy has here: <i>${esc(own.t || "—")}</i>.</div>` : ""}${dt}${notes}
     <p class="src"><a href="${ROOT}variants/#${esc(u.id)}">Open in the variant explorer</a></p>`;
   if (onReading) panel.querySelectorAll("[data-rdg]").forEach(b => b.addEventListener("click", () => onReading(b.dataset.rdg)));
 }

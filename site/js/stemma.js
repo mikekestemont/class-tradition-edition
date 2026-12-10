@@ -12,7 +12,16 @@ const el = (n, a = {}, parent) => {
 export function drawStemma(host, C, opts = {}) {
   const { mode = "real", onSelect, lit = new Set(), note, link = true, compact = false } = opts;
   host.innerHTML = "";
-  const nodes = C.nodes, ids = Object.keys(nodes);
+  // copy W is placed on the tree afterwards (scripts/08_place_w.py): draw it as a test case on a dashed edge
+  const nodes = { ...C.nodes }, edges = [...C.edges];
+  if (C.w && opts.showW !== false) {
+    const par = nodes[C.w.parent] || nodes["β"];
+    const kids = Object.values(nodes).filter(n => n.parent === par.id).map(n => n.x);
+    const wx = kids.length ? Math.max(...kids) + 2 : par.x, wy = par.y - 2;
+    nodes.W = { id: "W", kind: "extant", blind: true, x: Math.max(wx, par.x + 2) > 8 ? 8 : Math.max(wx, par.x + 2), y: wy, ancestors: [par.id, ...par.ancestors], gloss: "" };
+    edges.push({ from: par.id, to: "W", type: "placement" });
+  }
+  const ids = Object.keys(nodes);
   const xs = ids.map(i => nodes[i].x), ys = ids.map(i => nodes[i].y);
   const sx = compact ? 27 : 36, sy = compact ? 30 : 38, pad = 34;
   const minx = Math.min(...xs), maxx = Math.max(...xs), miny = Math.min(...ys), maxy = Math.max(...ys);
@@ -21,15 +30,15 @@ export function drawStemma(host, C, opts = {}) {
   const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, class: `stemma mode-${mode}`, role: "group", "aria-label": "Stemma" }, host);
   const eg = el("g", {}, svg), ng = el("g", {}, svg);
   const edgeEls = [];
-  for (const e of C.edges) {
+  for (const e of edges) {
     const x1 = X(e.from), y1 = Y(e.from), x2 = X(e.to), y2 = Y(e.to), my = (y1 + y2) / 2;
-    const p = el("path", { d: `M${x1},${y1} C${x1},${my} ${x2},${my} ${x2},${y2}`, class: "edge" + (e.type === "contamination" ? " contam" : "") }, eg);
+    const p = el("path", { d: `M${x1},${y1} C${x1},${my} ${x2},${my} ${x2},${y2}`, class: "edge" + (e.type === "contamination" ? " contam" : e.type === "placement" ? " placed" : "") }, eg);
     edgeEls.push({ e, p });
   }
   const nodeEls = {};
   for (const i of ids) {
     const n = nodes[i], ext = n.kind === "extant";
-    const g = el("g", { class: `node ${ext ? "extant" : "hypo"}`, tabindex: 0, role: link ? "link" : "button", "aria-label": ext ? `Witness ${i}` : `Ancestor ${i}: ${n.gloss || ""}`, transform: `translate(${X(i)},${Y(i)})` }, ng);
+    const g = el("g", { class: `node ${ext ? "extant" : "hypo"}${n.blind ? " blind" : ""}`, tabindex: 0, role: link ? "link" : "button", "aria-label": ext ? `Witness ${i}` : `Ancestor ${i}: ${n.gloss || ""}`, transform: `translate(${X(i)},${Y(i)})` }, ng);
     el("circle", { r: compact ? 12 : 15 }, g);
     const t = el("text", {}, g); t.textContent = i;
     nodeEls[i] = g;
@@ -66,6 +75,7 @@ export function drawStemma(host, C, opts = {}) {
 }
 
 export function describe(C, i) {
+  if (i === "W") return `W: the editor’s own copy, not in the collation. Placed afterwards on the ${C.w.parent} branch (${(C.w.branch_support[C.w.parent] * 100).toFixed(0)}% of resamplings put it nearest ${C.w.parent}). Dashed: a placement, not a recorded copying.`;
   const n = C.nodes[i];
   if (n.kind === "extant") {
     const w = C.wit[i];
