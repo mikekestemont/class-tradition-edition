@@ -36,6 +36,7 @@
 </section>
 <section aria-label="Transcription">
 <div class="toolbar">
+<div class="seg hide" id="view-seg" role="group" aria-label="Kind of transcription"><button type="button" data-view="norm" aria-pressed="true">Normalised</button><button type="button" data-view="dipl" aria-pressed="false">Line by line</button></div>
 <div class="seg" role="group" aria-label="Hand"><button type="button" data-hand="corr" aria-pressed="true">Corrected</button><button type="button" data-hand="first" aria-pressed="false">First hand</button></div>
 <label><input type="checkbox" id="t-dev" checked> Mark departures from ω</label>
 <label><input type="checkbox" id="t-var"> Underline every variation unit</label>
@@ -43,6 +44,7 @@
 <span class="seg" role="group" aria-label="Export"><button type="button" data-export="txt">TXT</button><button type="button" data-export="json">JSON</button><button type="button" data-export="tei">TEI</button></span>
 </div>
 <div class="legend"><span><i class="l-d"></i>differs from the reconstructed archetype ω</span><span>∅ omitted</span><span>⟦lac.⟧ lacuna</span><span><i class="l-k"></i>corrected by the copyist (see first hand)</span></div>
+<div class="dipl hide" id="dipl" aria-live="polite"></div>
 <div class="tx show-dev" id="tx"><div class="sent is-incipit" id="tx-sincipit"><span class="sn">Head</span><span class="st"><button type="button" class="v c-Common" data-u="app-incipit-1">O.</button> <button type="button" class="v c-Common" data-u="app-incipit-2">Richard de Bury</button> <button type="button" class="v c-Common" data-u="app-incipit-3">Philobiblon</button> <button type="button" class="v c-Common" data-u="app-incipit-4">ch XVII</button> <button type="button" class="v c-Common" data-u="app-incipit-5">trans</button> <button type="button" class="v c-Common" data-u="app-incipit-6">E. C. Thomas</button> <button type="button" class="v c-Common" data-u="app-incipit-7">1888</button></span></div>
 <div class="sent" id="tx-s1"><span class="sn">1</span><span class="st">you may happen to see <button type="button" class="v c-Common" data-u="app1">some</button> headstrong <button type="button" class="v c-Rare" data-u="app2">youth</button> <button type="button" class="v c-Common" data-u="app3">lazily</button> <button type="button" class="v c-Common is-dev" data-u="app4">louging</button> over his <button type="button" class="v c-Common" data-u="app5">studies</button> and when <button type="button" class="v c-Medium" data-u="app6">the winter’s</button> <button type="button" class="v c-Rare" data-u="app7">frost</button> <button type="button" class="v c-Common" data-u="app8-10">is sharp</button> <button type="button" class="v c-Common" data-u="app11">his nose running</button> <button type="button" class="v c-Common" data-u="app12">from the nipping cold</button> <button type="button" class="v c-Common" data-u="app13">drips down</button> <button type="button" class="v c-Common" data-u="app14">nor</button> <button type="button" class="v c-Common" data-u="app14.5">does he think</button> <button type="button" class="v c-Medium" data-u="app15-16">of wiping it</button> <button type="button" class="v c-Rare" data-u="app17-19">with his pocket handkerchief</button> <button type="button" class="v c-Common" data-u="app20-21">until</button> <button type="button" class="v c-Common" data-u="app22">he has bedewed</button> <button type="button" class="v c-Rare" data-u="app23">the book</button> before him <button type="button" class="v c-Medium" data-u="app24">with the ugly moisture</button></span></div>
 <div class="sent" id="tx-s2"><span class="sn">2</span><span class="st">would that he had <button type="button" class="v c-Medium" data-u="app25-26">before him no book</button> <button type="button" class="v c-Rare" data-u="app27-28">but a cobbler’s apron</button></span></div>
@@ -65,7 +67,7 @@
 <tr><th>Corrections by the copyist</th><td class="num">1</td></tr>
 <tr><th>Lacunae (illegible or off the scan)</th><td class="num">0</td></tr>
 </table>
-<p class="src" style="margin-top:1rem">The transcription is the normalised collation text of this copy: punctuation and capitals are removed, and each word is the reading the collation records for this siglum. It is not yet a diplomatic transcription of the scan. See <a href="../../method/#status">Method</a> for what has been checked.</p>
+<p class="src" style="margin-top:1rem">The transcription is the normalised collation text of this copy: punctuation and capitals are removed, and each word is the reading the collation records for this siglum. The “Line by line” view shows the model’s reading of the scan, as written. See <a href="../../method/#status">Method</a> for what has been checked.</p>
 </section>
 </div>
 <script type="application/json" id="boot">{"w": "Y", "scans": ["r", "v"]}</script>

@@ -201,3 +201,16 @@ mark{background:var(--ochre-soft);color:inherit}
 .v.is-contested::after{content:"†";color:var(--accent);font-size:.85em;margin-left:.1em;vertical-align:super;line-height:0}
 .v.is-corr{border-bottom:1px dotted var(--ochre)}
 .legend .l-k{border-bottom:1px dotted var(--ochre)}
+
+/* line-by-line view and scan overlays */
+.dipl{font-size:1.02rem;line-height:1.5}
+.dipl .dn{font-size:.9rem;color:var(--muted);margin:0 0 .6rem}
+.dipl .ln{display:grid;grid-template-columns:2.2rem 1fr;gap:.2rem;padding:.12rem .3rem;border-left:2px solid transparent;cursor:default}
+.dipl .ln .no{font-variant-caps:all-small-caps;letter-spacing:.05em;color:var(--muted);font-size:.8rem;text-align:right;padding-top:.2rem}
+.dipl .ln.on{background:var(--ochre-soft);border-left-color:var(--accent)}
+.dipl .ln del{color:var(--accent);text-decoration-thickness:1px}
+.dipl .ln ins{text-decoration:none;color:var(--blue);font-size:.88em;vertical-align:.25em}
+.dipl .ln.unlinked{cursor:default}
+.band{border:1px solid rgba(123,45,38,.0);background:rgba(176,138,62,0);transition:background .15s,border-color .15s}
+.band.on{border-color:var(--accent);background:rgba(176,138,62,.28)}
+.band.idle{border-color:rgba(123,45,38,.25)}

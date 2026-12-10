@@ -13,6 +13,7 @@ SITE = ROOT / "site"
 DIST = ROOT / "dist"
 C = json.load(open(SITE / "data/corpus.json"))
 CFG = json.load(open(ROOT / "edition.json"))
+REP = json.load(open(ROOT / "data/derived/transcription_report.json")) if (ROOT / "data/derived/transcription_report.json").exists() else {"witnesses": {}, "sides": {}}
 esc = html.escape
 
 NODE_SLUG = {"Ω": "origin", "ω": "omega", "α": "alpha", "β": "beta", "γ": "gamma", "δ": "delta", "κ": "kappa", "λ": "lambda"}
@@ -213,6 +214,7 @@ def witness_page(w):
 </section>
 <section aria-label="Transcription">
 <div class="toolbar">
+<div class="seg hide" id="view-seg" role="group" aria-label="Kind of transcription"><button type="button" data-view="norm" aria-pressed="true">Normalised</button><button type="button" data-view="dipl" aria-pressed="false">Line by line</button></div>
 {first_toggle}
 <label><input type="checkbox" id="t-dev" checked> Mark departures from ω</label>
 <label><input type="checkbox" id="t-var"> Underline every variation unit</label>
@@ -220,6 +222,7 @@ def witness_page(w):
 <span class="seg" role="group" aria-label="Export"><button type="button" data-export="txt">TXT</button><button type="button" data-export="json">JSON</button><button type="button" data-export="tei">TEI</button></span>
 </div>
 <div class="legend"><span><i class="l-d"></i>differs from the reconstructed archetype ω</span><span>∅ omitted</span><span>⟦lac.⟧ lacuna</span>{corr_legend}</div>
+<div class="dipl hide" id="dipl" aria-live="polite"></div>
 <div class="tx show-dev" id="tx">{sentences_html(d["final"], corr={u for u, r in C["cells"].items() if "f" in r[w]})}</div>
 <div class="panel hide" id="unit-panel" aria-live="polite"></div>
 <h2>About this copy</h2>
@@ -230,7 +233,7 @@ def witness_page(w):
 <tr><th>Corrections by the copyist</th><td class="num">{d["corrections"]}</td></tr>
 <tr><th>Lacunae (illegible or off the scan)</th><td class="num">{d["lacunae"]}</td></tr>
 </table>
-<p class="src" style="margin-top:1rem">The transcription is the normalised collation text of this copy: punctuation and capitals are removed, and each word is the reading the collation records for this siglum. It is not yet a diplomatic transcription of the scan. See <a href="../../method/#status">Method</a> for what has been checked.</p>
+<p class="src" style="margin-top:1rem">The transcription is the normalised collation text of this copy: punctuation and capitals are removed, and each word is the reading the collation records for this siglum. The “Line by line” view shows the model’s reading of the scan, as written. See <a href="../../method/#status">Method</a> for what has been checked.</p>
 </section>
 </div>
 <script type="application/json" id="boot">{json.dumps({"w": w, "scans": d["scans"]})}</script>
@@ -336,6 +339,10 @@ def shell(path, title, body, pid, boot=None):
 
 
 def static_pages():
+    cs = [v["cer"] for v in REP["witnesses"].values()] or [0]
+    cer_mean, cer_min, cer_max = sum(cs) / len(cs), min(cs), max(cs)
+    thr = REP.get("threshold", .12)
+    n_sides = len(REP["sides"]); n_linked = sum(1 for v in REP["sides"].values() if v.get("linked"))
     wl = ", ".join(W)
     shell("synopsis/", "Synopsis", '''
 <div class="running-head">Synopsis</div><h1>Every copy against every variation unit</h1>
@@ -385,7 +392,8 @@ def static_pages():
 <p>This is a working edition, and the page says what is and is not verified.</p>
 <ul>
 <li><b>Verified by script:</b> every copy resolves to exactly one reading at every variation unit, except where the apparatus records a lacuna, an ambiguity or leaves the copy unlisted. {len(C["discrepancies"])} such cases are listed below.</li>
-<li><b>Not yet done:</b> a diplomatic, line-by-line transcription of each scan, and the linking of lines to regions of the image. The transcription shown beside each scan is the normalised collation text of that copy.</li>
+<li><b>Read by a model, compared with the collation:</b> every side has a line-by-line reading made by a language model from the scan (six Claude Sonnet 5.5 sessions, each told not to look at any collation), with struck and inserted words marked as the copyist wrote them. Mean character error rate against the collation: <b>{cer_mean:.1%}</b> over the 18 copies (range {cer_min:.1%}–{cer_max:.1%}). This measures agreement with the collation, not truth: both are readings of the same handwriting. <b>No person has yet proofread these readings</b>, and no hand-typed ground truth exists yet.</li>
+<li><b>Linking to the scan:</b> line positions come from an automatic detector (ink projection); which band carries which line comes from the model. I checked the positions by eye on the eight sides where the ink in each band correlated worst with line length, and compared all sides numerically. A side is linked only when its reading is within {thr:.0%} of the collation ({n_linked} of {n_sides} sides).</li>
 <li><b>Not claimed:</b> which person copied from which. The cards that record this were not available to the editor, so the tree is evidence for descent and nothing more.</li>
 </ul>
 <h3>Where the source apparatus is inconsistent</h3>

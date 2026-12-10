@@ -14,5 +14,11 @@ Tool: Claude Code (Anthropic), model Claude Sonnet 5.5, run inside this reposito
 - The reconstructed node readings (derived by majority where the software output could not be matched).
 - The Method and About prose.
 
-## Not used
-No model has read handwriting in this project so far. Line-level HTR is planned but has not been run.
+| 10 Dec | **Read the handwriting.** Six Claude Sonnet 5.5 sub-agents transcribed all 35 sides line by line from numbered overlay images (`data/work/overlays/`, made by `scripts/06_detect_lines.py`), each instructed not to read any collation or derived data (I checked their tool logs: they read only the overlays, the scans and their own crops). Output: `data/transcription/*.json`. `scripts/07_check_transcription.py` compared each witness's reading with the collation text: mean CER 2.0%, range 1.0–5.8%. | **Not yet proofread by a person.** The editor has not typed a ground-truth sample, so there is no human-measured error rate. |
+
+## Not yet checked by a human (continued)
+- The line-by-line readings (struck and inserted words especially: the agents report several of them as guesses; see the `notes` field in each file).
+- That each line sits in the right box on the scan (checked by eye on eight sides, numerically on all).
+
+## Limits of the CER reported
+It is agreement with the collation, which was made from the same scans. A reading that matches the collation can share its mistake, and a reading that differs may be the better one.

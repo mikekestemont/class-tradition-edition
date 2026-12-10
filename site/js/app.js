@@ -43,21 +43,62 @@ const pages = {
       unitPanel(C, panel, b.dataset.u, { focus: w });
     });
     $$("[data-export]").forEach(b => b.addEventListener("click", () => exportWitness(C, w, layer, b.dataset.export)));
-    // facsimile
-    const open = s => {
-      if (!window.OpenSeadragon) return setTimeout(() => open(s), 100);
+    // facsimile, and the line-by-line view when lines have been read for this witness
+    let LINES = {};
+    try { LINES = await fetch(ROOT + "data/lines.json").then(r => r.ok ? r.json() : {}); } catch (e) { }
+    const hasLines = boot.scans.some(s => LINES[`${w}_${s}`]);
+    const dipl = $("#dipl"); let view = "norm";
+    const showLines = () => {
+      const d = LINES[`${w}_${side}`];
+      if (!d) { dipl.innerHTML = '<p class="dn">No line reading for this side.</p>'; return; }
+      const cer = d.cer == null ? "n/a" : (d.cer * 100).toFixed(1) + "%";
+      const fmt = t => esc(t).replace(/\[-(.*?)-\]/g, "<del>$1</del>").replace(/\[\+(.*?)\+\]/g, "<ins>$1</ins>");
+      dipl.innerHTML = `<p class="dn">${d.linked ? "Each line is tied to its place on the scan: point at a line to see where it is." : "This side is not linked to the scan: the reading differs from the collation too much to trust the line positions."}
+        Read from the scan by a model and compared with the collation (character error rate ${cer} on this side). Not yet checked by a person. <del>Struck</del> and <ins>inserted</ins> words are marked as the copyist wrote them.</p>` +
+        d.lines.map((l, i) => `<div class="ln${d.linked ? "" : " unlinked"}" data-i="${i}"><span class="no">${l.band ?? "·"}</span><span>${fmt(l.text)}</span></div>`).join("");
+    };
+    const setView = v => {
+      view = v;
+      $$("[data-view]").forEach(x => x.setAttribute("aria-pressed", x.dataset.view === v));
+      tx.classList.toggle("hide", v === "dipl"); dipl.classList.toggle("hide", v !== "dipl");
+      if (v === "dipl") showLines();
+    };
+    if (hasLines) {
+      $("#view-seg").classList.remove("hide");
+      $$("[data-view]").forEach(b => b.addEventListener("click", () => setView(b.dataset.view)));
+    }
+    const addOverlays = viewer => {
+      const d = LINES[`${w}_${side}`];
+      if (!d || !d.linked) return;
+      d.lines.forEach((l, i) => {
+        if (l.y0 == null) return;
+        const el = document.createElement("div"); el.className = "band idle"; el.dataset.i = i;
+        viewer.addOverlay(el, new OpenSeadragon.Rect(l.x0 / d.w, l.y0 / d.w, (l.x1 - l.x0) / d.w, (l.y1 - l.y0) / d.w));
+        el.addEventListener("mouseenter", () => mark(i, true)); el.addEventListener("mouseleave", () => mark(i, false));
+      });
+    };
+    const mark = (i, on) => {
+      $$(`.band[data-i="${i}"]`).forEach(x => x.classList.toggle("on", on));
+      $$(`.dipl .ln[data-i="${i}"]`).forEach(x => { x.classList.toggle("on", on); if (on && view === "dipl") x.scrollIntoView({ block: "nearest" }); });
+    };
+    dipl.addEventListener("mouseover", e => { const l = e.target.closest(".ln"); if (l) mark(+l.dataset.i, true); });
+    dipl.addEventListener("mouseout", e => { const l = e.target.closest(".ln"); if (l) mark(+l.dataset.i, false); });
+    const open = sd => {
+      if (!window.OpenSeadragon) return setTimeout(() => open(sd), 100);
       window._v?.destroy();
       window._v = OpenSeadragon({
         id: "viewer", prefixUrl: ROOT + "vendor/osd/images/", showNavigator: true, navigatorPosition: "BOTTOM_RIGHT",
         navigatorSizeRatio: .16, gestureSettingsMouse: { scrollToZoom: true },
-        tileSources: { type: "image", url: `${ROOT}img/scans/${w}_${s}.webp` }, maxZoomPixelRatio: 3, visibilityRatio: .6,
+        tileSources: { type: "image", url: `${ROOT}img/scans/${w}_${sd}.webp` }, maxZoomPixelRatio: 3, visibilityRatio: .6,
       });
+      window._v.addHandler("open", () => addOverlays(window._v));
     };
     open(side);
     $$("[data-side]").forEach(b => b.addEventListener("click", () => {
       side = b.dataset.side;
       $$("[data-side]").forEach(x => x.setAttribute("aria-pressed", x === b));
       open(side);
+      if (view === "dipl") showLines();
     }));
   },
 

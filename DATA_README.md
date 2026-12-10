@@ -12,8 +12,13 @@ Eighteen hand copies (sigla A B C E F J K L M N P Q R T U V Y Z), each on one A4
 - `data/derived/scans.json`: pixel dimensions of each scan.
 - `site/data/corpus.json`: everything the browser views read.
 
+- `data/transcription/{siglum}_{r|v}.json`: line-by-line reading of each side, made by a language model from `data/work/overlays/{side}.jpg` (the scan with numbered line bands). Markup: `[-struck-]`, `[+inserted+]`, `[?]` illegible, `{X}` the siglum in the corner.
+- `data/derived/bands/{side}.json`: line bands (y-range, x-range, ink count) found by `scripts/06_detect_lines.py`.
+- `data/derived/transcription_report.json`: character error rate per witness and side against the collation, and whether the side is linked to the scan.
+- `site/data/lines.json`: what the viewer reads.
+
 ## Known limits
-- Witness texts are the *normalised collation text*: lower case, no punctuation (possessives are restored for display only). They are not diplomatic transcriptions of the scans, and no line-level coordinates exist yet.
+- The *normalised* witness texts come from the collation (lower case, no punctuation; possessives restored for display only). The *line-by-line* readings come from a model and have not been proofread by a person (see `ai-use.md`).
 - The software's output files predate some edits to the apparatus. Readings with no counterpart in the current apparatus are not used; node readings for those units are derived (see `software_spelling_mismatches` in `stemma.json`).
 - The apparatus lists V under no reading for six units in the head (title) section; they appear as "not recorded".
 - At the root ω, the reading is not fixed by the tree in the units listed under `contested_at_omega`.
