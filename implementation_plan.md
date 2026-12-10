@@ -1,5 +1,15 @@
 # Implementation plan: *The Class Tradition*, a digital edition
 
+**Status, 10 December 2026: signed off; Phases 0–2 (revised below) built and deployed.** The plan text below is kept as approved, with these corrections made while building:
+
+- **No real tree.** The scribe cards are unavailable, so every mention of a "real" or "true" copying tree, the Robinson–Foulds comparison, Phase 3 and `raw/scribe-cards/` is withdrawn. REAL / RECON on the blackboard is read as extant witnesses versus reconstructed ancestors.
+- **Witness text comes from the apparatus, not from HTR.** Joey McCollum's TEI apparatus yields the full normalised text of all 18 witnesses (first hand and corrected). Line-level HTR and image–line linking are deferred; the edition says so on the Method page.
+- **W is not in the collation.** No scans of W are in the project yet, so the blind-test claim is not on the site and will be added once W is transcribed and collated.
+- **URLs are relative** (the site is served under `/class-tradition-edition/`). No tiling: the scans are 1137×1600 px.
+- **Ancestor readings come from McCollum's software output where it matches the current apparatus, otherwise by majority.** Units where the two main branches disagree are marked † at ω.
+
+---
+
 Status: **draft v1, awaiting sign-off.** No code is written until this is approved.
 Course: Text as Data, MA Digital Text Analysis, University of Antwerp, 2026–27 (Kestemont & Moors).
 Deadline: Sunday 17 January 2027, 23:59 Brussels time. Today is 10 December 2026, so there are 38 days.
