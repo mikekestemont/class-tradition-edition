@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "The Class Tradition: a digital edition"
+message: "If you use this edition, please cite it, and cite Joey McCollum for the collation and trees."
+type: dataset
+authors:
+  - name: "[Editor's name]"
+license: CC-BY-4.0
+repository-code: "https://github.com/mikekestemont/class-tradition-edition"
+url: "https://mikekestemont.github.io/class-tradition-edition/"

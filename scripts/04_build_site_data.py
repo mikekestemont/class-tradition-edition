@@ -175,7 +175,7 @@ for i, n in N.items():
 corpus = {
     "witnesses": order, "wit": wit, "sentences": [s["id"] for s in app["sentences"]],
     "units": unit_out, "cells": cells, "nodes": nodes, "edges": stm["edges"],
-    "weights": app["weights"], "contested": stm["contested_at_omega"], "scans": scans,
+    "weights": app["weights"], "contested": stm["contested_at_omega"], "software_mismatches": stm["software_spelling_mismatches"], "scans": scans,
     "discrepancies": app["source_discrepancies"], "repairs": app["source_repairs"],
 }
 

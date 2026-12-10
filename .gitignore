@@ -3,3 +3,4 @@ _course/
 __pycache__/
 .venv/
 node_modules/
+dist/

@@ -1051,13 +1051,46 @@
   "app49-50",
   "app60",
   "app109",
+  "app119-121",
   "app157-159",
   "app170"
+ ],
+ "software_spelling_mismatches": [
+  "app-incipit-7: software reading 0 '1881' has no counterpart in the current apparatus",
+  "app8-10: software reading 1 'io sharp' has no counterpart in the current apparatus",
+  "app8-10: software reading 2 'is in sharp' has no counterpart in the current apparatus",
+  "app30-32: software reading 1 'any fetid filth' has no counterpart in the current apparatus",
+  "app30-32: software reading 2 'foul filth' has no counterpart in the current apparatus",
+  "app30-32: software reading 3 '1 2 word space filth' has no counterpart in the current apparatus",
+  "app36-37: software reading 1 'he marked' has no counterpart in the current apparatus",
+  "app64-65: software reading 1 'from its wanted closing' has no counterpart in the current apparatus",
+  "app68: software reading 1 'being conelessly abandoned' has no counterpart in the current apparatus",
+  "app82: software reading 0 'no' has no counterpart in the current apparatus",
+  "app82: software reading 1 '–' has no counterpart in the current apparatus",
+  "app92: software reading 0 'spell' has no counterpart in the current apparatus",
+  "app92: software reading 1 'nap' has no counterpart in the current apparatus",
+  "app101-103: software reading 3 'to the great in' has no counterpart in the current apparatus",
+  "app109: software reading 0 'have appeared' has no counterpart in the current apparatus",
+  "app109: software reading 1 'have opened' has no counterpart in the current apparatus",
+  "app113-114: software reading 2 'then the scholor' has no counterpart in the current apparatus",
+  "app113-114: software reading 3 'then the schools' has no counterpart in the current apparatus",
+  "app119-121: software reading 0 'rather than an inspecter' has no counterpart in the current apparatus",
+  "app119-121: software reading 1 'rather than an inspector' has no counterpart in the current apparatus",
+  "app128: software reading 1 'and guatrefoil' has no counterpart in the current apparatus",
+  "app128: software reading 2 'and quatre foil' has no counterpart in the current apparatus",
+  "app128: software reading 3 'and quatrefoel' has no counterpart in the current apparatus",
+  "app128: software reading 4 'and greatrefoil' has no counterpart in the current apparatus",
+  "app128: software reading 5 'and quaterfoil' has no counterpart in the current apparatus",
+  "app129-132: software reading 0 'app129 app130 132' has no counterpart in the current apparatus",
+  "app135-138: software reading 0 'app135 136 app137 138' has no counterpart in the current apparatus",
+  "app143: software reading 1 'leatter' has no counterpart in the current apparatus",
+  "app157-159: software reading 0 'for another month' has no counterpart in the current apparatus",
+  "app157-159: software reading 1 'for another year' has no counterpart in the current apparatus"
  ],
  "node_readings": {
   "ω": {
    "app-incipit-1": {
-    "t": "O",
+    "t": "O.",
     "src": "software"
    },
    "app-incipit-2": {
@@ -1077,12 +1110,12 @@
     "src": "software"
    },
    "app-incipit-6": {
-    "t": "E C Thomas",
+    "t": "E. C. Thomas",
     "src": "software"
    },
    "app-incipit-7": {
-    "t": "1881",
-    "src": "software"
+    "t": "1888",
+    "src": "derived"
    },
    "app1": {
     "t": "some",
@@ -1197,7 +1230,7 @@
     "src": "software"
    },
    "app41": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app42-43": {
@@ -1221,7 +1254,7 @@
     "src": "software"
    },
    "app49-50": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app51-52": {
@@ -1262,7 +1295,7 @@
    },
    "app64-65": {
     "t": "from its wanted closing",
-    "src": "software"
+    "src": "derived"
    },
    "app66-67": {
     "t": "and at length",
@@ -1309,8 +1342,8 @@
     "src": "software"
    },
    "app82": {
-    "t": "no",
-    "src": "software"
+    "t": "drops",
+    "src": "derived"
    },
    "app83": {
     "t": "books",
@@ -1345,8 +1378,8 @@
     "src": "derived"
    },
    "app92": {
-    "t": "spell",
-    "src": "software"
+    "t": "and by a brief spell",
+    "src": "derived"
    },
    "app92.5": {
     "t": "of",
@@ -1398,7 +1431,7 @@
    },
    "app109": {
     "t": "have appeared",
-    "src": "software"
+    "src": "derived"
    },
    "app110-112": {
     "t": "in our land",
@@ -1417,8 +1450,8 @@
     "src": "software"
    },
    "app119-121": {
-    "t": "rather than an inspector",
-    "src": "software"
+    "t": "rather than an inspecter",
+    "src": "derived"
    },
    "app123": {
     "t": "will stuff",
@@ -1529,8 +1562,8 @@
     "src": "software"
    },
    "app157-159": {
-    "t": "for another month",
-    "src": "software"
+    "t": "for another year",
+    "src": "derived"
    },
    "app160": {
     "t": "so",
@@ -1545,7 +1578,7 @@
     "src": "software"
    },
    "app164": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app165-166": {
@@ -1567,7 +1600,7 @@
   },
   "α": {
    "app-incipit-1": {
-    "t": "–",
+    "t": "().",
     "src": "software"
    },
    "app-incipit-2": {
@@ -1587,12 +1620,12 @@
     "src": "software"
    },
    "app-incipit-6": {
-    "t": "E C Thomas",
+    "t": "E. C. Thomas",
     "src": "software"
    },
    "app-incipit-7": {
-    "t": "1881",
-    "src": "software"
+    "t": "1888",
+    "src": "derived"
    },
    "app1": {
     "t": "some",
@@ -1707,7 +1740,7 @@
     "src": "software"
    },
    "app41": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app42-43": {
@@ -1772,7 +1805,7 @@
    },
    "app64-65": {
     "t": "from its wanted closing",
-    "src": "software"
+    "src": "derived"
    },
    "app66-67": {
     "t": "and at length",
@@ -1819,8 +1852,8 @@
     "src": "software"
    },
    "app82": {
-    "t": "no",
-    "src": "software"
+    "t": "drops",
+    "src": "derived"
    },
    "app83": {
     "t": "books",
@@ -1855,8 +1888,8 @@
     "src": "derived"
    },
    "app92": {
-    "t": "spell",
-    "src": "software"
+    "t": "and by a brief spell",
+    "src": "derived"
    },
    "app92.5": {
     "t": "of",
@@ -1908,7 +1941,7 @@
    },
    "app109": {
     "t": "have opened",
-    "src": "software"
+    "src": "derived"
    },
    "app110-112": {
     "t": "in our land",
@@ -1928,7 +1961,7 @@
    },
    "app119-121": {
     "t": "rather than an inspector",
-    "src": "software"
+    "src": "derived"
    },
    "app123": {
     "t": "will stuff",
@@ -2040,7 +2073,7 @@
    },
    "app157-159": {
     "t": "for another year",
-    "src": "software"
+    "src": "derived"
    },
    "app160": {
     "t": "so",
@@ -2055,7 +2088,7 @@
     "src": "software"
    },
    "app164": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app165-166": {
@@ -2077,7 +2110,7 @@
   },
   "κ": {
    "app-incipit-1": {
-    "t": "–",
+    "t": "().",
     "src": "software"
    },
    "app-incipit-2": {
@@ -2097,12 +2130,12 @@
     "src": "software"
    },
    "app-incipit-6": {
-    "t": "E C Thomas",
+    "t": "E. C. Thomas",
     "src": "software"
    },
    "app-incipit-7": {
-    "t": "1881",
-    "src": "software"
+    "t": "1888",
+    "src": "derived"
    },
    "app1": {
     "t": "some",
@@ -2217,7 +2250,7 @@
     "src": "software"
    },
    "app41": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app42-43": {
@@ -2282,7 +2315,7 @@
    },
    "app64-65": {
     "t": "from its wanted closing",
-    "src": "software"
+    "src": "derived"
    },
    "app66-67": {
     "t": "and at length",
@@ -2290,7 +2323,7 @@
    },
    "app68": {
     "t": "being conelessly abandoned",
-    "src": "software"
+    "src": "derived"
    },
    "app69-70": {
     "t": "to oblivion",
@@ -2329,8 +2362,8 @@
     "src": "software"
    },
    "app82": {
-    "t": "no",
-    "src": "software"
+    "t": "drops",
+    "src": "derived"
    },
    "app83": {
     "t": "books",
@@ -2365,8 +2398,8 @@
     "src": "derived"
    },
    "app92": {
-    "t": "spell",
-    "src": "software"
+    "t": "and by a brief spell",
+    "src": "derived"
    },
    "app92.5": {
     "t": "of",
@@ -2418,7 +2451,7 @@
    },
    "app109": {
     "t": "have opened",
-    "src": "software"
+    "src": "derived"
    },
    "app110-112": {
     "t": "in our land",
@@ -2438,7 +2471,7 @@
    },
    "app119-121": {
     "t": "rather than an inspector",
-    "src": "software"
+    "src": "derived"
    },
    "app123": {
     "t": "will stuff",
@@ -2550,7 +2583,7 @@
    },
    "app157-159": {
     "t": "for another year",
-    "src": "software"
+    "src": "derived"
    },
    "app160": {
     "t": "so",
@@ -2565,7 +2598,7 @@
     "src": "software"
    },
    "app164": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app165-166": {
@@ -2587,7 +2620,7 @@
   },
   "β": {
    "app-incipit-1": {
-    "t": "O",
+    "t": "O.",
     "src": "software"
    },
    "app-incipit-2": {
@@ -2607,12 +2640,12 @@
     "src": "software"
    },
    "app-incipit-6": {
-    "t": "E C Thomas",
+    "t": "E. C. Thomas",
     "src": "software"
    },
    "app-incipit-7": {
-    "t": "1881",
-    "src": "software"
+    "t": "1888",
+    "src": "derived"
    },
    "app1": {
     "t": "some",
@@ -2727,7 +2760,7 @@
     "src": "software"
    },
    "app41": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app42-43": {
@@ -2751,7 +2784,7 @@
     "src": "software"
    },
    "app49-50": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app51-52": {
@@ -2792,7 +2825,7 @@
    },
    "app64-65": {
     "t": "from its wanted closing",
-    "src": "software"
+    "src": "derived"
    },
    "app66-67": {
     "t": "and at length",
@@ -2839,8 +2872,8 @@
     "src": "software"
    },
    "app82": {
-    "t": "no",
-    "src": "software"
+    "t": "drops",
+    "src": "derived"
    },
    "app83": {
     "t": "books",
@@ -2875,8 +2908,8 @@
     "src": "derived"
    },
    "app92": {
-    "t": "spell",
-    "src": "software"
+    "t": "and by a brief spell",
+    "src": "derived"
    },
    "app92.5": {
     "t": "of",
@@ -2928,7 +2961,7 @@
    },
    "app109": {
     "t": "have appeared",
-    "src": "software"
+    "src": "derived"
    },
    "app110-112": {
     "t": "in our land",
@@ -2947,8 +2980,8 @@
     "src": "software"
    },
    "app119-121": {
-    "t": "rather than an inspector",
-    "src": "software"
+    "t": "rather than an inspecter",
+    "src": "derived"
    },
    "app123": {
     "t": "will stuff",
@@ -3059,8 +3092,8 @@
     "src": "software"
    },
    "app157-159": {
-    "t": "for another month",
-    "src": "software"
+    "t": "for another mouth",
+    "src": "derived"
    },
    "app160": {
     "t": "so",
@@ -3075,7 +3108,7 @@
     "src": "software"
    },
    "app164": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app165-166": {
@@ -3097,7 +3130,7 @@
   },
   "γ": {
    "app-incipit-1": {
-    "t": "O",
+    "t": "O.",
     "src": "software"
    },
    "app-incipit-2": {
@@ -3117,12 +3150,12 @@
     "src": "software"
    },
    "app-incipit-6": {
-    "t": "E C Thomas",
+    "t": "E. C. Thomas",
     "src": "software"
    },
    "app-incipit-7": {
-    "t": "1881",
-    "src": "software"
+    "t": "1888",
+    "src": "derived"
    },
    "app1": {
     "t": "some",
@@ -3237,7 +3270,7 @@
     "src": "software"
    },
    "app41": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app42-43": {
@@ -3261,7 +3294,7 @@
     "src": "software"
    },
    "app49-50": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app51-52": {
@@ -3302,7 +3335,7 @@
    },
    "app64-65": {
     "t": "from its wanted closing",
-    "src": "software"
+    "src": "derived"
    },
    "app66-67": {
     "t": "and the length",
@@ -3349,8 +3382,8 @@
     "src": "software"
    },
    "app82": {
-    "t": "no",
-    "src": "software"
+    "t": "drops",
+    "src": "derived"
    },
    "app83": {
     "t": "books",
@@ -3385,8 +3418,8 @@
     "src": "derived"
    },
    "app92": {
-    "t": "spell",
-    "src": "software"
+    "t": "and by a brief spell",
+    "src": "derived"
    },
    "app92.5": {
     "t": "of",
@@ -3438,7 +3471,7 @@
    },
    "app109": {
     "t": "have appeared",
-    "src": "software"
+    "src": "derived"
    },
    "app110-112": {
     "t": "in our land",
@@ -3457,8 +3490,8 @@
     "src": "software"
    },
    "app119-121": {
-    "t": "rather than an inspector",
-    "src": "software"
+    "t": "rather than an inspecter",
+    "src": "derived"
    },
    "app123": {
     "t": "will stuff",
@@ -3469,7 +3502,7 @@
     "src": "software"
    },
    "app125-126": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app127": {
@@ -3569,8 +3602,8 @@
     "src": "software"
    },
    "app157-159": {
-    "t": "for another month",
-    "src": "software"
+    "t": "for another mouth",
+    "src": "derived"
    },
    "app160": {
     "t": "so",
@@ -3585,7 +3618,7 @@
     "src": "software"
    },
    "app164": {
-    "t": "–",
+    "t": "",
     "src": "software"
    },
    "app165-166": {
@@ -4120,7 +4153,7 @@
   "ω": [
    {
     "s": "incipit",
-    "text": "O Richard de Bury Philobiblon ch XVII trans E C Thomas 1881"
+    "text": "O. Richard de Bury Philobiblon ch XVII trans E. C. Thomas 1888"
    },
    {
     "s": "1",
@@ -4132,11 +4165,11 @@
    },
    {
     "s": "3",
-    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him –"
+    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him"
    },
    {
     "s": "4",
-    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm – may remind him of what his memory cannot retain"
+    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm may remind him of what his memory cannot retain"
    },
    {
     "s": "5",
@@ -4144,11 +4177,11 @@
    },
    {
     "s": "6",
-    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he no into books the fragments that are left"
+    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he drops into books the fragments that are left"
    },
    {
     "s": "7",
-    "text": "aye and then hastily folding his arms he leans forward on the book spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
+    "text": "aye and then hastily folding his arms he leans forward on the book and by a brief spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
    },
    {
     "s": "8",
@@ -4156,7 +4189,7 @@
    },
    {
     "s": "9",
-    "text": "then the scholar we are speaking of a neglecter rather than an inspector of books will stuff his volume with violets and primroses with roses and quatrefoil"
+    "text": "then the scholar we are speaking of a neglecter rather than an inspecter of books will stuff his volume with violets and primroses with roses and quatrefoil"
    },
    {
     "s": "10a",
@@ -4168,13 +4201,13 @@
    },
    {
     "s": "10c",
-    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another month until it is so full of the dust that – has found its way within that it resists the effect to close it"
+    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another year until it is so full of the dust that has found its way within that it resists the effect to close it"
    }
   ],
   "α": [
    {
     "s": "incipit",
-    "text": "– Richard de Bury Philobiblon ch XVII trans E C Thomas 1881"
+    "text": "(). Richard de Bury Philobiblon ch XVII trans E. C. Thomas 1888"
    },
    {
     "s": "1",
@@ -4186,7 +4219,7 @@
    },
    {
     "s": "3",
-    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him –"
+    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him"
    },
    {
     "s": "4",
@@ -4198,11 +4231,11 @@
    },
    {
     "s": "6",
-    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he no into books the fragments that are left"
+    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he drops into books the fragments that are left"
    },
    {
     "s": "7",
-    "text": "aye and then hastily folding his arms he leans forward on the book spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
+    "text": "aye and then hastily folding his arms he leans forward on the book and by a brief spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
    },
    {
     "s": "8",
@@ -4222,13 +4255,13 @@
    },
    {
     "s": "10c",
-    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another year until it is so full of the dust that – has found its way within that it resists the effect to close it"
+    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another year until it is so full of the dust that has found its way within that it resists the effect to close it"
    }
   ],
   "κ": [
    {
     "s": "incipit",
-    "text": "– Richard de Bury Philobiblon ch XVII trans E C Thomas 1881"
+    "text": "(). Richard de Bury Philobiblon ch XVII trans E. C. Thomas 1888"
    },
    {
     "s": "1",
@@ -4240,7 +4273,7 @@
    },
    {
     "s": "3",
-    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him –"
+    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him"
    },
    {
     "s": "4",
@@ -4252,11 +4285,11 @@
    },
    {
     "s": "6",
-    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he no into books the fragments that are left"
+    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he drops into books the fragments that are left"
    },
    {
     "s": "7",
-    "text": "aye and then hastily folding his arms he leans forward on the book spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
+    "text": "aye and then hastily folding his arms he leans forward on the book and by a brief spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
    },
    {
     "s": "8",
@@ -4276,13 +4309,13 @@
    },
    {
     "s": "10c",
-    "text": "then at the sting of the biting flee the holy book is flung aside and is hardly shut for another year until it is so full of the dust that – has found its way within that it resists the effect to close it"
+    "text": "then at the sting of the biting flee the holy book is flung aside and is hardly shut for another year until it is so full of the dust that has found its way within that it resists the effect to close it"
    }
   ],
   "β": [
    {
     "s": "incipit",
-    "text": "O Richard de Bury Philobiblon ch XVII trans E C Thomas 1881"
+    "text": "O. Richard de Bury Philobiblon ch XVII trans E. C. Thomas 1888"
    },
    {
     "s": "1",
@@ -4294,11 +4327,11 @@
    },
    {
     "s": "3",
-    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him –"
+    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him"
    },
    {
     "s": "4",
-    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm – may remind him of what his memory cannot retain"
+    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm may remind him of what his memory cannot retain"
    },
    {
     "s": "5",
@@ -4306,11 +4339,11 @@
    },
    {
     "s": "6",
-    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he no into books the fragments that are left"
+    "text": "he does not fear to eat fruit or cheese over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he drops into books the fragments that are left"
    },
    {
     "s": "7",
-    "text": "aye and then hastily folding his arms he leans forward on the book spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
+    "text": "aye and then hastily folding his arms he leans forward on the book and by a brief spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
    },
    {
     "s": "8",
@@ -4318,7 +4351,7 @@
    },
    {
     "s": "9",
-    "text": "then the scholar we are speaking of a neglecter rather than an inspector of books will stuff his volume with violets and primroses with roses and quatrefoil"
+    "text": "then the scholar we are speaking of a neglecter rather than an inspecter of books will stuff his volume with violets and primroses with roses and quatrefoil"
    },
    {
     "s": "10a",
@@ -4330,13 +4363,13 @@
    },
    {
     "s": "10c",
-    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another month until it is so full of the dust that – has found its way within that it resists the effort to close it"
+    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another mouth until it is so full of the dust that has found its way within that it resists the effort to close it"
    }
   ],
   "γ": [
    {
     "s": "incipit",
-    "text": "O Richard de Bury Philobiblon ch XVII trans E C Thomas 1881"
+    "text": "O. Richard de Bury Philobiblon ch XVII trans E. C. Thomas 1888"
    },
    {
     "s": "1",
@@ -4348,11 +4381,11 @@
    },
    {
     "s": "3",
-    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him –"
+    "text": "his nails are stuffed with fetid filth as black as yet with which he marks any passage that pleases him"
    },
    {
     "s": "4",
-    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm – may remind him of what his memory cannot retain"
+    "text": "he distributes a multitude of straws which he inserts to stick out in different places so that the halm may remind him of what his memory cannot retain"
    },
    {
     "s": "5",
@@ -4360,11 +4393,11 @@
    },
    {
     "s": "6",
-    "text": "he does not fear to eat cheese or fruit over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he no into books the fragments that are left"
+    "text": "he does not fear to eat cheese or fruit over an open book or carelessly to carry a cup to and from his mouth and because he has no wallet at hand he drops into books the fragments that are left"
    },
    {
     "s": "7",
-    "text": "aye and then hastily folding his arms he leans forward on the book spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
+    "text": "aye and then hastily folding his arms he leans forward on the book and by a brief spell of invites a prolonged nap and then by way of mending the wrinkles he folds back the margin of the leaves to the no small injury of the book"
    },
    {
     "s": "8",
@@ -4372,7 +4405,7 @@
    },
    {
     "s": "9",
-    "text": "then the scholar we are speaking of a neglecter rather than an inspector of books will stuff his volume with violets – with roses and quatrefoil"
+    "text": "then the scholar we are speaking of a neglecter rather than an inspecter of books will stuff his volume with violets with roses and quatrefoil"
    },
    {
     "s": "10a",
@@ -4384,7 +4417,7 @@
    },
    {
     "s": "10c",
-    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another month until it is so full of the dust that – has found its way within that it resist the effort to close it"
+    "text": "then at the sting of the biting flee the sacred book is flung aside and is hardly shut for another mouth until it is so full of the dust that has found its way within that it resist the effort to close it"
    }
   ],
   "δ": [
@@ -4443,16 +4476,16 @@
   ]
  },
  "reading_sources": {
-  "ω|software": 123,
-  "ω|derived": 4,
-  "α|software": 123,
-  "α|derived": 4,
-  "κ|software": 123,
-  "κ|derived": 4,
-  "β|software": 123,
-  "β|derived": 4,
-  "γ|software": 123,
-  "γ|derived": 4,
+  "ω|software": 116,
+  "ω|derived": 11,
+  "α|software": 116,
+  "α|derived": 11,
+  "κ|software": 115,
+  "κ|derived": 12,
+  "β|software": 116,
+  "β|derived": 11,
+  "γ|software": 116,
+  "γ|derived": 11,
   "δ|derived": 127
  }
 }

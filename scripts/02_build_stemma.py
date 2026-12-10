@@ -110,17 +110,42 @@ for i, n in N.items():
 # ---- 4. variant readings at hypothetical nodes -------------------------------
 vars_txt = (RAW / "class_tradition_jjmccollum_SOLN.VARS").read_text()
 soft = {}
+units = {u["id"]: u for u in app["units"]}
+mismatch = []
+
+
+def main_readings(uid):
+    """The software merges 'defective' and 'subreading' variants into their parent reading, so its
+    reading index k is the k-th reading of type main (or om) in the apparatus."""
+    return [r for r in units[uid]["readings"] if r["type"] in ("main", "om")]
+
+
 for block in re.split(r"\n@ ", "\n" + vars_txt)[1:]:
     lines = block.strip().split("\n")
     uid = lines[0].strip()
-    rdgs = {0: None}
-    mline = next((l for l in lines if l.startswith("^")), "")
+    if uid not in units:
+        continue
+    mains = main_readings(uid)
     base = next((l for l in lines if l.startswith(">")), "> ")[1:].strip().replace(".", " ")
-    rdgs[0] = base
+    mline = next((l for l in lines if l.startswith("^")), "")
+    sw = {0: base}
     for k, t in re.findall(r"(\d+)=(\S+)", mline):
-        rdgs[int(k)] = t.replace(".", " ")
-    assign = {}
-    listed = set()
+        sw[int(k)] = t.replace(".", " ")
+    # The software output predates some edits to the apparatus (e.g. "he marked" became "te mocks"),
+    # so a reading is trusted only when its text matches a reading in the current apparatus.
+    # Otherwise it is set aside, and the node's reading for that unit is derived from its descendants.
+    flat = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+    by_text = {}
+    for r in units[uid]["readings"]:
+        by_text.setdefault(flat(r["text"]), r["text"])
+    rdgs = {}
+    for k, t in sw.items():
+        if flat(t) in by_text and (k >= len(mains) or flat(mains[k]["text"]) == flat(t)):
+            rdgs[k] = by_text[flat(t)]
+        else:
+            rdgs[k] = None
+            mismatch.append(f"{uid}: software reading {k} '{t}' has no counterpart in the current apparatus")
+    assign, listed = {}, set()
     for l in lines:
         m = re.match(r"=(\d+|\?)\s+(.*)", l)
         if m:
@@ -129,7 +154,7 @@ for block in re.split(r"\n@ ", "\n" + vars_txt)[1:]:
                 listed.add(member)
     soft[uid] = {"rdgs": rdgs, "assign": assign, "listed": listed}
 
-units = {u["id"]: u for u in app["units"]}
+
 
 
 def witness_reading(unit_id, w):
@@ -225,10 +250,11 @@ json.dump({
     "source": "Joey McCollum, Text as Data 2026 lecture materials, CC BY 4.0. Final stemma transcribed from class-tradition-final-stemma.tex.",
     "nodes": N, "edges": edges, "software_match": match,
     "software_clades": soln_clade, "newick_weighted_unrooted": newick,
-    "contested_at_omega": contested, "node_readings": node_readings, "node_text": node_text,
+    "contested_at_omega": contested, "software_spelling_mismatches": mismatch, "node_readings": node_readings, "node_text": node_text,
     "reading_sources": {f"{k[0]}|{k[1]}": v for k, v in agree.items()},
 }, open(ROOT / "data/derived/stemma.json", "w"), ensure_ascii=False, indent=1)
 
+print("spelling mismatches vs software output:", len(mismatch)); print("\n".join(mismatch[:8]))
 print("nodes:", len(N), "edges:", len(edges))
 print("matched to software nodes:", match)
 print({i: N[i]["support"] for i in N if N[i]["kind"] == "hypothetical"})

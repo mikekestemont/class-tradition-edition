@@ -122,11 +122,12 @@ const pages = {
           let cls = "", g = "";
           if (c.k === "om") { cls = "om"; g = "∅"; }
           else if (c.k === "lac") { cls = "lac"; g = "–"; }
+          else if (c.k === "none") { cls = "lac"; g = "n/r"; }
           else if (c.k === "amb") { cls = "amb diff cls-" + u.cls; g = "?"; }
           else if (same) { cls = "same"; g = "·"; }
           else { cls = "diff cls-" + u.cls; g = c.n || "≠"; }
           if (ownOf && ownOf.has(u.id)) cls += " hl";
-          const tip = c.k === "om" ? "omitted" : c.k === "lac" ? "lacuna" : c.t;
+          const tip = c.k === "om" ? "omitted" : c.k === "lac" ? "lacuna" : c.k === "none" ? "not recorded in the apparatus" : c.t;
           html += `<td class="${cls}" data-tip="${esc(w + ": " + tip)}"><span class="g">${esc(g)}</span></td>`;
         }
         html += "</tr>";
