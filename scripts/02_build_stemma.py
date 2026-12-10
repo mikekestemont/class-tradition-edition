@@ -104,8 +104,26 @@ support = {}
 for m in re.finditer(r"Node: \[(\d+)\]\n\s+count:\s+\d+ ([\d.]+) ([A-Z ]+)\n", boot):
     members = tuple(sorted(m.group(3).split()))
     support[members] = float(m.group(2))
+ALL = sorted(w for w in app["witnesses"])
+def split_support(clade):
+    """The bootstrap file lists each split from one side of its root, so test the clade and its complement."""
+    comp = tuple(w for w in ALL if w not in clade)
+    return support.get(tuple(clade)) or support.get(comp)
+
 for i, n in N.items():
-    n["support"] = support.get(tuple(n["clade"])) if n["kind"] == "hypothetical" else None
+    n["support"] = split_support(n["clade"]) if n["kind"] == "hypothetical" and i not in ("Ω", "ω", "λ") else None
+# Evidence in the data itself: readings carried by exactly the copies below a node ("indicative errors")
+for i, n in N.items():
+    n["exact_units"] = []
+    if n["kind"] != "hypothetical" or i in ("Ω", "ω", "λ"):
+        continue
+    cl = set(n["clade"])
+    for u in app["units"]:
+        if u["umbrella"]:
+            continue
+        for r in u["readings"]:
+            if r["type"] in ("main", "om") and {x["w"] for x in r["wits"]} == cl:
+                n["exact_units"].append(u["id"])
 
 # ---- 4. variant readings at hypothetical nodes -------------------------------
 vars_txt = (RAW / "class_tradition_jjmccollum_SOLN.VARS").read_text()

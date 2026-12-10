@@ -199,3 +199,5 @@ mark{background:var(--ochre-soft);color:inherit}
 }
 
 .v.is-contested::after{content:"†";color:var(--accent);font-size:.85em;margin-left:.1em;vertical-align:super;line-height:0}
+.v.is-corr{border-bottom:1px dotted var(--ochre)}
+.legend .l-k{border-bottom:1px dotted var(--ochre)}

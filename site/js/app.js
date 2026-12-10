@@ -22,10 +22,11 @@ const pages = {
     const C = await corpus();
     const w = boot.w;
     const tx = $("#tx"), panel = $("#unit-panel");
+    const corr = new Set(Object.keys(C.cells).filter(u => C.cells[u][w].f));
     let layer = "final", side = boot.scans[0];
     const render = () => {
       const sents = layer === "first" ? C.wit[w].first : C.wit[w].final;
-      tx.innerHTML = sentencesHtml(C, sents);
+      tx.innerHTML = sentencesHtml(C, sents, corr);
       tx.classList.toggle("hand-first", layer === "first");
     };
     render();

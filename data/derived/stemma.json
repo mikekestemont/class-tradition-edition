@@ -62,7 +62,8 @@
     "Z"
    ],
    "gloss": "origin: the author's text",
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "ω": {
    "id": "ω",
@@ -125,7 +126,8 @@
     "Z"
    ],
    "gloss": "archetype: ancestor of every surviving copy",
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "α": {
    "id": "α",
@@ -162,7 +164,11 @@
     "Z"
    ],
    "gloss": "ancestor of K R T U V Z",
-   "support": 1.0
+   "support": 1.0,
+   "exact_units": [
+    "app7",
+    "app49-50"
+   ]
   },
   "κ": {
    "id": "κ",
@@ -192,7 +198,14 @@
     "V"
    ],
    "gloss": "ancestor of K T V",
-   "support": 0.95
+   "support": 0.95,
+   "exact_units": [
+    "app23",
+    "app68",
+    "app74",
+    "app108",
+    "app151"
+   ]
   },
   "K": {
    "id": "K",
@@ -214,7 +227,8 @@
     "K"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "T": {
    "id": "T",
@@ -241,7 +255,8 @@
     "V"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "V": {
    "id": "V",
@@ -264,7 +279,8 @@
     "V"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "R": {
    "id": "R",
@@ -290,7 +306,8 @@
     "U"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "U": {
    "id": "U",
@@ -312,7 +329,8 @@
     "U"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "Z": {
    "id": "Z",
@@ -333,7 +351,8 @@
     "Z"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "β": {
    "id": "β",
@@ -383,7 +402,12 @@
     "Y"
    ],
    "gloss": "ancestor of A B C E F J L M N P Q Y",
-   "support": null
+   "support": 1.0,
+   "exact_units": [
+    "app-incipit-1",
+    "app7",
+    "app49-50"
+   ]
   },
   "γ": {
    "id": "γ",
@@ -426,7 +450,12 @@
     "Q"
    ],
    "gloss": "ancestor of A B E F J L M N Q",
-   "support": null
+   "support": 0.99,
+   "exact_units": [
+    "app27-28",
+    "app66-67",
+    "app71-73"
+   ]
   },
   "A": {
    "id": "A",
@@ -453,7 +482,8 @@
     "M"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "M": {
    "id": "M",
@@ -476,7 +506,8 @@
     "M"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "δ": {
    "id": "δ",
@@ -515,7 +546,8 @@
     "Q"
    ],
    "gloss": "ancestor of B E F J L N Q",
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "L": {
    "id": "L",
@@ -546,7 +578,8 @@
     "Q"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "N": {
    "id": "N",
@@ -570,7 +603,8 @@
     "N"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "Q": {
    "id": "Q",
@@ -594,7 +628,8 @@
     "Q"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "F": {
    "id": "F",
@@ -628,7 +663,8 @@
     "J"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "E": {
    "id": "E",
@@ -652,7 +688,8 @@
     "E"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "J": {
    "id": "J",
@@ -676,7 +713,8 @@
     "J"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "B": {
    "id": "B",
@@ -702,7 +740,8 @@
     "B"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "P": {
    "id": "P",
@@ -728,7 +767,8 @@
     "P"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "C": {
    "id": "C",
@@ -750,7 +790,8 @@
     "C"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "Y": {
    "id": "Y",
@@ -771,7 +812,8 @@
     "Y"
    ],
    "gloss": null,
-   "support": null
+   "support": null,
+   "exact_units": []
   },
   "λ": {
    "id": "λ",
@@ -788,7 +830,8 @@
    ],
    "clade": [],
    "gloss": "extrastemmatic source (lost; the dashed link to B)",
-   "support": null
+   "support": null,
+   "exact_units": []
   }
  },
  "edges": [

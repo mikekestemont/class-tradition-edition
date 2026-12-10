@@ -166,7 +166,7 @@ for sent in app["sentences"]:
 
 nodes = {}
 for i, n in N.items():
-    nodes[i] = {k: n[k] for k in ("id", "kind", "x", "y", "parent", "children", "ancestors", "descendants", "clade", "gloss", "support", "extrastemmatic")}
+    nodes[i] = {k: n[k] for k in ("id", "kind", "x", "y", "parent", "children", "ancestors", "descendants", "clade", "gloss", "support", "extrastemmatic", "exact_units")}
     if n["kind"] == "hypothetical" and i in stm["node_text"]:
         nodes[i]["text"] = stm["node_text"][i]
         nodes[i]["readings"] = {u: r["t"] for u, r in stm["node_readings"][i].items()}

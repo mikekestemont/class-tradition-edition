@@ -16,7 +16,7 @@ export const witHref = (C, i) => C.wit[i] ? `${ROOT}witness/${i}/` : `${ROOT}nod
 export const chip = (C, i, extra = "") =>
   `<a class="chip${C.wit[i] ? "" : " hypo"} ${extra}" href="${witHref(C, i)}">${esc(i)}</a>`;
 
-export function segHtml(C, seg) {
+export function segHtml(C, seg, corr) {
   return seg.map(([text, uid, flag]) => {
     if (!uid) return esc(text);
     const u = C.units.find(x => x.id === uid);
@@ -25,11 +25,12 @@ export function segHtml(C, seg) {
     if (flag === 2) cls.push("is-om");
     if (flag === 3) cls.push("is-lac");
     if (flag === 4) cls.push("is-amb");
+    if (corr?.has(uid)) cls.push("is-corr");
     return `<button type="button" class="${cls.join(" ")}" data-u="${esc(uid)}">${esc(text)}</button>`;
   }).filter(Boolean).join(" ");
 }
-export const sentencesHtml = (C, sents) => sents.map(s =>
-  `<div class="sent${s.s === "incipit" ? " is-incipit" : ""}"><span class="sn">${esc(sentLabel(s.s))}</span><span class="st">${segHtml(C, s.seg)}</span></div>`).join("\n");
+export const sentencesHtml = (C, sents, corr) => sents.map(s =>
+  `<div class="sent${s.s === "incipit" ? " is-incipit" : ""}"><span class="sn">${esc(sentLabel(s.s))}</span><span class="st">${segHtml(C, s.seg, corr)}</span></div>`).join("\n");
 
 export const segText = seg => seg.map(x => x[0]).filter(Boolean).join(" ").replace(/\s+/g, " ").trim();
 export const witText = (C, w, layer = "final") => (C.wit[w][layer] || C.wit[w].final).map(s => ({ s: s.s, text: segText(s.seg) }));

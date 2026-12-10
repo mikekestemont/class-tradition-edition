@@ -76,7 +76,7 @@ def write(rel, content):
     p.write_text(content, encoding="utf-8")
 
 
-def seg_html(seg, contested=False):
+def seg_html(seg, contested=False, corr=()):
     out = []
     for text, uid, flag in seg:
         if not uid:
@@ -89,15 +89,16 @@ def seg_html(seg, contested=False):
         if flag == 3: cls.append("is-lac")
         if flag == 4: cls.append("is-amb")
         if contested and uid in C["contested"]: cls.append("is-contested")
+        if uid in corr: cls.append("is-corr")
         out.append(f'<button type="button" class="{" ".join(cls)}" data-u="{esc(uid)}">{esc(text)}</button>')
     return " ".join(o for o in out if o)
 
 
-def sentences_html(sents, tid="tx", contested=False):
+def sentences_html(sents, tid="tx", contested=False, corr=()):
     out = []
     for s in sents:
         out.append(f'<div class="sent{" is-incipit" if s["s"]=="incipit" else ""}" id="{tid}-s{esc(s["s"])}">'
-                   f'<span class="sn">{esc(SENT_LABEL(s["s"]))}</span><span class="st">{seg_html(s["seg"], contested)}</span></div>')
+                   f'<span class="sn">{esc(SENT_LABEL(s["s"]))}</span><span class="st">{seg_html(s["seg"], contested, corr)}</span></div>')
     return "\n".join(out)
 
 
@@ -188,6 +189,7 @@ def witness_page(w):
     kids = d["children"]
     sides = "".join(f'<button type="button" class="btn" data-side="{s}" aria-pressed="{"true" if i == 0 else "false"}">{"Recto" if s=="r" else "Verso"}</button>'
                     for i, s in enumerate(d["scans"]))
+    corr_legend = '<span><i class="l-k"></i>corrected by the copyist (see first hand)</span>' if d["corrector"] else ""
     first_toggle = ('<div class="seg" role="group" aria-label="Hand">'
                     '<button type="button" data-hand="corr" aria-pressed="true">Corrected</button>'
                     '<button type="button" data-hand="first" aria-pressed="false">First hand</button></div>') if d["corrector"] else ""
@@ -217,8 +219,8 @@ def witness_page(w):
 <span class="grow"></span>
 <span class="seg" role="group" aria-label="Export"><button type="button" data-export="txt">TXT</button><button type="button" data-export="json">JSON</button><button type="button" data-export="tei">TEI</button></span>
 </div>
-<div class="legend"><span><i class="l-d"></i>differs from the reconstructed archetype ω</span><span>∅ omitted</span><span>⟦lac.⟧ lacuna</span></div>
-<div class="tx show-dev" id="tx">{sentences_html(d["final"])}</div>
+<div class="legend"><span><i class="l-d"></i>differs from the reconstructed archetype ω</span><span>∅ omitted</span><span>⟦lac.⟧ lacuna</span>{corr_legend}</div>
+<div class="tx show-dev" id="tx">{sentences_html(d["final"], corr={u for u, r in C["cells"].items() if "f" in r[w]})}</div>
 <div class="panel hide" id="unit-panel" aria-live="polite"></div>
 <h2>About this copy</h2>
 <table class="facts">
@@ -270,6 +272,17 @@ def node_page(i):
     n_soft = sum(1 for v in srcs.values() if v == "software")
     n_der = len(srcs) - n_soft
     sup = n.get("support")
+    exact = n.get("exact_units") or []
+    if sup:
+        sup_txt = f"{sup:.0%} of 10,000 resamples (run on the unweighted tree)"
+    elif i == "δ":
+        sup_txt = "none: the bootstrap ran on the unweighted analysis, where this grouping does not appear. It comes from the weighted tree."
+    elif i == "ω":
+        sup_txt = "not applicable: ω is where the tree is rooted, by judgment"
+    else:
+        sup_txt = "not reported for this clade"
+    ex_txt = (", ".join(f'<a href="../../variants/#{esc(u)}">{esc(UNITS[u]["omega"] if UNITS[u]["omega"] else u)}</a>' for u in exact)
+              if exact else "none. No variation unit has a reading carried by all and only these copies.") if i != "ω" else None
     body = f'''
 <div class="running-head">Reconstructed ancestor</div>
 <div class="wit-head"><span class="siglum-big"><i>{esc(i)}</i></span>
@@ -277,13 +290,13 @@ def node_page(i):
 <div><dt>Stands for</dt><dd>{esc(gloss)}</dd></div>
 <div><dt>Descends from</dt><dd>{chip2(par) if par else "–"}</dd></div>
 <div><dt>Passes to</dt><dd>{"".join(chip2(k) for k in n["children"])}</dd></div>
-<div><dt>Bootstrap support</dt><dd class="num">{f"{sup:.0%} of 10,000 resamples" if sup else "not reported for this clade (the tree is rooted by judgment, not by the software)"}</dd></div>
+<div><dt>Bootstrap support</dt><dd class="num">{sup_txt}</dd></div>
 </dl></div>
 <div class="col"><p>This text is not a surviving document. It is the text the stemma requires at this node. {n_soft} of {len(srcs)} readings come straight from the stemma software’s solution; {n_der} are derived here by majority of the copies below this node, with ties settled by the parent’s reading. Readings that differ from the parent’s are shaded.</p></div>
 <div class="reader" id="witness" data-node="{esc(i)}">
 <section><div class="tx show-dev" id="tx">{sentences_html(sents)}</div></section>
 <section><div class="panel hide" id="unit-panel" aria-live="polite"></div>
-<div class="panel" id="node-help"><h3>Clade</h3><p>Surviving copies below this node:</p><p>{"".join(chip2(c) for c in n["clade"])}</p></div></section>
+<div class="panel" id="node-help"><h3>Clade</h3><p>Surviving copies below this node:</p><p>{"".join(chip2(c) for c in n["clade"])}</p>{f"<h3>Readings shared by exactly these copies</h3><p>{ex_txt}</p>" if ex_txt else ""}</div></section>
 </div>
 <script type="application/json" id="boot">{json.dumps({"node": i})}</script>
 '''
@@ -366,7 +379,7 @@ def static_pages():
 {"".join(f'<tr><td>{esc(k)}</td><td class="num">{v["weight"]}</td><td>{esc(v["description"])}</td></tr>' for k, v in C["weights"].items())}
 </tbody></table>
 <h2>The stemma</h2>
-<p>The stemma software worked from the same collation with the corrected readings and bootstrap resampling (10,000 replicates). It returns an unrooted tree. McCollum then oriented it by judgment, treated some copies as exemplars of others (T for V, A for M, L for N and Q, F for E, J and B, P for C, R for U), and drew one dashed link for a reading in B that does not follow its exemplar. This edition reproduces that final stemma and lets the reader test it variant by variant.</p>
+<p>The stemma software worked from the same collation and returns an unrooted tree. Two runs exist: one unweighted, one weighting each change by the editor’s class (common 1, medium 5, rare 10). The solution files and the bootstrap (10,000 replicates) belong to the unweighted run. The final stemma follows the weighted tree in one place that matters: only the weighted tree groups B E F J with L N Q (node δ), so δ has no bootstrap figure and no reading carried by exactly its members. McCollum then oriented it by judgment, treated some copies as exemplars of others (T for V, A for M, L for N and Q, F for E, J and B, P for C, R for U), and drew one dashed link for a reading in B that does not follow its exemplar. This edition reproduces that final stemma and lets the reader test it variant by variant.</p>
 <p>Greek letters mark nodes that no copy survives to represent: Ω the origin, ω the archetype, α β γ δ κ the intermediate ancestors, λ an outside source. Their texts are reconstructed: where the software’s node covers the same copies, its reading is used; elsewhere the majority of the copies below the node decides, and a tie goes to the parent. Each node page states how many readings came from which source. The stemma files in the lecture repository were produced from an earlier state of the apparatus: {len(C['software_mismatches'])} of the software’s readings have no counterpart in the current apparatus, so the node readings for those units are derived here instead (they are listed in <code>data/derived/stemma.json</code>).</p>
 <h2 id="status">What has been checked</h2>
 <p>This is a working edition, and the page says what is and is not verified.</p>
