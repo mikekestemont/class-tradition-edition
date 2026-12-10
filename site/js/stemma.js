@@ -75,7 +75,7 @@ export function drawStemma(host, C, opts = {}) {
 }
 
 export function describe(C, i) {
-  if (i === "W") return `W: the editor’s own copy, not in the collation. Placed afterwards on the ${C.w.parent} branch (${(C.w.branch_support[C.w.parent] * 100).toFixed(0)}% of resamplings put it nearest ${C.w.parent}). Dashed: a placement, not a recorded copying.`;
+  if (i === "W") return `W: the editor’s own copy, not in the collation. Placed afterwards on the ${C.w.parent} branch (${(C.w.branch_support[C.w.parent] * 100).toFixed(0)}% of resamplings put it nearest ${C.w.parent}). Dashed: the method’s placement. The editor copied W from the original model, so the placement missed.`;
   const n = C.nodes[i];
   if (n.kind === "extant") {
     const w = C.wit[i];
